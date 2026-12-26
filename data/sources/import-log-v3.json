@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-28",
+  "insee": {
+    "reject_len": 5,
+    "merged": 15061,
+    "added": 21103
+  },
+  "uk": {
+    "added": 12070,
+    "merged": 22267
+  },
+  "wiktionary": {
+    "added": 44800,
+    "merged": 28094
+  },
+  "final_human_total": 181569
+}

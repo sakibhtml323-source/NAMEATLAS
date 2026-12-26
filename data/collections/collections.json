@@ -1,0 +1,100 @@
+[
+  {
+    "id": "nature",
+    "name": "Nature Names",
+    "description": "Names inspired by the natural world — trees, flowers, rivers, and landscapes.",
+    "type": "baby",
+    "names": ["Olivia", "Oliver", "River", "Willow", "Ivy", "Luna", "Isla", "Kai", "Ava", "Stella"]
+  },
+  {
+    "id": "space",
+    "name": "Space Names",
+    "description": "Celestial and cosmic names drawn from stars, moons, and the night sky.",
+    "type": "baby",
+    "names": ["Luna", "Stella", "Nova", "Aria", "Kai"]
+  },
+  {
+    "id": "royal",
+    "name": "Royal Names",
+    "description": "Names with regal history and elegant presence.",
+    "type": "baby",
+    "names": ["Charlotte", "Henry", "Alexander", "Isabella", "James", "Amir"]
+  },
+  {
+    "id": "mythology",
+    "name": "Mythology Names",
+    "description": "Names rooted in ancient myths and legends.",
+    "type": "baby",
+    "names": ["Alexander", "Theodore", "Apollo"]
+  },
+  {
+    "id": "vintage",
+    "name": "Vintage Names",
+    "description": "Timeless classics that feel both historic and fresh.",
+    "type": "baby",
+    "names": ["Evelyn", "Theodore", "Henry", "Charlotte", "Oliver", "Amelia"]
+  },
+  {
+    "id": "modern",
+    "name": "Modern Names",
+    "description": "Contemporary choices with clean, current appeal.",
+    "type": "baby",
+    "names": ["Harper", "Avery", "Quinn", "River", "Kai", "Nova", "Zayn"]
+  },
+  {
+    "id": "short",
+    "name": "Short Names",
+    "description": "Brief, impactful names of three to four letters.",
+    "type": "baby",
+    "names": ["Ava", "Mia", "Kai", "Nora", "Zayn", "Leo", "Ivy"]
+  },
+  {
+    "id": "wisdom",
+    "name": "Names of Wisdom",
+    "description": "Names whose meanings relate to wisdom, knowledge, and insight.",
+    "type": "baby",
+    "names": ["Sophia", "Quinn"]
+  },
+  {
+    "id": "strength",
+    "name": "Names of Strength",
+    "description": "Names associated with power, courage, and resilience.",
+    "type": "baby",
+    "names": ["Liam", "Ethan", "Alexander", "Owen", "Mason", "Arjun"]
+  },
+  {
+    "id": "light",
+    "name": "Names of Light",
+    "description": "Names connected to light, brightness, and illumination.",
+    "type": "baby",
+    "names": ["Lucas", "Nora", "Diya", "Vihaan", "Stella", "Nova"]
+  },
+  {
+    "id": "arabic",
+    "name": "Arabic Names",
+    "description": "Beautiful names from Arabic language and culture.",
+    "type": "baby",
+    "names": ["Amir", "Layla", "Zayn", "Aisha", "Fatima", "Omar", "Zara"]
+  },
+  {
+    "id": "sanskrit",
+    "name": "Sanskrit & Indian Names",
+    "description": "Meaningful names from Sanskrit and Indian traditions.",
+    "type": "baby",
+    "names": ["Arjun", "Ananya", "Priya", "Rohan", "Diya", "Vihaan"]
+  },
+  {
+    "id": "cute-pets",
+    "name": "Cute Pet Names",
+    "description": "Adorable names perfect for beloved companions.",
+    "type": "pet",
+    "names": ["Bella", "Daisy", "Coco", "Teddy", "Pepper", "Milo", "Cinnamon"]
+  },
+  {
+    "id": "strong-pets",
+    "name": "Strong Pet Names",
+    "description": "Powerful and bold names for confident animals.",
+    "type": "pet",
+    "names": ["Max", "Rocky", "Zeus", "Rex", "Apollo", "Thunder", "Blaze"]
+  }
+]

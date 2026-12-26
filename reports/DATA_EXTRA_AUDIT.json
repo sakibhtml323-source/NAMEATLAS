@@ -1,0 +1,69 @@
+{
+ "index_rows": 181179,
+ "not_nfc": 0,
+ "leading_trailing_or_double_space": 0,
+ "control_characters": 0,
+ "contains_digit": 1,
+ "characters_outside_letters_marks_apostrophe_hyphen_space_dot": 2,
+ "all_lowercase_longer_than_3": 163,
+ "all_uppercase_longer_than_3": 48,
+ "gender_values": {
+  "boy": 82526,
+  "girl": 90998,
+  "unisex": 7655
+ },
+ "search_key_shared_by_different_spellings": {
+  "groups": 5876,
+  "rows_in_groups": 12614,
+  "examples": [
+   [
+    "'Abd al-Rahman",
+    "Abd-al-Rahman",
+    "Abdalrahman"
+   ],
+   [
+    "'Omar",
+    "Omar",
+    "Ómar"
+   ],
+   [
+    "A J",
+    "Aj"
+   ],
+   [
+    "A'Meiya",
+    "Ameiya"
+   ],
+   [
+    "A'isha",
+    "Aisha",
+    "Aïsha"
+   ]
+  ],
+  "treatment": "kept: punctuation/spacing variants of one name are valid alternative spellings, not duplicates"
+ },
+ "profiles_3310": {
+  "records": 3310,
+  "duplicate_ids": 0,
+  "duplicate_name_gender": 0,
+  "length_or_first_last_letter_inconsistent": 0,
+  "verified_true_without_meaning_or_origin": 0,
+  "meaning_without_origin": 0,
+  "language_differs_from_origin": 200,
+  "negative_or_non_integer_popularity": 0,
+  "related_names_not_in_catalog": 0,
+  "variants_not_in_catalog": 0
+ },
+ "curated_574": {
+  "records": 739,
+  "duplicate_ids": 0,
+  "duplicate_name_gender": 0,
+  "length_or_first_last_letter_inconsistent": 0,
+  "verified_true_without_meaning_or_origin": 0,
+  "meaning_without_origin": 0,
+  "language_differs_from_origin": 200,
+  "negative_or_non_integer_popularity": 0,
+  "related_names_not_in_catalog": 0,
+  "variants_not_in_catalog": 0
+ }
+}

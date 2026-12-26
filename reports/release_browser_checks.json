@@ -1,0 +1,35 @@
+{
+ "focus_invisible": [],
+ "overflow": [],
+ "contrast": [],
+ "lab_timing": {
+  "home": {
+   "lcp_ms": 148,
+   "load_ms": 166
+  },
+  "pages/finder.html": {
+   "lcp_ms": 92,
+   "load_ms": 107
+  },
+  "name/aaron/": {
+   "lcp_ms": 64,
+   "load_ms": 44
+  },
+  "pages/baby-names.html": {
+   "lcp_ms": 116,
+   "load_ms": 73
+  },
+  "pages/pet-names.html": {
+   "lcp_ms": 96,
+   "load_ms": 65
+  },
+  "pages/guides.html": {
+   "lcp_ms": 72,
+   "load_ms": 39
+  },
+  "pages/compare.html": {
+   "lcp_ms": 96,
+   "load_ms": 55
+  }
+ }
+}

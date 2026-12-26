@@ -1,0 +1,2262 @@
+{
+  "scope": "US SSA; change = mean annual uses 2010+ vs 2000-2009 for top lifetime-count names",
+  "rising": [
+    {
+      "name": "Everly",
+      "slug": "everly",
+      "letter": "E",
+      "total": 37654,
+      "file": "data/statistics/histories/e/everly.json",
+      "change_pct": 9279.2,
+      "peak_year": 2019
+    },
+    {
+      "name": "Nova",
+      "slug": "nova",
+      "letter": "N",
+      "total": 48855,
+      "file": "data/statistics/histories/n/nova.json",
+      "change_pct": 2006.3,
+      "peak_year": 2022
+    },
+    {
+      "name": "Brantley",
+      "slug": "brantley",
+      "letter": "B",
+      "total": 31143,
+      "file": "data/statistics/histories/b/brantley.json",
+      "change_pct": 1685.4,
+      "peak_year": 2014
+    },
+    {
+      "name": "Bentley",
+      "slug": "bentley",
+      "letter": "B",
+      "total": 59776,
+      "file": "data/statistics/histories/b/bentley.json",
+      "change_pct": 1676.7,
+      "peak_year": 2012
+    },
+    {
+      "name": "Mila",
+      "slug": "mila",
+      "letter": "M",
+      "total": 74238,
+      "file": "data/statistics/histories/m/mila.json",
+      "change_pct": 1621.5,
+      "peak_year": 2018
+    },
+    {
+      "name": "Adalynn",
+      "slug": "adalynn",
+      "letter": "A",
+      "total": 30635,
+      "file": "data/statistics/histories/a/adalynn.json",
+      "change_pct": 1545.5,
+      "peak_year": 2018
+    },
+    {
+      "name": "Isla",
+      "slug": "isla",
+      "letter": "I",
+      "total": 46827,
+      "file": "data/statistics/histories/i/isla.json",
+      "change_pct": 1518.7,
+      "peak_year": 2021
+    },
+    {
+      "name": "Aria",
+      "slug": "aria",
+      "letter": "A",
+      "total": 84159,
+      "file": "data/statistics/histories/a/aria.json",
+      "change_pct": 1175.7,
+      "peak_year": 2018
+    },
+    {
+      "name": "Harper",
+      "slug": "harper",
+      "letter": "H",
+      "total": 131388,
+      "file": "data/statistics/histories/h/harper.json",
+      "change_pct": 1124.9,
+      "peak_year": 2016
+    },
+    {
+      "name": "Paisley",
+      "slug": "paisley",
+      "letter": "P",
+      "total": 58301,
+      "file": "data/statistics/histories/p/paisley.json",
+      "change_pct": 1053.0,
+      "peak_year": 2015
+    },
+    {
+      "name": "Maverick",
+      "slug": "maverick",
+      "letter": "M",
+      "total": 58613,
+      "file": "data/statistics/histories/m/maverick.json",
+      "change_pct": 1044.9,
+      "peak_year": 2022
+    },
+    {
+      "name": "Theo",
+      "slug": "theo",
+      "letter": "T",
+      "total": 31168,
+      "file": "data/statistics/histories/t/theo.json",
+      "change_pct": 984.4,
+      "peak_year": 2023
+    },
+    {
+      "name": "Eloise",
+      "slug": "eloise",
+      "letter": "E",
+      "total": 65095,
+      "file": "data/statistics/histories/e/eloise.json",
+      "change_pct": 925.1,
+      "peak_year": 2023
+    },
+    {
+      "name": "Raelynn",
+      "slug": "raelynn",
+      "letter": "R",
+      "total": 29939,
+      "file": "data/statistics/histories/r/raelynn.json",
+      "change_pct": 916.4,
+      "peak_year": 2022
+    },
+    {
+      "name": "King",
+      "slug": "king",
+      "letter": "K",
+      "total": 36046,
+      "file": "data/statistics/histories/k/king.json",
+      "change_pct": 914.1,
+      "peak_year": 2017
+    },
+    {
+      "name": "Luna",
+      "slug": "luna",
+      "letter": "L",
+      "total": 74475,
+      "file": "data/statistics/histories/l/luna.json",
+      "change_pct": 912.1,
+      "peak_year": 2022
+    },
+    {
+      "name": "Kinsley",
+      "slug": "kinsley",
+      "letter": "K",
+      "total": 44559,
+      "file": "data/statistics/histories/k/kinsley.json",
+      "change_pct": 873.7,
+      "peak_year": 2017
+    },
+    {
+      "name": "Penelope",
+      "slug": "penelope",
+      "letter": "P",
+      "total": 97481,
+      "file": "data/statistics/histories/p/penelope.json",
+      "change_pct": 813.7,
+      "peak_year": 2019
+    },
+    {
+      "name": "Karter",
+      "slug": "karter",
+      "letter": "K",
+      "total": 30814,
+      "file": "data/statistics/histories/k/karter.json",
+      "change_pct": 784.1,
+      "peak_year": 2019
+    },
+    {
+      "name": "Olive",
+      "slug": "olive",
+      "letter": "O",
+      "total": 63908,
+      "file": "data/statistics/histories/o/olive.json",
+      "change_pct": 693.2,
+      "peak_year": 2022
+    },
+    {
+      "name": "Waylon",
+      "slug": "waylon",
+      "letter": "W",
+      "total": 44946,
+      "file": "data/statistics/histories/w/waylon.json",
+      "change_pct": 666.1,
+      "peak_year": 2022
+    },
+    {
+      "name": "Rosalie",
+      "slug": "rosalie",
+      "letter": "R",
+      "total": 80624,
+      "file": "data/statistics/histories/r/rosalie.json",
+      "change_pct": 645.6,
+      "peak_year": 1938
+    },
+    {
+      "name": "Greyson",
+      "slug": "greyson",
+      "letter": "G",
+      "total": 55654,
+      "file": "data/statistics/histories/g/greyson.json",
+      "change_pct": 615.8,
+      "peak_year": 2017
+    },
+    {
+      "name": "Scarlett",
+      "slug": "scarlett",
+      "letter": "S",
+      "total": 100095,
+      "file": "data/statistics/histories/s/scarlett.json",
+      "change_pct": 605.7,
+      "peak_year": 2016
+    },
+    {
+      "name": "Emmett",
+      "slug": "emmett",
+      "letter": "E",
+      "total": 72840,
+      "file": "data/statistics/histories/e/emmett.json",
+      "change_pct": 598.5,
+      "peak_year": 2021
+    },
+    {
+      "name": "Hazel",
+      "slug": "hazel",
+      "letter": "H",
+      "total": 292563,
+      "file": "data/statistics/histories/h/hazel.json",
+      "change_pct": 593.0,
+      "peak_year": 1918
+    },
+    {
+      "name": "Ryker",
+      "slug": "ryker",
+      "letter": "R",
+      "total": 37644,
+      "file": "data/statistics/histories/r/ryker.json",
+      "change_pct": 584.5,
+      "peak_year": 2018
+    },
+    {
+      "name": "Millie",
+      "slug": "millie",
+      "letter": "M",
+      "total": 39842,
+      "file": "data/statistics/histories/m/millie.json",
+      "change_pct": 572.1,
+      "peak_year": 2023
+    },
+    {
+      "name": "Brooks",
+      "slug": "brooks",
+      "letter": "B",
+      "total": 49779,
+      "file": "data/statistics/histories/b/brooks.json",
+      "change_pct": 565.5,
+      "peak_year": 2023
+    },
+    {
+      "name": "Etta",
+      "slug": "etta",
+      "letter": "E",
+      "total": 42738,
+      "file": "data/statistics/histories/e/etta.json",
+      "change_pct": 547.9,
+      "peak_year": 1920
+    },
+    {
+      "name": "June",
+      "slug": "june",
+      "letter": "J",
+      "total": 205089,
+      "file": "data/statistics/histories/j/june.json",
+      "change_pct": 536.3,
+      "peak_year": 1925
+    },
+    {
+      "name": "Vera",
+      "slug": "vera",
+      "letter": "V",
+      "total": 147002,
+      "file": "data/statistics/histories/v/vera.json",
+      "change_pct": 531.9,
+      "peak_year": 1918
+    },
+    {
+      "name": "Easton",
+      "slug": "easton",
+      "letter": "E",
+      "total": 73799,
+      "file": "data/statistics/histories/e/easton.json",
+      "change_pct": 527.4,
+      "peak_year": 2016
+    },
+    {
+      "name": "Finley",
+      "slug": "finley",
+      "letter": "F",
+      "total": 38480,
+      "file": "data/statistics/histories/f/finley.json",
+      "change_pct": 526.7,
+      "peak_year": 2017
+    },
+    {
+      "name": "Lincoln",
+      "slug": "lincoln",
+      "letter": "L",
+      "total": 97462,
+      "file": "data/statistics/histories/l/lincoln.json",
+      "change_pct": 524.5,
+      "peak_year": 2017
+    },
+    {
+      "name": "Mateo",
+      "slug": "mateo",
+      "letter": "M",
+      "total": 104246,
+      "file": "data/statistics/histories/m/mateo.json",
+      "change_pct": 515.8,
+      "peak_year": 2023
+    },
+    {
+      "name": "Kingston",
+      "slug": "kingston",
+      "letter": "K",
+      "total": 42684,
+      "file": "data/statistics/histories/k/kingston.json",
+      "change_pct": 492.0,
+      "peak_year": 2021
+    },
+    {
+      "name": "Ezra",
+      "slug": "ezra",
+      "letter": "E",
+      "total": 93957,
+      "file": "data/statistics/histories/e/ezra.json",
+      "change_pct": 485.2,
+      "peak_year": 2023
+    },
+    {
+      "name": "Winifred",
+      "slug": "winifred",
+      "letter": "W",
+      "total": 45667,
+      "file": "data/statistics/histories/w/winifred.json",
+      "change_pct": 473.4,
+      "peak_year": 1918
+    },
+    {
+      "name": "Everett",
+      "slug": "everett",
+      "letter": "E",
+      "total": 128669,
+      "file": "data/statistics/histories/e/everett.json",
+      "change_pct": 469.2,
+      "peak_year": 2021
+    },
+    {
+      "name": "Opal",
+      "slug": "opal",
+      "letter": "O",
+      "total": 72808,
+      "file": "data/statistics/histories/o/opal.json",
+      "change_pct": 460.7,
+      "peak_year": 1918
+    },
+    {
+      "name": "Mabel",
+      "slug": "mabel",
+      "letter": "M",
+      "total": 139776,
+      "file": "data/statistics/histories/m/mabel.json",
+      "change_pct": 459.7,
+      "peak_year": 1915
+    },
+    {
+      "name": "Milo",
+      "slug": "milo",
+      "letter": "M",
+      "total": 38251,
+      "file": "data/statistics/histories/m/milo.json",
+      "change_pct": 456.9,
+      "peak_year": 2022
+    },
+    {
+      "name": "Fern",
+      "slug": "fern",
+      "letter": "F",
+      "total": 37806,
+      "file": "data/statistics/histories/f/fern.json",
+      "change_pct": 456.9,
+      "peak_year": 1918
+    },
+    {
+      "name": "Remington",
+      "slug": "remington",
+      "letter": "R",
+      "total": 30611,
+      "file": "data/statistics/histories/r/remington.json",
+      "change_pct": 456.3,
+      "peak_year": 2019
+    },
+    {
+      "name": "Jameson",
+      "slug": "jameson",
+      "letter": "J",
+      "total": 57345,
+      "file": "data/statistics/histories/j/jameson.json",
+      "change_pct": 452.6,
+      "peak_year": 2019
+    },
+    {
+      "name": "Lottie",
+      "slug": "lottie",
+      "letter": "L",
+      "total": 47488,
+      "file": "data/statistics/histories/l/lottie.json",
+      "change_pct": 450.4,
+      "peak_year": 1916
+    },
+    {
+      "name": "Willow",
+      "slug": "willow",
+      "letter": "W",
+      "total": 55961,
+      "file": "data/statistics/histories/w/willow.json",
+      "change_pct": 449.2,
+      "peak_year": 2021
+    },
+    {
+      "name": "Theodore",
+      "slug": "theodore",
+      "letter": "T",
+      "total": 292617,
+      "file": "data/statistics/histories/t/theodore.json",
+      "change_pct": 445.7,
+      "peak_year": 2023
+    },
+    {
+      "name": "Oliver",
+      "slug": "oliver",
+      "letter": "O",
+      "total": 240142,
+      "file": "data/statistics/histories/o/oliver.json",
+      "change_pct": 435.5,
+      "peak_year": 2022
+    }
+  ],
+  "declining": [
+    {
+      "name": "Dick",
+      "slug": "dick",
+      "letter": "D",
+      "total": 29321,
+      "file": "data/statistics/histories/d/dick.json",
+      "change_pct": -100.0,
+      "peak_year": 1934
+    },
+    {
+      "name": "Brittney",
+      "slug": "brittney",
+      "letter": "B",
+      "total": 82388,
+      "file": "data/statistics/histories/b/brittney.json",
+      "change_pct": -86.8,
+      "peak_year": 1989
+    },
+    {
+      "name": "Ashlee",
+      "slug": "ashlee",
+      "letter": "A",
+      "total": 43717,
+      "file": "data/statistics/histories/a/ashlee.json",
+      "change_pct": -86.6,
+      "peak_year": 1987
+    },
+    {
+      "name": "Meagan",
+      "slug": "meagan",
+      "letter": "M",
+      "total": 41607,
+      "file": "data/statistics/histories/m/meagan.json",
+      "change_pct": -86.6,
+      "peak_year": 1990
+    },
+    {
+      "name": "Kaitlin",
+      "slug": "kaitlin",
+      "letter": "K",
+      "total": 57368,
+      "file": "data/statistics/histories/k/kaitlin.json",
+      "change_pct": -86.5,
+      "peak_year": 1995
+    },
+    {
+      "name": "Megan",
+      "slug": "megan",
+      "letter": "M",
+      "total": 440490,
+      "file": "data/statistics/histories/m/megan.json",
+      "change_pct": -85.9,
+      "peak_year": 1990
+    },
+    {
+      "name": "Ashleigh",
+      "slug": "ashleigh",
+      "letter": "A",
+      "total": 31897,
+      "file": "data/statistics/histories/a/ashleigh.json",
+      "change_pct": -85.2,
+      "peak_year": 1991
+    },
+    {
+      "name": "Monique",
+      "slug": "monique",
+      "letter": "M",
+      "total": 79055,
+      "file": "data/statistics/histories/m/monique.json",
+      "change_pct": -85.1,
+      "peak_year": 1980
+    },
+    {
+      "name": "Kirsten",
+      "slug": "kirsten",
+      "letter": "K",
+      "total": 53280,
+      "file": "data/statistics/histories/k/kirsten.json",
+      "change_pct": -84.5,
+      "peak_year": 1991
+    },
+    {
+      "name": "Kristin",
+      "slug": "kristin",
+      "letter": "K",
+      "total": 180888,
+      "file": "data/statistics/histories/k/kristin.json",
+      "change_pct": -84.2,
+      "peak_year": 1981
+    },
+    {
+      "name": "Breanna",
+      "slug": "breanna",
+      "letter": "B",
+      "total": 82251,
+      "file": "data/statistics/histories/b/breanna.json",
+      "change_pct": -84.1,
+      "peak_year": 1996
+    },
+    {
+      "name": "Courtney",
+      "slug": "courtney",
+      "letter": "C",
+      "total": 281172,
+      "file": "data/statistics/histories/c/courtney.json",
+      "change_pct": -83.8,
+      "peak_year": 1990
+    },
+    {
+      "name": "Jessica",
+      "slug": "jessica",
+      "letter": "J",
+      "total": 1053323,
+      "file": "data/statistics/histories/j/jessica.json",
+      "change_pct": -83.6,
+      "peak_year": 1987
+    },
+    {
+      "name": "Kelli",
+      "slug": "kelli",
+      "letter": "K",
+      "total": 75160,
+      "file": "data/statistics/histories/k/kelli.json",
+      "change_pct": -83.6,
+      "peak_year": 1970
+    },
+    {
+      "name": "Caitlin",
+      "slug": "caitlin",
+      "letter": "C",
+      "total": 112227,
+      "file": "data/statistics/histories/c/caitlin.json",
+      "change_pct": -83.1,
+      "peak_year": 1988
+    },
+    {
+      "name": "Marisa",
+      "slug": "marisa",
+      "letter": "M",
+      "total": 48706,
+      "file": "data/statistics/histories/m/marisa.json",
+      "change_pct": -83.1,
+      "peak_year": 1995
+    },
+    {
+      "name": "Zachery",
+      "slug": "zachery",
+      "letter": "Z",
+      "total": 29775,
+      "file": "data/statistics/histories/z/zachery.json",
+      "change_pct": -82.0,
+      "peak_year": 1993
+    },
+    {
+      "name": "Marissa",
+      "slug": "marissa",
+      "letter": "M",
+      "total": 120828,
+      "file": "data/statistics/histories/m/marissa.json",
+      "change_pct": -81.9,
+      "peak_year": 1994
+    },
+    {
+      "name": "Heather",
+      "slug": "heather",
+      "letter": "H",
+      "total": 527042,
+      "file": "data/statistics/histories/h/heather.json",
+      "change_pct": -81.6,
+      "peak_year": 1975
+    },
+    {
+      "name": "Rachael",
+      "slug": "rachael",
+      "letter": "R",
+      "total": 82582,
+      "file": "data/statistics/histories/r/rachael.json",
+      "change_pct": -81.6,
+      "peak_year": 1990
+    },
+    {
+      "name": "Lindsey",
+      "slug": "lindsey",
+      "letter": "L",
+      "total": 164935,
+      "file": "data/statistics/histories/l/lindsey.json",
+      "change_pct": -81.3,
+      "peak_year": 1984
+    },
+    {
+      "name": "Haley",
+      "slug": "haley",
+      "letter": "H",
+      "total": 159651,
+      "file": "data/statistics/histories/h/haley.json",
+      "change_pct": -81.3,
+      "peak_year": 2000
+    },
+    {
+      "name": "Britney",
+      "slug": "britney",
+      "letter": "B",
+      "total": 35360,
+      "file": "data/statistics/histories/b/britney.json",
+      "change_pct": -81.0,
+      "peak_year": 1989
+    },
+    {
+      "name": "Jennifer",
+      "slug": "jennifer",
+      "letter": "J",
+      "total": 1475444,
+      "file": "data/statistics/histories/j/jennifer.json",
+      "change_pct": -80.0,
+      "peak_year": 1972
+    },
+    {
+      "name": "Shannon",
+      "slug": "shannon",
+      "letter": "S",
+      "total": 347881,
+      "file": "data/statistics/histories/s/shannon.json",
+      "change_pct": -79.8,
+      "peak_year": 1970
+    },
+    {
+      "name": "Katrina",
+      "slug": "katrina",
+      "letter": "K",
+      "total": 101510,
+      "file": "data/statistics/histories/k/katrina.json",
+      "change_pct": -79.8,
+      "peak_year": 1980
+    },
+    {
+      "name": "Erica",
+      "slug": "erica",
+      "letter": "E",
+      "total": 232326,
+      "file": "data/statistics/histories/e/erica.json",
+      "change_pct": -79.7,
+      "peak_year": 1986
+    },
+    {
+      "name": "Shawna",
+      "slug": "shawna",
+      "letter": "S",
+      "total": 45607,
+      "file": "data/statistics/histories/s/shawna.json",
+      "change_pct": -79.7,
+      "peak_year": 1977
+    },
+    {
+      "name": "Meghan",
+      "slug": "meghan",
+      "letter": "M",
+      "total": 96470,
+      "file": "data/statistics/histories/m/meghan.json",
+      "change_pct": -79.6,
+      "peak_year": 1985
+    },
+    {
+      "name": "Ebony",
+      "slug": "ebony",
+      "letter": "E",
+      "total": 39408,
+      "file": "data/statistics/histories/e/ebony.json",
+      "change_pct": -79.3,
+      "peak_year": 1982
+    },
+    {
+      "name": "Kellie",
+      "slug": "kellie",
+      "letter": "K",
+      "total": 51071,
+      "file": "data/statistics/histories/k/kellie.json",
+      "change_pct": -79.2,
+      "peak_year": 1969
+    },
+    {
+      "name": "Amanda",
+      "slug": "amanda",
+      "letter": "A",
+      "total": 791503,
+      "file": "data/statistics/histories/a/amanda.json",
+      "change_pct": -79.0,
+      "peak_year": 1987
+    },
+    {
+      "name": "Jasmin",
+      "slug": "jasmin",
+      "letter": "J",
+      "total": 45323,
+      "file": "data/statistics/histories/j/jasmin.json",
+      "change_pct": -79.0,
+      "peak_year": 2006
+    },
+    {
+      "name": "Brandy",
+      "slug": "brandy",
+      "letter": "B",
+      "total": 108736,
+      "file": "data/statistics/histories/b/brandy.json",
+      "change_pct": -78.4,
+      "peak_year": 1981
+    },
+    {
+      "name": "Kaitlyn",
+      "slug": "kaitlyn",
+      "letter": "K",
+      "total": 166114,
+      "file": "data/statistics/histories/k/kaitlyn.json",
+      "change_pct": -78.2,
+      "peak_year": 2000
+    },
+    {
+      "name": "Yesenia",
+      "slug": "yesenia",
+      "letter": "Y",
+      "total": 39537,
+      "file": "data/statistics/histories/y/yesenia.json",
+      "change_pct": -78.2,
+      "peak_year": 1987
+    },
+    {
+      "name": "Lesley",
+      "slug": "lesley",
+      "letter": "L",
+      "total": 39030,
+      "file": "data/statistics/histories/l/lesley.json",
+      "change_pct": -78.1,
+      "peak_year": 1980
+    },
+    {
+      "name": "Kristen",
+      "slug": "kristen",
+      "letter": "K",
+      "total": 220653,
+      "file": "data/statistics/histories/k/kristen.json",
+      "change_pct": -78.0,
+      "peak_year": 1982
+    },
+    {
+      "name": "Lindsay",
+      "slug": "lindsay",
+      "letter": "L",
+      "total": 135316,
+      "file": "data/statistics/histories/l/lindsay.json",
+      "change_pct": -78.0,
+      "peak_year": 1983
+    },
+    {
+      "name": "Krista",
+      "slug": "krista",
+      "letter": "K",
+      "total": 73795,
+      "file": "data/statistics/histories/k/krista.json",
+      "change_pct": -78.0,
+      "peak_year": 1986
+    },
+    {
+      "name": "Latasha",
+      "slug": "latasha",
+      "letter": "L",
+      "total": 30325,
+      "file": "data/statistics/histories/l/latasha.json",
+      "change_pct": -78.0,
+      "peak_year": 1980
+    },
+    {
+      "name": "Kristi",
+      "slug": "kristi",
+      "letter": "K",
+      "total": 76602,
+      "file": "data/statistics/histories/k/kristi.json",
+      "change_pct": -77.9,
+      "peak_year": 1971
+    },
+    {
+      "name": "Caitlyn",
+      "slug": "caitlyn",
+      "letter": "C",
+      "total": 52479,
+      "file": "data/statistics/histories/c/caitlyn.json",
+      "change_pct": -77.9,
+      "peak_year": 1998
+    },
+    {
+      "name": "Diamond",
+      "slug": "diamond",
+      "letter": "D",
+      "total": 35973,
+      "file": "data/statistics/histories/d/diamond.json",
+      "change_pct": -77.7,
+      "peak_year": 1999
+    },
+    {
+      "name": "Jenna",
+      "slug": "jenna",
+      "letter": "J",
+      "total": 147996,
+      "file": "data/statistics/histories/j/jenna.json",
+      "change_pct": -77.2,
+      "peak_year": 1985
+    },
+    {
+      "name": "Erika",
+      "slug": "erika",
+      "letter": "E",
+      "total": 125773,
+      "file": "data/statistics/histories/e/erika.json",
+      "change_pct": -77.2,
+      "peak_year": 1990
+    },
+    {
+      "name": "Bret",
+      "slug": "bret",
+      "letter": "B",
+      "total": 30009,
+      "file": "data/statistics/histories/b/bret.json",
+      "change_pct": -77.2,
+      "peak_year": 1959
+    },
+    {
+      "name": "Brandi",
+      "slug": "brandi",
+      "letter": "B",
+      "total": 102234,
+      "file": "data/statistics/histories/b/brandi.json",
+      "change_pct": -76.8,
+      "peak_year": 1981
+    },
+    {
+      "name": "Felicia",
+      "slug": "felicia",
+      "letter": "F",
+      "total": 91319,
+      "file": "data/statistics/histories/f/felicia.json",
+      "change_pct": -76.8,
+      "peak_year": 1986
+    },
+    {
+      "name": "Tasha",
+      "slug": "tasha",
+      "letter": "T",
+      "total": 35608,
+      "file": "data/statistics/histories/t/tasha.json",
+      "change_pct": -76.7,
+      "peak_year": 1980
+    }
+  ],
+  "stable": [
+    {
+      "name": "Charles",
+      "slug": "charles",
+      "letter": "C",
+      "total": 2435467,
+      "file": "data/statistics/histories/c/charles.json",
+      "change_pct": -11.3,
+      "peak_year": 1947
+    },
+    {
+      "name": "George",
+      "slug": "george",
+      "letter": "G",
+      "total": 1491438,
+      "file": "data/statistics/histories/g/george.json",
+      "change_pct": 0.1,
+      "peak_year": 1921
+    },
+    {
+      "name": "Margaret",
+      "slug": "margaret",
+      "letter": "M",
+      "total": 1263718,
+      "file": "data/statistics/histories/m/margaret.json",
+      "change_pct": -14.2,
+      "peak_year": 1921
+    },
+    {
+      "name": "Benjamin",
+      "slug": "benjamin",
+      "letter": "B",
+      "total": 809484,
+      "file": "data/statistics/histories/b/benjamin.json",
+      "change_pct": -6.6,
+      "peak_year": 1989
+    },
+    {
+      "name": "Emma",
+      "slug": "emma",
+      "letter": "E",
+      "total": 751604,
+      "file": "data/statistics/histories/e/emma.json",
+      "change_pct": 0.0,
+      "peak_year": 2003
+    },
+    {
+      "name": "Jack",
+      "slug": "jack",
+      "letter": "J",
+      "total": 742329,
+      "file": "data/statistics/histories/j/jack.json",
+      "change_pct": -9.0,
+      "peak_year": 1927
+    },
+    {
+      "name": "Joyce",
+      "slug": "joyce",
+      "letter": "J",
+      "total": 511737,
+      "file": "data/statistics/histories/j/joyce.json",
+      "change_pct": -10.4,
+      "peak_year": 1942
+    },
+    {
+      "name": "Joan",
+      "slug": "joan",
+      "letter": "J",
+      "total": 488070,
+      "file": "data/statistics/histories/j/joan.json",
+      "change_pct": 0.3,
+      "peak_year": 1932
+    },
+    {
+      "name": "Doris",
+      "slug": "doris",
+      "letter": "D",
+      "total": 465635,
+      "file": "data/statistics/histories/d/doris.json",
+      "change_pct": -2.9,
+      "peak_year": 1928
+    },
+    {
+      "name": "Mildred",
+      "slug": "mildred",
+      "letter": "M",
+      "total": 452804,
+      "file": "data/statistics/histories/m/mildred.json",
+      "change_pct": 5.7,
+      "peak_year": 1920
+    },
+    {
+      "name": "Roy",
+      "slug": "roy",
+      "letter": "R",
+      "total": 410169,
+      "file": "data/statistics/histories/r/roy.json",
+      "change_pct": -9.5,
+      "peak_year": 1947
+    },
+    {
+      "name": "Logan",
+      "slug": "logan",
+      "letter": "L",
+      "total": 406254,
+      "file": "data/statistics/histories/l/logan.json",
+      "change_pct": -14.2,
+      "peak_year": 2007
+    },
+    {
+      "name": "Isabella",
+      "slug": "isabella",
+      "letter": "I",
+      "total": 395700,
+      "file": "data/statistics/histories/i/isabella.json",
+      "change_pct": 3.4,
+      "peak_year": 2010
+    },
+    {
+      "name": "Bruce",
+      "slug": "bruce",
+      "letter": "B",
+      "total": 387139,
+      "file": "data/statistics/histories/b/bruce.json",
+      "change_pct": 14.0,
+      "peak_year": 1956
+    },
+    {
+      "name": "Judy",
+      "slug": "judy",
+      "letter": "J",
+      "total": 383832,
+      "file": "data/statistics/histories/j/judy.json",
+      "change_pct": -9.8,
+      "peak_year": 1947
+    },
+    {
+      "name": "Beverly",
+      "slug": "beverly",
+      "letter": "B",
+      "total": 382697,
+      "file": "data/statistics/histories/b/beverly.json",
+      "change_pct": -7.1,
+      "peak_year": 1953
+    },
+    {
+      "name": "Marilyn",
+      "slug": "marilyn",
+      "letter": "M",
+      "total": 374047,
+      "file": "data/statistics/histories/m/marilyn.json",
+      "change_pct": 6.9,
+      "peak_year": 1947
+    },
+    {
+      "name": "Russell",
+      "slug": "russell",
+      "letter": "R",
+      "total": 359612,
+      "file": "data/statistics/histories/r/russell.json",
+      "change_pct": -0.7,
+      "peak_year": 1960
+    },
+    {
+      "name": "Vincent",
+      "slug": "vincent",
+      "letter": "V",
+      "total": 358212,
+      "file": "data/statistics/histories/v/vincent.json",
+      "change_pct": -0.8,
+      "peak_year": 1962
+    },
+    {
+      "name": "Irene",
+      "slug": "irene",
+      "letter": "I",
+      "total": 355879,
+      "file": "data/statistics/histories/i/irene.json",
+      "change_pct": -13.1,
+      "peak_year": 1921
+    },
+    {
+      "name": "Howard",
+      "slug": "howard",
+      "letter": "H",
+      "total": 347902,
+      "file": "data/statistics/histories/h/howard.json",
+      "change_pct": -14.4,
+      "peak_year": 1921
+    },
+    {
+      "name": "Isaac",
+      "slug": "isaac",
+      "letter": "I",
+      "total": 319619,
+      "file": "data/statistics/histories/i/isaac.json",
+      "change_pct": -4.1,
+      "peak_year": 2007
+    },
+    {
+      "name": "Luke",
+      "slug": "luke",
+      "letter": "L",
+      "total": 309474,
+      "file": "data/statistics/histories/l/luke.json",
+      "change_pct": -2.7,
+      "peak_year": 2014
+    },
+    {
+      "name": "Audrey",
+      "slug": "audrey",
+      "letter": "A",
+      "total": 302844,
+      "file": "data/statistics/histories/a/audrey.json",
+      "change_pct": 12.5,
+      "peak_year": 2015
+    },
+    {
+      "name": "Leonard",
+      "slug": "leonard",
+      "letter": "L",
+      "total": 294882,
+      "file": "data/statistics/histories/l/leonard.json",
+      "change_pct": 0.8,
+      "peak_year": 1921
+    },
+    {
+      "name": "Jackson",
+      "slug": "jackson",
+      "letter": "J",
+      "total": 284325,
+      "file": "data/statistics/histories/j/jackson.json",
+      "change_pct": 13.3,
+      "peak_year": 2013
+    },
+    {
+      "name": "Adrian",
+      "slug": "adrian",
+      "letter": "A",
+      "total": 278704,
+      "file": "data/statistics/histories/a/adrian.json",
+      "change_pct": -7.9,
+      "peak_year": 2008
+    },
+    {
+      "name": "Valerie",
+      "slug": "valerie",
+      "letter": "V",
+      "total": 269690,
+      "file": "data/statistics/histories/v/valerie.json",
+      "change_pct": -13.4,
+      "peak_year": 1959
+    },
+    {
+      "name": "Jayden",
+      "slug": "jayden",
+      "letter": "J",
+      "total": 265932,
+      "file": "data/statistics/histories/j/jayden.json",
+      "change_pct": 10.6,
+      "peak_year": 2009
+    },
+    {
+      "name": "Frederick",
+      "slug": "frederick",
+      "letter": "F",
+      "total": 265674,
+      "file": "data/statistics/histories/f/frederick.json",
+      "change_pct": 1.6,
+      "peak_year": 1951
+    },
+    {
+      "name": "Melanie",
+      "slug": "melanie",
+      "letter": "M",
+      "total": 258900,
+      "file": "data/statistics/histories/m/melanie.json",
+      "change_pct": -14.9,
+      "peak_year": 1972
+    },
+    {
+      "name": "Leah",
+      "slug": "leah",
+      "letter": "L",
+      "total": 249010,
+      "file": "data/statistics/histories/l/leah.json",
+      "change_pct": 15.0,
+      "peak_year": 2009
+    },
+    {
+      "name": "Caroline",
+      "slug": "caroline",
+      "letter": "C",
+      "total": 245308,
+      "file": "data/statistics/histories/c/caroline.json",
+      "change_pct": -11.2,
+      "peak_year": 2000
+    },
+    {
+      "name": "Alfred",
+      "slug": "alfred",
+      "letter": "A",
+      "total": 244549,
+      "file": "data/statistics/histories/a/alfred.json",
+      "change_pct": -15.0,
+      "peak_year": 1928
+    },
+    {
+      "name": "Riley",
+      "slug": "riley",
+      "letter": "R",
+      "total": 234542,
+      "file": "data/statistics/histories/r/riley.json",
+      "change_pct": -11.6,
+      "peak_year": 2008
+    },
+    {
+      "name": "Jeremiah",
+      "slug": "jeremiah",
+      "letter": "J",
+      "total": 218622,
+      "file": "data/statistics/histories/j/jeremiah.json",
+      "change_pct": 6.6,
+      "peak_year": 2010
+    },
+    {
+      "name": "Geraldine",
+      "slug": "geraldine",
+      "letter": "G",
+      "total": 211922,
+      "file": "data/statistics/histories/g/geraldine.json",
+      "change_pct": 11.4,
+      "peak_year": 1930
+    },
+    {
+      "name": "Lorraine",
+      "slug": "lorraine",
+      "letter": "L",
+      "total": 210440,
+      "file": "data/statistics/histories/l/lorraine.json",
+      "change_pct": 7.0,
+      "peak_year": 1928
+    },
+    {
+      "name": "Ray",
+      "slug": "ray",
+      "letter": "R",
+      "total": 209617,
+      "file": "data/statistics/histories/r/ray.json",
+      "change_pct": -11.5,
+      "peak_year": 1926
+    },
+    {
+      "name": "Claire",
+      "slug": "claire",
+      "letter": "C",
+      "total": 207278,
+      "file": "data/statistics/histories/c/claire.json",
+      "change_pct": 13.1,
+      "peak_year": 2016
+    },
+    {
+      "name": "Blake",
+      "slug": "blake",
+      "letter": "B",
+      "total": 201678,
+      "file": "data/statistics/histories/b/blake.json",
+      "change_pct": -14.6,
+      "peak_year": 2012
+    },
+    {
+      "name": "Leroy",
+      "slug": "leroy",
+      "letter": "L",
+      "total": 201592,
+      "file": "data/statistics/histories/l/leroy.json",
+      "change_pct": 6.3,
+      "peak_year": 1924
+    },
+    {
+      "name": "Jay",
+      "slug": "jay",
+      "letter": "J",
+      "total": 196436,
+      "file": "data/statistics/histories/j/jay.json",
+      "change_pct": -1.0,
+      "peak_year": 1960
+    },
+    {
+      "name": "Eileen",
+      "slug": "eileen",
+      "letter": "E",
+      "total": 189065,
+      "file": "data/statistics/histories/e/eileen.json",
+      "change_pct": 5.2,
+      "peak_year": 1947
+    },
+    {
+      "name": "Dominic",
+      "slug": "dominic",
+      "letter": "D",
+      "total": 188005,
+      "file": "data/statistics/histories/d/dominic.json",
+      "change_pct": 3.5,
+      "peak_year": 2013
+    },
+    {
+      "name": "Landon",
+      "slug": "landon",
+      "letter": "L",
+      "total": 181487,
+      "file": "data/statistics/histories/l/landon.json",
+      "change_pct": 12.7,
+      "peak_year": 2010
+    },
+    {
+      "name": "Jo",
+      "slug": "jo",
+      "letter": "J",
+      "total": 180821,
+      "file": "data/statistics/histories/j/jo.json",
+      "change_pct": 11.7,
+      "peak_year": 1954
+    },
+    {
+      "name": "Roberta",
+      "slug": "roberta",
+      "letter": "R",
+      "total": 172201,
+      "file": "data/statistics/histories/r/roberta.json",
+      "change_pct": 1.8,
+      "peak_year": 1953
+    },
+    {
+      "name": "Alma",
+      "slug": "alma",
+      "letter": "A",
+      "total": 164557,
+      "file": "data/statistics/histories/a/alma.json",
+      "change_pct": 0.3,
+      "peak_year": 1918
+    },
+    {
+      "name": "Max",
+      "slug": "max",
+      "letter": "M",
+      "total": 164310,
+      "file": "data/statistics/histories/m/max.json",
+      "change_pct": 14.8,
+      "peak_year": 2009
+    }
+  ],
+  "all_time_popular": [
+    {
+      "name": "James",
+      "slug": "james",
+      "letter": "J",
+      "total": 5250328,
+      "file": "data/statistics/histories/j/james.json",
+      "change_pct": -17.5,
+      "peak_year": 1947
+    },
+    {
+      "name": "John",
+      "slug": "john",
+      "letter": "J",
+      "total": 5187975,
+      "file": "data/statistics/histories/j/john.json",
+      "change_pct": -40.2,
+      "peak_year": 1947
+    },
+    {
+      "name": "Robert",
+      "slug": "robert",
+      "letter": "R",
+      "total": 4862085,
+      "file": "data/statistics/histories/r/robert.json",
+      "change_pct": -46.9,
+      "peak_year": 1947
+    },
+    {
+      "name": "Michael",
+      "slug": "michael",
+      "letter": "M",
+      "total": 4431942,
+      "file": "data/statistics/histories/m/michael.json",
+      "change_pct": -48.4,
+      "peak_year": 1957
+    },
+    {
+      "name": "William",
+      "slug": "william",
+      "letter": "W",
+      "total": 4194193,
+      "file": "data/statistics/histories/w/william.json",
+      "change_pct": -24.1,
+      "peak_year": 1947
+    },
+    {
+      "name": "Mary",
+      "slug": "mary",
+      "letter": "M",
+      "total": 4152044,
+      "file": "data/statistics/histories/m/mary.json",
+      "change_pct": -47.4,
+      "peak_year": 1921
+    },
+    {
+      "name": "David",
+      "slug": "david",
+      "letter": "D",
+      "total": 3675136,
+      "file": "data/statistics/histories/d/david.json",
+      "change_pct": -41.3,
+      "peak_year": 1955
+    },
+    {
+      "name": "Joseph",
+      "slug": "joseph",
+      "letter": "J",
+      "total": 2665333,
+      "file": "data/statistics/histories/j/joseph.json",
+      "change_pct": -46.0,
+      "peak_year": 1956
+    },
+    {
+      "name": "Richard",
+      "slug": "richard",
+      "letter": "R",
+      "total": 2583933,
+      "file": "data/statistics/histories/r/richard.json",
+      "change_pct": -50.6,
+      "peak_year": 1946
+    },
+    {
+      "name": "Charles",
+      "slug": "charles",
+      "letter": "C",
+      "total": 2435467,
+      "file": "data/statistics/histories/c/charles.json",
+      "change_pct": -11.3,
+      "peak_year": 1947
+    },
+    {
+      "name": "Thomas",
+      "slug": "thomas",
+      "letter": "T",
+      "total": 2353439,
+      "file": "data/statistics/histories/t/thomas.json",
+      "change_pct": -32.7,
+      "peak_year": 1952
+    },
+    {
+      "name": "Christopher",
+      "slug": "christopher",
+      "letter": "C",
+      "total": 2069127,
+      "file": "data/statistics/histories/c/christopher.json",
+      "change_pct": -56.2,
+      "peak_year": 1984
+    },
+    {
+      "name": "Daniel",
+      "slug": "daniel",
+      "letter": "D",
+      "total": 1974269,
+      "file": "data/statistics/histories/d/daniel.json",
+      "change_pct": -40.5,
+      "peak_year": 1985
+    },
+    {
+      "name": "Elizabeth",
+      "slug": "elizabeth",
+      "letter": "E",
+      "total": 1680071,
+      "file": "data/statistics/histories/e/elizabeth.json",
+      "change_pct": -34.7,
+      "peak_year": 1990
+    },
+    {
+      "name": "Matthew",
+      "slug": "matthew",
+      "letter": "M",
+      "total": 1645356,
+      "file": "data/statistics/histories/m/matthew.json",
+      "change_pct": -50.1,
+      "peak_year": 1983
+    },
+    {
+      "name": "Patricia",
+      "slug": "patricia",
+      "letter": "P",
+      "total": 1578204,
+      "file": "data/statistics/histories/p/patricia.json",
+      "change_pct": -64.9,
+      "peak_year": 1951
+    },
+    {
+      "name": "George",
+      "slug": "george",
+      "letter": "G",
+      "total": 1491438,
+      "file": "data/statistics/histories/g/george.json",
+      "change_pct": 0.1,
+      "peak_year": 1921
+    },
+    {
+      "name": "Anthony",
+      "slug": "anthony",
+      "letter": "A",
+      "total": 1482644,
+      "file": "data/statistics/histories/a/anthony.json",
+      "change_pct": -48.4,
+      "peak_year": 1990
+    },
+    {
+      "name": "Jennifer",
+      "slug": "jennifer",
+      "letter": "J",
+      "total": 1475444,
+      "file": "data/statistics/histories/j/jennifer.json",
+      "change_pct": -80.0,
+      "peak_year": 1972
+    },
+    {
+      "name": "Linda",
+      "slug": "linda",
+      "letter": "L",
+      "total": 1458232,
+      "file": "data/statistics/histories/l/linda.json",
+      "change_pct": -43.5,
+      "peak_year": 1947
+    },
+    {
+      "name": "Barbara",
+      "slug": "barbara",
+      "letter": "B",
+      "total": 1440187,
+      "file": "data/statistics/histories/b/barbara.json",
+      "change_pct": -32.8,
+      "peak_year": 1947
+    },
+    {
+      "name": "Donald",
+      "slug": "donald",
+      "letter": "D",
+      "total": 1419543,
+      "file": "data/statistics/histories/d/donald.json",
+      "change_pct": -49.8,
+      "peak_year": 1934
+    },
+    {
+      "name": "Paul",
+      "slug": "paul",
+      "letter": "P",
+      "total": 1401426,
+      "file": "data/statistics/histories/p/paul.json",
+      "change_pct": -43.6,
+      "peak_year": 1957
+    },
+    {
+      "name": "Mark",
+      "slug": "mark",
+      "letter": "M",
+      "total": 1363786,
+      "file": "data/statistics/histories/m/mark.json",
+      "change_pct": -48.5,
+      "peak_year": 1960
+    },
+    {
+      "name": "Andrew",
+      "slug": "andrew",
+      "letter": "A",
+      "total": 1324946,
+      "file": "data/statistics/histories/a/andrew.json",
+      "change_pct": -55.4,
+      "peak_year": 1987
+    },
+    {
+      "name": "Edward",
+      "slug": "edward",
+      "letter": "E",
+      "total": 1305711,
+      "file": "data/statistics/histories/e/edward.json",
+      "change_pct": -25.0,
+      "peak_year": 1924
+    },
+    {
+      "name": "Steven",
+      "slug": "steven",
+      "letter": "S",
+      "total": 1294961,
+      "file": "data/statistics/histories/s/steven.json",
+      "change_pct": -56.6,
+      "peak_year": 1956
+    },
+    {
+      "name": "Kenneth",
+      "slug": "kenneth",
+      "letter": "K",
+      "total": 1286919,
+      "file": "data/statistics/histories/k/kenneth.json",
+      "change_pct": -46.3,
+      "peak_year": 1957
+    },
+    {
+      "name": "Margaret",
+      "slug": "margaret",
+      "letter": "M",
+      "total": 1263718,
+      "file": "data/statistics/histories/m/margaret.json",
+      "change_pct": -14.2,
+      "peak_year": 1921
+    },
+    {
+      "name": "Joshua",
+      "slug": "joshua",
+      "letter": "J",
+      "total": 1243643,
+      "file": "data/statistics/histories/j/joshua.json",
+      "change_pct": -60.6,
+      "peak_year": 1989
+    },
+    {
+      "name": "Kevin",
+      "slug": "kevin",
+      "letter": "K",
+      "total": 1186333,
+      "file": "data/statistics/histories/k/kevin.json",
+      "change_pct": -61.6,
+      "peak_year": 1963
+    },
+    {
+      "name": "Brian",
+      "slug": "brian",
+      "letter": "B",
+      "total": 1176194,
+      "file": "data/statistics/histories/b/brian.json",
+      "change_pct": -70.6,
+      "peak_year": 1972
+    },
+    {
+      "name": "Susan",
+      "slug": "susan",
+      "letter": "S",
+      "total": 1125526,
+      "file": "data/statistics/histories/s/susan.json",
+      "change_pct": -46.6,
+      "peak_year": 1955
+    },
+    {
+      "name": "Dorothy",
+      "slug": "dorothy",
+      "letter": "D",
+      "total": 1114423,
+      "file": "data/statistics/histories/d/dorothy.json",
+      "change_pct": 70.0,
+      "peak_year": 1924
+    },
+    {
+      "name": "Sarah",
+      "slug": "sarah",
+      "letter": "S",
+      "total": 1096266,
+      "file": "data/statistics/histories/s/sarah.json",
+      "change_pct": -66.7,
+      "peak_year": 1982
+    },
+    {
+      "name": "Ronald",
+      "slug": "ronald",
+      "letter": "R",
+      "total": 1085096,
+      "file": "data/statistics/histories/r/ronald.json",
+      "change_pct": -51.1,
+      "peak_year": 1947
+    },
+    {
+      "name": "Timothy",
+      "slug": "timothy",
+      "letter": "T",
+      "total": 1084961,
+      "file": "data/statistics/histories/t/timothy.json",
+      "change_pct": -51.4,
+      "peak_year": 1959
+    },
+    {
+      "name": "Jessica",
+      "slug": "jessica",
+      "letter": "J",
+      "total": 1053323,
+      "file": "data/statistics/histories/j/jessica.json",
+      "change_pct": -83.6,
+      "peak_year": 1987
+    },
+    {
+      "name": "Jason",
+      "slug": "jason",
+      "letter": "J",
+      "total": 1052348,
+      "file": "data/statistics/histories/j/jason.json",
+      "change_pct": -50.4,
+      "peak_year": 1977
+    },
+    {
+      "name": "Helen",
+      "slug": "helen",
+      "letter": "H",
+      "total": 1025891,
+      "file": "data/statistics/histories/h/helen.json",
+      "change_pct": -15.1,
+      "peak_year": 1918
+    },
+    {
+      "name": "Nancy",
+      "slug": "nancy",
+      "letter": "N",
+      "total": 1006806,
+      "file": "data/statistics/histories/n/nancy.json",
+      "change_pct": -67.2,
+      "peak_year": 1947
+    },
+    {
+      "name": "Betty",
+      "slug": "betty",
+      "letter": "B",
+      "total": 1004372,
+      "file": "data/statistics/histories/b/betty.json",
+      "change_pct": 26.3,
+      "peak_year": 1930
+    },
+    {
+      "name": "Karen",
+      "slug": "karen",
+      "letter": "K",
+      "total": 990396,
+      "file": "data/statistics/histories/k/karen.json",
+      "change_pct": -71.1,
+      "peak_year": 1957
+    },
+    {
+      "name": "Ryan",
+      "slug": "ryan",
+      "letter": "R",
+      "total": 983422,
+      "file": "data/statistics/histories/r/ryan.json",
+      "change_pct": -53.0,
+      "peak_year": 1985
+    },
+    {
+      "name": "Jeffrey",
+      "slug": "jeffrey",
+      "letter": "J",
+      "total": 981929,
+      "file": "data/statistics/histories/j/jeffrey.json",
+      "change_pct": -57.2,
+      "peak_year": 1962
+    },
+    {
+      "name": "Jacob",
+      "slug": "jacob",
+      "letter": "J",
+      "total": 977550,
+      "file": "data/statistics/histories/j/jacob.json",
+      "change_pct": -49.1,
+      "peak_year": 1998
+    },
+    {
+      "name": "Lisa",
+      "slug": "lisa",
+      "letter": "L",
+      "total": 969467,
+      "file": "data/statistics/histories/l/lisa.json",
+      "change_pct": -53.0,
+      "peak_year": 1965
+    },
+    {
+      "name": "Nicholas",
+      "slug": "nicholas",
+      "letter": "N",
+      "total": 922950,
+      "file": "data/statistics/histories/n/nicholas.json",
+      "change_pct": -67.2,
+      "peak_year": 1995
+    },
+    {
+      "name": "Frank",
+      "slug": "frank",
+      "letter": "F",
+      "total": 919343,
+      "file": "data/statistics/histories/f/frank.json",
+      "change_pct": -39.7,
+      "peak_year": 1918
+    },
+    {
+      "name": "Anna",
+      "slug": "anna",
+      "letter": "A",
+      "total": 912212,
+      "file": "data/statistics/histories/a/anna.json",
+      "change_pct": -49.6,
+      "peak_year": 1918
+    },
+    {
+      "name": "Gary",
+      "slug": "gary",
+      "letter": "G",
+      "total": 905022,
+      "file": "data/statistics/histories/g/gary.json",
+      "change_pct": -55.8,
+      "peak_year": 1952
+    },
+    {
+      "name": "Eric",
+      "slug": "eric",
+      "letter": "E",
+      "total": 890502,
+      "file": "data/statistics/histories/e/eric.json",
+      "change_pct": -60.6,
+      "peak_year": 1970
+    },
+    {
+      "name": "Emily",
+      "slug": "emily",
+      "letter": "E",
+      "total": 886731,
+      "file": "data/statistics/histories/e/emily.json",
+      "change_pct": -54.1,
+      "peak_year": 1999
+    },
+    {
+      "name": "Sandra",
+      "slug": "sandra",
+      "letter": "S",
+      "total": 877775,
+      "file": "data/statistics/histories/s/sandra.json",
+      "change_pct": -67.1,
+      "peak_year": 1947
+    },
+    {
+      "name": "Ashley",
+      "slug": "ashley",
+      "letter": "A",
+      "total": 871554,
+      "file": "data/statistics/histories/a/ashley.json",
+      "change_pct": -75.9,
+      "peak_year": 1987
+    },
+    {
+      "name": "Jonathan",
+      "slug": "jonathan",
+      "letter": "J",
+      "total": 866440,
+      "file": "data/statistics/histories/j/jonathan.json",
+      "change_pct": -52.1,
+      "peak_year": 1988
+    },
+    {
+      "name": "Stephen",
+      "slug": "stephen",
+      "letter": "S",
+      "total": 865933,
+      "file": "data/statistics/histories/s/stephen.json",
+      "change_pct": -55.1,
+      "peak_year": 1952
+    },
+    {
+      "name": "Kimberly",
+      "slug": "kimberly",
+      "letter": "K",
+      "total": 848338,
+      "file": "data/statistics/histories/k/kimberly.json",
+      "change_pct": -51.6,
+      "peak_year": 1970
+    },
+    {
+      "name": "Ruth",
+      "slug": "ruth",
+      "letter": "R",
+      "total": 835282,
+      "file": "data/statistics/histories/r/ruth.json",
+      "change_pct": 32.3,
+      "peak_year": 1920
+    },
+    {
+      "name": "Donna",
+      "slug": "donna",
+      "letter": "D",
+      "total": 833664,
+      "file": "data/statistics/histories/d/donna.json",
+      "change_pct": -53.4,
+      "peak_year": 1959
+    },
+    {
+      "name": "Carol",
+      "slug": "carol",
+      "letter": "C",
+      "total": 825422,
+      "file": "data/statistics/histories/c/carol.json",
+      "change_pct": -55.5,
+      "peak_year": 1946
+    },
+    {
+      "name": "Michelle",
+      "slug": "michelle",
+      "letter": "M",
+      "total": 818309,
+      "file": "data/statistics/histories/m/michelle.json",
+      "change_pct": -66.2,
+      "peak_year": 1969
+    },
+    {
+      "name": "Larry",
+      "slug": "larry",
+      "letter": "L",
+      "total": 810710,
+      "file": "data/statistics/histories/l/larry.json",
+      "change_pct": -50.3,
+      "peak_year": 1947
+    },
+    {
+      "name": "Benjamin",
+      "slug": "benjamin",
+      "letter": "B",
+      "total": 809484,
+      "file": "data/statistics/histories/b/benjamin.json",
+      "change_pct": -6.6,
+      "peak_year": 1989
+    },
+    {
+      "name": "Samuel",
+      "slug": "samuel",
+      "letter": "S",
+      "total": 806135,
+      "file": "data/statistics/histories/s/samuel.json",
+      "change_pct": -27.1,
+      "peak_year": 2001
+    },
+    {
+      "name": "Laura",
+      "slug": "laura",
+      "letter": "L",
+      "total": 802667,
+      "file": "data/statistics/histories/l/laura.json",
+      "change_pct": -60.6,
+      "peak_year": 1964
+    },
+    {
+      "name": "Amanda",
+      "slug": "amanda",
+      "letter": "A",
+      "total": 791503,
+      "file": "data/statistics/histories/a/amanda.json",
+      "change_pct": -79.0,
+      "peak_year": 1987
+    },
+    {
+      "name": "Justin",
+      "slug": "justin",
+      "letter": "J",
+      "total": 790895,
+      "file": "data/statistics/histories/j/justin.json",
+      "change_pct": -68.6,
+      "peak_year": 1988
+    },
+    {
+      "name": "Raymond",
+      "slug": "raymond",
+      "letter": "R",
+      "total": 781579,
+      "file": "data/statistics/histories/r/raymond.json",
+      "change_pct": -39.6,
+      "peak_year": 1924
+    },
+    {
+      "name": "Scott",
+      "slug": "scott",
+      "letter": "S",
+      "total": 776536,
+      "file": "data/statistics/histories/s/scott.json",
+      "change_pct": -61.3,
+      "peak_year": 1971
+    },
+    {
+      "name": "Brandon",
+      "slug": "brandon",
+      "letter": "B",
+      "total": 771703,
+      "file": "data/statistics/histories/b/brandon.json",
+      "change_pct": -69.1,
+      "peak_year": 1992
+    },
+    {
+      "name": "Melissa",
+      "slug": "melissa",
+      "letter": "M",
+      "total": 761045,
+      "file": "data/statistics/histories/m/melissa.json",
+      "change_pct": -61.6,
+      "peak_year": 1979
+    },
+    {
+      "name": "Rebecca",
+      "slug": "rebecca",
+      "letter": "R",
+      "total": 756239,
+      "file": "data/statistics/histories/r/rebecca.json",
+      "change_pct": -64.5,
+      "peak_year": 1981
+    },
+    {
+      "name": "Emma",
+      "slug": "emma",
+      "letter": "E",
+      "total": 751604,
+      "file": "data/statistics/histories/e/emma.json",
+      "change_pct": 0.0,
+      "peak_year": 2003
+    },
+    {
+      "name": "Henry",
+      "slug": "henry",
+      "letter": "H",
+      "total": 749757,
+      "file": "data/statistics/histories/h/henry.json",
+      "change_pct": 128.7,
+      "peak_year": 1921
+    },
+    {
+      "name": "Stephanie",
+      "slug": "stephanie",
+      "letter": "S",
+      "total": 746652,
+      "file": "data/statistics/histories/s/stephanie.json",
+      "change_pct": -73.5,
+      "peak_year": 1990
+    },
+    {
+      "name": "Deborah",
+      "slug": "deborah",
+      "letter": "D",
+      "total": 743833,
+      "file": "data/statistics/histories/d/deborah.json",
+      "change_pct": -23.7,
+      "peak_year": 1954
+    },
+    {
+      "name": "Jack",
+      "slug": "jack",
+      "letter": "J",
+      "total": 742329,
+      "file": "data/statistics/histories/j/jack.json",
+      "change_pct": -9.0,
+      "peak_year": 1927
+    },
+    {
+      "name": "Sharon",
+      "slug": "sharon",
+      "letter": "S",
+      "total": 725750,
+      "file": "data/statistics/histories/s/sharon.json",
+      "change_pct": -49.6,
+      "peak_year": 1947
+    },
+    {
+      "name": "Alexander",
+      "slug": "alexander",
+      "letter": "A",
+      "total": 725700,
+      "file": "data/statistics/histories/a/alexander.json",
+      "change_pct": -28.9,
+      "peak_year": 1993
+    },
+    {
+      "name": "Kathleen",
+      "slug": "kathleen",
+      "letter": "K",
+      "total": 714900,
+      "file": "data/statistics/histories/k/kathleen.json",
+      "change_pct": -66.0,
+      "peak_year": 1951
+    },
+    {
+      "name": "Gregory",
+      "slug": "gregory",
+      "letter": "G",
+      "total": 713688,
+      "file": "data/statistics/histories/g/gregory.json",
+      "change_pct": -54.1,
+      "peak_year": 1962
+    },
+    {
+      "name": "Cynthia",
+      "slug": "cynthia",
+      "letter": "C",
+      "total": 712830,
+      "file": "data/statistics/histories/c/cynthia.json",
+      "change_pct": -66.0,
+      "peak_year": 1957
+    },
+    {
+      "name": "Amy",
+      "slug": "amy",
+      "letter": "A",
+      "total": 700909,
+      "file": "data/statistics/histories/a/amy.json",
+      "change_pct": -36.6,
+      "peak_year": 1975
+    },
+    {
+      "name": "Shirley",
+      "slug": "shirley",
+      "letter": "S",
+      "total": 695640,
+      "file": "data/statistics/histories/s/shirley.json",
+      "change_pct": -40.8,
+      "peak_year": 1935
+    },
+    {
+      "name": "Patrick",
+      "slug": "patrick",
+      "letter": "P",
+      "total": 686279,
+      "file": "data/statistics/histories/p/patrick.json",
+      "change_pct": -48.6,
+      "peak_year": 1964
+    },
+    {
+      "name": "Angela",
+      "slug": "angela",
+      "letter": "A",
+      "total": 673457,
+      "file": "data/statistics/histories/a/angela.json",
+      "change_pct": -53.4,
+      "peak_year": 1971
+    },
+    {
+      "name": "Catherine",
+      "slug": "catherine",
+      "letter": "C",
+      "total": 667654,
+      "file": "data/statistics/histories/c/catherine.json",
+      "change_pct": -49.0,
+      "peak_year": 1956
+    },
+    {
+      "name": "Virginia",
+      "slug": "virginia",
+      "letter": "V",
+      "total": 653775,
+      "file": "data/statistics/histories/v/virginia.json",
+      "change_pct": -17.8,
+      "peak_year": 1922
+    },
+    {
+      "name": "Katherine",
+      "slug": "katherine",
+      "letter": "K",
+      "total": 649297,
+      "file": "data/statistics/histories/k/katherine.json",
+      "change_pct": -54.8,
+      "peak_year": 1990
+    },
+    {
+      "name": "Walter",
+      "slug": "walter",
+      "letter": "W",
+      "total": 632140,
+      "file": "data/statistics/histories/w/walter.json",
+      "change_pct": 37.6,
+      "peak_year": 1918
+    },
+    {
+      "name": "Jerry",
+      "slug": "jerry",
+      "letter": "J",
+      "total": 631841,
+      "file": "data/statistics/histories/j/jerry.json",
+      "change_pct": -50.9,
+      "peak_year": 1947
+    },
+    {
+      "name": "Evelyn",
+      "slug": "evelyn",
+      "letter": "E",
+      "total": 623279,
+      "file": "data/statistics/histories/e/evelyn.json",
+      "change_pct": 118.0,
+      "peak_year": 1921
+    },
+    {
+      "name": "Dennis",
+      "slug": "dennis",
+      "letter": "D",
+      "total": 622907,
+      "file": "data/statistics/histories/d/dennis.json",
+      "change_pct": -48.3,
+      "peak_year": 1952
+    },
+    {
+      "name": "Tyler",
+      "slug": "tyler",
+      "letter": "T",
+      "total": 617632,
+      "file": "data/statistics/histories/t/tyler.json",
+      "change_pct": -70.0,
+      "peak_year": 1994
+    },
+    {
+      "name": "Aaron",
+      "slug": "aaron",
+      "letter": "A",
+      "total": 610436,
+      "file": "data/statistics/histories/a/aaron.json",
+      "change_pct": -26.6,
+      "peak_year": 1989
+    },
+    {
+      "name": "Brenda",
+      "slug": "brenda",
+      "letter": "B",
+      "total": 610223,
+      "file": "data/statistics/histories/b/brenda.json",
+      "change_pct": -75.8,
+      "peak_year": 1957
+    },
+    {
+      "name": "Frances",
+      "slug": "frances",
+      "letter": "F",
+      "total": 598903,
+      "file": "data/statistics/histories/f/frances.json",
+      "change_pct": 52.7,
+      "peak_year": 1918
+    },
+    {
+      "name": "Pamela",
+      "slug": "pamela",
+      "letter": "P",
+      "total": 596281,
+      "file": "data/statistics/histories/p/pamela.json",
+      "change_pct": -68.1,
+      "peak_year": 1954
+    },
+    {
+      "name": "Willie",
+      "slug": "willie",
+      "letter": "W",
+      "total": 596072,
+      "file": "data/statistics/histories/w/willie.json",
+      "change_pct": -46.7,
+      "peak_year": 1925
+    }
+  ],
+  "generated_from_top": 1500
+}

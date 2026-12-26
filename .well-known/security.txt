@@ -1,0 +1,4 @@
+Contact: mailto:sakibhtml323@gmail.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en
+Canonical: https://sakibhtml323-source.github.io/NAMEATLAS/.well-known/security.txt

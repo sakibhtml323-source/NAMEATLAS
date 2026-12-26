@@ -1,0 +1,50 @@
+[
+ {
+  "id": "ENV-1",
+  "name": "Real Android devices (low-end and mid-range) and real mobile hardware",
+  "status": "NOT TESTED",
+  "error": "No Android device or emulator is available here. What was run instead is emulation, not a device: Chromium at 390px with touch, Lighthouse mobile (simulated slow-4G network + 4x CPU slowdown), and CDP Fast-3G / Slow-3G network throttling for the search (tests/perf_search.js). Real memory pressure on a 1-2 GB phone was not measured; the heap figures are Chromium desktop JS heap after GC."
+ },
+ {
+  "id": "ENV-2",
+  "name": "Manual screen-reader test (NVDA/JAWS/VoiceOver/TalkBack)",
+  "status": "NOT TESTED",
+  "error": "Requires a human with assistive technology. Only automated axe-core scans (including the new states: recently viewed, banners, search opt-in) and scripted keyboard checks were run; automated scans catch only part of WCAG issues."
+ },
+ {
+  "id": "ENV-3",
+  "name": "Structured-data validation with Google Rich Results Test / schema.org validator",
+  "status": "BLOCKED",
+  "error": "The validators are web services and the sandbox network allows only package registries and GitHub. Every JSON-LD block is parsed as valid JSON, has schema.org @context and @type, and FAQ text equals visible text (tests/seo_aeo_geo.py, tests/browser_v140.js), but nothing was validated against Google's rules."
+ },
+ {
+  "id": "ENV-4",
+  "name": "Live production check at https://sakibhtml323-source.github.io/NAMEATLAS/",
+  "status": "BLOCKED",
+  "error": "This package has not been pushed (no GitHub credentials here). The GitHub main branch holds only LICENSE (AGPL-3.0) and a one-line README (commit 2906b46). The sandbox cannot resolve the github.io host, so the live site was not checked. GitHub Pages behaviour (gzip, caching headers, case-sensitive paths) was tested only through the local project-path server tests/ghpages_server.py."
+ },
+ {
+  "id": "ENV-5",
+  "name": "Field Core Web Vitals (real users: LCP, INP, CLS) and WebPageTest",
+  "status": "NOT TESTED",
+  "error": "Lab only: Lighthouse 13.9.0 mobile gave LCP 1.7-1.8 s, CLS 0-0.001, TBT 10-30 ms on the home and a name page ((Lighthouse evidence removed in 2.0.8)). INP is a field metric and was not measured; TBT is only a lab proxy. No WebPageTest run. No field data exists before the site is live."
+ },
+ {
+  "id": "ENV-6",
+  "name": "Install Firefox and WebKit for Playwright",
+  "status": "BLOCKED",
+  "error": "npx playwright install firefox failed with a download error again in this build (the sandbox allows package registries and GitHub, not Playwright's browser CDN). Firefox and WebKit results are therefore NOT TESTED; run python3 tests/run_all.py --only firefox,webkit on a machine with those browsers."
+ },
+ {
+  "id": "ENV-7",
+  "name": "Search Console indexing, keyword volumes and AI-search citation",
+  "status": "NOT TESTED",
+  "error": "Needs the deployed site and weeks of crawling, and Search Console / Keyword Planner / Trends access. No search volume, ranking, indexing or citation result is claimed or shown anywhere in this release."
+ },
+ {
+  "id": "ENV-8",
+  "name": "Official trademark register search for NAMEATLAS (WIPO, EUIPO, USPTO, national office)",
+  "status": "NOT TESTED",
+  "error": "No access to the registers from this environment. See OWNERSHIP_AND_TRADEMARK.md for what the owner must search."
+ }
+]

@@ -1,0 +1,7 @@
+Comparison of every file under data/ between the v1.3.3 production archive and the v1.4.0 tree (SHA-256):
+files in v1.3.3: 1873
+files in v1.4.0:  1873
+identical:       1873
+changed:         0
+added:           0
+removed:         0

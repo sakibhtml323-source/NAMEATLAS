@@ -1,0 +1,2150 @@
+{
+ "release": "2.0.20",
+ "generated_utc": "2026-12-24 10:09:48",
+ "host": {
+  "python": "3.12.3",
+  "node": "v22.24.0",
+  "playwright": "1.63.0",
+  "os": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39"
+ },
+ "totals": {
+  "PASS": 256,
+  "FAIL": 0,
+  "BLOCKED": 11,
+  "NOT TESTED": 5,
+  "NOT APPLICABLE": 0
+ },
+ "by_suite": {
+  "legacy": {
+   "PASS": 2,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "unit": {
+   "PASS": 63,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "data": {
+   "PASS": 31,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "site": {
+   "PASS": 46,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "seo_aeo_geo": {
+   "PASS": 30,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "browser:chromium": {
+   "PASS": 58,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "resilience:chromium": {
+   "PASS": 12,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "layout": {
+   "PASS": 7,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "regress": {
+   "PASS": 7,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "firefox": {
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 4,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "webkit": {
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 4,
+   "NOT TESTED": 0,
+   "NOT APPLICABLE": 0
+  },
+  "environment": {
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 3,
+   "NOT TESTED": 5,
+   "NOT APPLICABLE": 0
+  }
+ },
+ "fully_verified": false,
+ "tests": [
+  {
+   "suite": "legacy",
+   "id": "LEG",
+   "name": "legacy test.js (13 checks)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "legacy",
+   "id": "LEG",
+   "name": "legacy audit.py",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-02",
+   "name": "escapeHtml keeps 0 and \"0\", returns \"\" only for null/undefined/empty",
+   "status": "PASS",
+   "ms": 3,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-03",
+   "name": "escapeHtml neutralises < > & \" ' (safe in text AND quoted attributes)",
+   "status": "PASS",
+   "ms": 1,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-03",
+   "name": "renderNameCard cannot be broken out of an attribute by a hostile name",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-02",
+   "name": "fold: accents, case, whitespace, null",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "loadAllData succeeds and returns true",
+   "status": "PASS",
+   "ms": 14,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "concurrent loadAllData calls share ONE set of requests (no duplicates)",
+   "status": "PASS",
+   "ms": 12,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "HTTP 404 on a data file -> resolves false and shows a visible alert with Retry",
+   "status": "PASS",
+   "ms": 10,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "invalid JSON -> resolves false (no unhandled rejection, no silent empty data)",
+   "status": "PASS",
+   "ms": 5,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "network failure -> false; a later call retries and succeeds once the network is back",
+   "status": "PASS",
+   "ms": 18,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "wrong data shape (object instead of array) is rejected, not used",
+   "status": "PASS",
+   "ms": 9,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "loadIndex: failure -> [] + failed flag; next call retries and succeeds",
+   "status": "PASS",
+   "ms": 344,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "loadIndex tolerates CRLF, blank lines and a trailing newline",
+   "status": "PASS",
+   "ms": 16,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "concurrent loadBabyShard calls fetch each shard file once",
+   "status": "PASS",
+   "ms": 74,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "loadBabyShard REJECTS on a broken shard (so pages can say \"could not load\", not \"not found\")",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-03",
+   "name": "loadBabyShard resolves [] for a letter with no shard",
+   "status": "PASS",
+   "ms": 1,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "loadFullCatalog makes EVERY catalog row reachable in browse (name+gender), none duplicated",
+   "status": "PASS",
+   "ms": 750,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "concurrent loadFullCatalog calls do not append the catalog twice",
+   "status": "PASS",
+   "ms": 542,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "filters combine (gender + letter + length + query) and each result satisfies every filter",
+   "status": "PASS",
+   "ms": 608,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "ending-letter filter works on the whole catalog",
+   "status": "PASS",
+   "ms": 525,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "names that begin with an apostrophe/accent file under their letter (alphabet browse reaches them)",
+   "status": "PASS",
+   "ms": 539,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "filterBabyNames never hands out the shared cached array (mutating a result is harmless)",
+   "status": "PASS",
+   "ms": 16,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "unusual filter input never throws (null, numbers, unicode, very long query)",
+   "status": "PASS",
+   "ms": 642,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "filterInfo tells the UI when theme/syllable filters reach only profiled names",
+   "status": "PASS",
+   "ms": 472,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "query filter is accent/case insensitive and understands Bangla",
+   "status": "PASS",
+   "ms": 596,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "catalog rows built in the browser use the SAME length/startsWith/endsWith as the data files (full sweep)",
+   "status": "PASS",
+   "ms": 1598,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "R-18",
+   "name": "an exact id beats another record with that NAME (baby and pet, all colliding ids)",
+   "status": "PASS",
+   "ms": 1887,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "R-18",
+   "name": "letter filters including Other reach every row; pet style filter ignores case; accent variants are searchable",
+   "status": "PASS",
+   "ms": 752,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "getBabyById resolves names stored in the OTHER shard whose id starts with a letter (was 1,529 broken ids)",
+   "status": "PASS",
+   "ms": 153,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "getBabyById resolves a MERGED id to the kept record, and returns null for unknown / empty",
+   "status": "PASS",
+   "ms": 196,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "B-01",
+   "name": "EVERY catalog id and merged id resolves through getBabyById shard logic (full sweep, 181,569 ids)",
+   "status": "PASS",
+   "ms": 949,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-09",
+   "name": "searchLarge: exact, prefix, accent, Bangla, empty, unusual and 50k-char queries",
+   "status": "PASS",
+   "ms": 1087,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-09",
+   "name": "searchLarge finds catalog-only names (not just curated) and does not rescan the catalog twice after loadFullCatalog",
+   "status": "PASS",
+   "ms": 575,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-10",
+   "name": "generator shuffle is unbiased (Fisher-Yates): every ordering of a 4-name pool appears ~1/24 of the time",
+   "status": "PASS",
+   "ms": 15824,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-10",
+   "name": "generators return [] (not unrelated names) when no name matches; pets: shared data is never reordered",
+   "status": "PASS",
+   "ms": 21,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-11",
+   "name": "recommendSimilar / suggestMiddleNames / recommendSiblingPairs: arrays, exclude self, respect limit",
+   "status": "PASS",
+   "ms": 32,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-11",
+   "name": "importFavorites: valid file merges, duplicates skipped, bad entries skipped",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-11",
+   "name": "importFavorites rejects: not JSON, wrong shape, non-string, oversized; caps at 1000 entries",
+   "status": "PASS",
+   "ms": 4,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-03",
+   "name": "importFavorites keeps only id/type/name (extra hostile fields are dropped) and over-long values are rejected",
+   "status": "PASS",
+   "ms": 1,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-11",
+   "name": "corrupt localStorage never throws: favorites + compare ignore garbage",
+   "status": "PASS",
+   "ms": 6,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "N-04",
+   "name": "comparison: add, remove, max 4, clearCompare, isCompared - all through one API",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "N-04",
+   "name": "favorites: toggle, clearFavorites; storage-denied mode does not throw",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "N-01",
+   "name": "dead functions search()/advancedSearch() are gone and nothing else in the site references them",
+   "status": "PASS",
+   "ms": 8,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "S-11",
+   "name": "public API surface is complete",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V14-01",
+   "name": "suggestSimilar: typos, swaps and missing letters point at real names; short, empty, hostile and 50k-char queries return []",
+   "status": "PASS",
+   "ms": 5871,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V14-02",
+   "name": "recent searches: add, de-duplicate (case-insensitive), cap at 8, clear; control characters and oversize input are sanitised",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V14-03",
+   "name": "recent searches: corrupt or hostile stored values are ignored; storage-denied mode never throws",
+   "status": "PASS",
+   "ms": 6,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V14-04",
+   "name": "search result dropdown: a no-match query shows \"Did you mean\" links and browse links; recent searches render escaped",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U01",
+   "name": "segments: the 27 files hold exactly the rows of search-names.tsv (no row lost, added or altered) and every row sits in the segment its key names",
+   "status": "PASS",
+   "ms": 1001,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U02",
+   "name": "segmented search is lossless: for 50 queries the segment-first hits are the exact top of the complete result and more() equals the old full search",
+   "status": "PASS",
+   "ms": 39867,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U03",
+   "name": "a typed prefix fetches ONE small segment, not the 3.9 MB index; a loaded index is reused without any fetch",
+   "status": "PASS",
+   "ms": 353,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U04",
+   "name": "memory lifecycle: at most 6 segments stay cached; the least recently used is re-fetched on demand",
+   "status": "PASS",
+   "ms": 137,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U05",
+   "name": "segment failures are honest: 404 / network error -> the curated hits still work, the failure flag is set, and the next search retries",
+   "status": "PASS",
+   "ms": 98,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U06",
+   "name": "Bengali queries (phonetic match over every name) use the complete index and equal the old full search",
+   "status": "PASS",
+   "ms": 2293,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U07",
+   "name": "search segments are listed in the manifest with matching row counts",
+   "status": "PASS",
+   "ms": 29,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U08",
+   "name": "service worker: normal online fetch is saved for offline use; a full-storage error frees the oldest half and retries once, never breaks the page",
+   "status": "PASS",
+   "ms": 41,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U09",
+   "name": "recently viewed: newest first, de-duplicated by page, capped at 8, hostile / malformed values rejected, storage-denied mode never throws",
+   "status": "PASS",
+   "ms": 3,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V20-U10",
+   "name": "recently viewed: corrupt or hostile stored JSON is ignored (wrong type, bad paths, markup in names), valid entries survive",
+   "status": "PASS",
+   "ms": 1,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V201-U01",
+   "name": "near() and editDistance2() agree with a plain Damerau-Levenshtein (optimal string alignment) reference on 6,000 random pairs, including swapped neighbours",
+   "status": "PASS",
+   "ms": 24,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V201-U02",
+   "name": "search: a name typed with two neighbouring letters swapped now finds the name (Jonh -> John, Aman -> Amna) and ranks it below real matches",
+   "status": "PASS",
+   "ms": 614,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V201-U03",
+   "name": "pet links: for all 414 records petUrl() is the page that shows exactly that record; a merged multi-animal hit goes to the name page; without the map it falls back to the dynamic page BY ID, never to a wrong page",
+   "status": "PASS",
+   "ms": 52,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V201-U04",
+   "name": "segmented search stays lossless: 300 more queries (every curated variant and nickname, random prefixes, typos) - whenever the first-letter answer is \"complete\" it equals the full search; otherwise its strong hits are the top of the full result",
+   "status": "PASS",
+   "ms": 12976,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V201-U05",
+   "name": "service worker precaches the home page so the first offline visit of \"/\" works",
+   "status": "PASS",
+   "ms": 0,
+   "error": ""
+  },
+  {
+   "suite": "unit",
+   "id": "V201-U06",
+   "name": "card rendering never produces an empty gender class and survives odd gender values",
+   "status": "PASS",
+   "ms": 2,
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-01",
+   "name": "every shard parses; manifest counts match; total rows == catalog-stats == search index",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-02",
+   "name": "ids unique, non-empty, URL-safe",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-02",
+   "name": "slugs present on every record (uniqueness reported in DATA_RECONCILIATION)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "B-02",
+   "name": "no name is empty or has leading/trailing space or hyphen, or control characters",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "B-02",
+   "name": "legitimate inner hyphens are preserved (e.g. Abd-al-Rahman, Mary-Jane style names still exist)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "B-02",
+   "name": "ids/slugs of trimmed records were NOT changed (original_name kept, id intact)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "S-11",
+   "name": "every name <=80 chars and id <=120 (favorites/import validation limits)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-03",
+   "name": "gender in {boy,girl,unisex}",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-03",
+   "name": "name is a string; meaning/origin are strings when present; no placeholder text invented",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-03",
+   "name": "length field = number of letters/marks in the name (spaces, hyphens, apostrophes excluded)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-03",
+   "name": "startsWith/endsWith fields agree with the name where present",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-03",
+   "name": "names are Unicode NFC (matching/filtering is consistent)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-04",
+   "name": "search index rows match shard records (id, name, gender)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-04",
+   "name": "no name contains a tab/newline that could corrupt the TSV index",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-05",
+   "name": "no merged id is also a standalone record; every merged id is unique",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-05",
+   "name": "merge log is cumulative: entries == rows folded via source_history == merged ids",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-05",
+   "name": "each folded row keeps its full original record (nothing silently deleted)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-05",
+   "name": "no remaining duplicates by (normalised name, gender)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "D-05",
+   "name": "duplicate-name analysis: every repeat of a name is a different gender (legitimate)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "LIC",
+   "name": "every record has a license OR is flagged provenance_status=needs_review (0 unlicensed expected)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "P-01",
+   "name": "pets: ids unique, required fields present, counts match stats",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "P-01",
+   "name": "pets: unique names (297) != records (414): homepage says unique names, README says entries",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "P-02",
+   "name": "every unique pet name has a detail page; every pet-name/ folder belongs to a real pet",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "P-02",
+   "name": "pet animal-variant pages (name-animal) match a real name+animal pair",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "C-01",
+   "name": "curated profiles: ids unique, required fields; every related[] reference resolves (curated OR full catalog)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "C-01",
+   "name": "static-names.json entries all have a name/<id>/index.html page and vice-versa",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "S-07",
+   "name": "scripts/stats.py --check: manifest, meta, dashboard, statistics manifest, homepage, README, llms.txt agree with the data",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "S-07",
+   "name": "RELEASE_MANIFEST baby_rows == shard rows (was 181,204 vs 181,179)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "S-08",
+   "name": "pet counts reconcile: 414 records / 297 unique names / 12 animal types / homepage says unique names",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "V-01",
+   "name": "scripts/validate_data.py exits 0 on the shipped data (no critical data error)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "data",
+   "id": "V-02",
+   "name": "scripts/validate_data.py --self-test: the validator rejects duplicate ids, bad gender, invented meaning, dangling references, non-NFC names and missing licences",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-1",
+   "name": "sitemap: 1089 URLs all use the production base and map to a shipped file",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-1",
+   "name": "sitemap: no duplicate URLs, no noindex page listed",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-1",
+   "name": "every indexable page is in the sitemap",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-1",
+   "name": "sitemap index lists sub-sitemaps that exist",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-2",
+   "name": "robots.txt points at the production sitemap and allows crawling",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-3",
+   "name": "every indexable page has a canonical equal to its own production URL",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-3",
+   "name": "a noindex page may only point its canonical at another page that exists AND is indexable (pet animal-variants -> main pet page)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-4",
+   "name": "every indexable page has a unique non-empty <title>",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-4",
+   "name": "every indexable page has a meta description",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-4",
+   "name": "meta descriptions are unique among indexable pages",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-5",
+   "name": "og:url matches the canonical URL",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-5",
+   "name": "indexable pages carry og:title and og:image",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-6",
+   "name": "every JSON-LD block is valid JSON",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEO-7",
+   "name": "exactly one <h1> per indexable page",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "A11Y-1",
+   "name": "heading levels never skip a level (e.g. h2 -> h4)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "LINK-1",
+   "name": "every internal link/script/style/image reference resolves to a shipped file",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "LINK-2",
+   "name": "nothing (script, style, font, image) is loaded from another host, and the only outbound links are licence texts on creativecommons.org",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "FONT-1",
+   "name": "@font-face rules exist and every font file they name is shipped (no remote font URL)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "FONT-2",
+   "name": "no page mentions fonts.googleapis.com / fonts.gstatic.com (link tags, CSP)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "FONT-3",
+   "name": "the SIL Open Font License text ships next to the font files",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PET-1",
+   "name": "every pet page (452) saves a REAL record id and the same name as its heading (a copied id such as \"apollo\" on another name breaks favourites)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PET-2",
+   "name": "every pet page has the four action buttons (favourite, compare, copy, share)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PET-3",
+   "name": "data/pets/pages.json maps every one of the 414 pet records to a page that shows exactly that record (and nothing else)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PET-4",
+   "name": "a noindex pet page is its own canonical, or (old alias URL) points at the page that shows the SAME record; an indexable pet page is its own canonical",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PET-5",
+   "name": "every name card in static pages (1683) leads to a page that shows the record whose meaning the card shows (when that record is unambiguous)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PET-6",
+   "name": "the page shell templates/pet-record.tmpl has each token exactly where expected and no hard-coded name, id or URL of a real record",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "BABY-1",
+   "name": "every baby name page saves exactly the id of its data record (accented ids included: ren\u00e9e, cl\u00e9mence, oc\u00e9ane, sol\u00e8ne)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "BABY-2",
+   "name": "no page writes an id as a unicode escape sequence (consistent, readable source)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "STYLE-1",
+   "name": "css/styles.css still contains every release layer (fonts, banners, recently viewed, contrast rule, URL wrapping, refinement, utilities)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "STYLE-2",
+   "name": "scripts/inline_styles.py keeps CSS that follows its utility block (regression of the v2.0.0 data-loss bug)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "HTML-1",
+   "name": "no duplicate id attributes on any page",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "HTML-2",
+   "name": "every page declares lang and a viewport",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "A11Y-2",
+   "name": "images have alt text",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "A11Y-3",
+   "name": "every form control has a label / aria-label / title (placeholder alone does not count)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "A11Y-4",
+   "name": "every static <button> has an accessible name",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "HYG-1",
+   "name": "no local-server address, file URL or local filesystem path in shipped files",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "HYG-2",
+   "name": "CSP script hashes equal the real inline scripts on every page",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PWA-1",
+   "name": "manifest: valid, start_url/scope relative, icons exist",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PWA-2",
+   "name": "service worker precache list exists and VERSION matches /VERSION",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "PWA-3",
+   "name": "404.html base path matches the production URL path",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEC-1",
+   "name": "no page allows 'unsafe-inline' or 'unsafe-eval' in its CSP (scripts and styles are hashed / external)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEC-2",
+   "name": "no inline style=\"\" attributes or inline event handlers anywhere (pages and core.js)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEC-3",
+   "name": "every page CSP has object-src none, base-uri self, form-action self, default-src self",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "SEC-4",
+   "name": "external links to other sites use rel=noopener (no tabnabbing); no javascript: URLs",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "N-06",
+   "name": "set_site_url.py is allow-listed and idempotent: re-applying the production URL would change 0 files",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "site",
+   "id": "N-06",
+   "name": "set_site_url.py refuses malformed URLs",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A1",
+   "name": "every JSON-LD block parses, has schema.org @context and an @type on every node",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A2",
+   "name": "all 739 name pages: one WebPage (url = canonical), one DefinedTerm, BreadcrumbList, FAQPage, no incomplete Article",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A2b",
+   "name": "name pages cover exactly the curated records (all)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A3",
+   "name": "every FAQPage question AND answer is visible on its page (1012 FAQPage blocks)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A3b",
+   "name": "FAQPage blocks exist only on pages that show the Q&A: home, name pages, pet pages, landing pages, citation page",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A4",
+   "name": "landing pages: CollectionPage+ItemList whose every URL is a shipped, indexable page",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A4b",
+   "name": "landing pages: ItemList numberOfItems equals the visible result count",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A4c",
+   "name": "landing pages link to crawlable static pages, never to the noindex dynamic detail pages",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A4d",
+   "name": "every landing page opens with a data-derived quick answer",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A4e",
+   "name": "22 landing pages that show only part of their list say so (\"Showing the first N of M\") and link to the filtered full list; the quick answer never claims the whole list",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A5",
+   "name": "no unsupported \"documented / verified / established sources\" claims in pages, core.js, llms files",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A6",
+   "name": "robots.txt names the main search/AI crawlers, allows everything and lists the sitemap",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A7",
+   "name": "llms.txt follows the llms.txt layout (H1, blockquote summary, H2 link sections) and every NameAtlas link resolves",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A7b",
+   "name": "llms.txt figures equal the data (stats.py)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A7c",
+   "name": "llms-full.txt lists all curated names and all 297 unique pet names; every link points to a page that is in the sitemap (noindex pet pages are listed without a link)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A7d",
+   "name": "llms-full.txt meanings/origins are copied from the data, none invented",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A8",
+   "name": "sitemap <lastmod> values are valid ISO dates not later than the release date",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A8b",
+   "name": "sitemap lists the citation page and every indexable page exactly once",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A9",
+   "name": "homepage has Organization, WebSite (with SearchAction), WebPage and FAQPage",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A9b",
+   "name": "homepage FAQ figures equal the data",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A10",
+   "name": "statistics page: Dataset with name, description, creator, dateModified, temporalCoverage; no licence is claimed while the licence decision is open",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A11",
+   "name": "indexable pages: large-image card, snippet-friendly robots meta, title 10-80 chars, description 50-210 chars",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A12",
+   "name": "name page meta descriptions are answer-first (\"X is a boy/girl/unisex name ...\")",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A13",
+   "name": "the Data & Citation page exists, is indexable, and every footer that links the methodology also links it",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A13b",
+   "name": "citation page figures equal the data",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A14",
+   "name": "no curated name page is an orphan: each receives at least one internal link",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "GEO-A15",
+   "name": "generator, pet generator, finder and pairing pages carry a WebApplication (free, no invented rating or review)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "REL-1",
+   "name": "every data release label equals VERSION",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "SEO-ENC",
+   "name": "sitemap URLs are percent-encoded",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "seo_aeo_geo",
+   "id": "AEO-DUP",
+   "name": "no similar-name answer repeats a name",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-01",
+   "name": "home page loads from /NAMEATLAS/ with no console errors, failed requests or dialogs; stats match data",
+   "status": "PASS",
+   "ms": 933,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-02",
+   "name": "hero search: Latin, accent, Bangla, partial word; result links open the right name",
+   "status": "PASS",
+   "ms": 2247,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-03",
+   "name": "hero search: hostile / empty / very long / emoji input is harmless and shows \"No names found\"",
+   "status": "PASS",
+   "ms": 3473,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-04",
+   "name": "search combobox is keyboard operable (ArrowDown/Enter/Escape) with aria state",
+   "status": "PASS",
+   "ms": 1183,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-05",
+   "name": "Browse: the FULL catalog is reachable (count >= all rows), pagination + combined filters + reset work",
+   "status": "PASS",
+   "ms": 3846,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-06",
+   "name": "Browse: URL deep links (?gender=boy&letter=Z) preselect the filters; alphabet buttons filter; empty result shows a message",
+   "status": "PASS",
+   "ms": 1135,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-07",
+   "name": "Browse: theme filter tells the user it only covers profiled names (no silent 3,310 restriction)",
+   "status": "PASS",
+   "ms": 2164,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-08",
+   "name": "Finder: every filter works alone and combined; syllable/theme note shown; \"show more\" appends cards",
+   "status": "PASS",
+   "ms": 3960,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-09",
+   "name": "Detail pages: curated, catalog-only, OTHER-shard (previously \"not found\") and unknown ids",
+   "status": "PASS",
+   "ms": 1976,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-10",
+   "name": "Detail page escapes everything: hostile id/name in the URL cannot inject markup",
+   "status": "PASS",
+   "ms": 1298,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-11",
+   "name": "Favorites: add from detail + card, persists across reload, export file, clear",
+   "status": "PASS",
+   "ms": 901,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-12",
+   "name": "Favorites import: round-trip works; hostile names render as text; invalid / oversized files are rejected with a message",
+   "status": "PASS",
+   "ms": 2247,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-13",
+   "name": "Compare: a CATALOG-ONLY name added from Browse shows on the compare page (previously silently dropped); clear works; max 4",
+   "status": "PASS",
+   "ms": 2992,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-14",
+   "name": "Compare tolerates corrupt storage (no JS error, empty state shown)",
+   "status": "PASS",
+   "ms": 633,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-15",
+   "name": "Generators: baby generator returns names, honest message when filters match nothing; pet generator works",
+   "status": "PASS",
+   "ms": 1221,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-16",
+   "name": "Pairing tools (similar / middle names) and Pet names browse",
+   "status": "PASS",
+   "ms": 895,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-17",
+   "name": "Statistics, trends, history, collections, origins, letters, meanings render real content without errors",
+   "status": "PASS",
+   "ms": 1600,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-18",
+   "name": "Deep links to static pages (name/, pet-name/, nested) load CSS+JS with correct relative paths",
+   "status": "PASS",
+   "ms": 685,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-19",
+   "name": "404: unknown URLs return HTTP 404 and still render a styled, working page",
+   "status": "PASS",
+   "ms": 388,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-20",
+   "name": "Mobile menu: opens, traps focus, Escape closes and returns focus to the toggle",
+   "status": "PASS",
+   "ms": 376,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-21",
+   "name": "Skip link is the first Tab stop and moves focus to main content",
+   "status": "PASS",
+   "ms": 417,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-22",
+   "name": "S-01: origin dropdowns (Browse + Finder) are built from the data, every origin selects >0 names, and a hostile origin string cannot break the markup",
+   "status": "PASS",
+   "ms": 4202,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-23",
+   "name": "S-03 hostile DATA: every text field of the curated, catalog, pet, featured and index data replaced by an XSS payload - nothing executes or is injected on 12 pages",
+   "status": "PASS",
+   "ms": 11993,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "BR-24",
+   "name": "Ending-letter filter: UI control narrows the whole catalog, combines with Starts With, works from ?ends= deep link and resets",
+   "status": "PASS",
+   "ms": 3159,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B01",
+   "name": "hero search: a misspelled name shows \"Did you mean\" and the suggestion opens the static name page",
+   "status": "PASS",
+   "ms": 1447,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B02",
+   "name": "hero search: a hopeless query shows honest \"No names found\" plus browse links; ArrowDown + Enter follows a link",
+   "status": "PASS",
+   "ms": 1242,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B03",
+   "name": "recent searches: shown on focus of an empty box, rendered as text (a hostile stored value cannot run), clearable, only on this device",
+   "status": "PASS",
+   "ms": 1577,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B04",
+   "name": "WebSite SearchAction target (pages/baby-names.html?q=...) really searches; the unfiltered browse page keeps its static, crawlable title",
+   "status": "PASS",
+   "ms": 1338,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B05",
+   "name": "static name page: visible Q&A matches the FAQPage JSON-LD; Popularity History button opens the history page for that name",
+   "status": "PASS",
+   "ms": 465,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B06",
+   "name": "landing page: quick answer visible, ItemList counts equal the cards, every card opens a static name page (no dynamic redirect)",
+   "status": "PASS",
+   "ms": 496,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B06b",
+   "name": "landing page that shows only part of its list: the \"See all\" link opens the filtered browse page, which lists at least the stated number of names",
+   "status": "PASS",
+   "ms": 1098,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B07",
+   "name": "home FAQ is visible, answers show the real counts, and nothing overflows horizontally at 320px and 390px",
+   "status": "PASS",
+   "ms": 1665,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B08",
+   "name": "machine-readable files are served with the right type and parse: llms.txt, llms-full.txt, robots.txt, sitemap index + sitemaps; citation page loads",
+   "status": "PASS",
+   "ms": 322,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V14-B09",
+   "name": "every JSON-LD block on a sample of 40 indexable pages parses in the browser",
+   "status": "PASS",
+   "ms": 3166,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-F01",
+   "name": "self-hosted fonts: every sampled page loads its fonts from this origin only (no third-party request at all), the fonts are really applied, and the Inter preload is used",
+   "status": "PASS",
+   "ms": 2558,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-F02",
+   "name": "self-hosted fonts: the Latin-Extended file is fetched only when a page really contains such characters (a name with a diacritic), not on a plain page",
+   "status": "PASS",
+   "ms": 1274,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-S01",
+   "name": "hero search, common prefix: results come from ONE first-letter segment and the 3.9 MB whole-catalog index is never downloaded",
+   "status": "PASS",
+   "ms": 2147,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-S02",
+   "name": "hero search, rare prefix: the first-letter result is shown at once, then upgraded to the complete result in the background (same names the old full search found)",
+   "status": "PASS",
+   "ms": 1506,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-S03",
+   "name": "hero search with Save-Data on: only the first-letter segment is fetched; the rest is an explicit opt-in button (about 4 MB) that then returns the complete result",
+   "status": "PASS",
+   "ms": 3595,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-S04",
+   "name": "hero search with Save-Data on and a query that matches no prefix: honest message + opt-in button, never a false \"No names found\" before the rest was searched",
+   "status": "PASS",
+   "ms": 1031,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-S05",
+   "name": "hero search: typing fast (6 changes) always ends with the result of the LAST text; a misspelling still gets \"Did you mean\" through the segmented path",
+   "status": "PASS",
+   "ms": 1458,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-P01",
+   "name": "web manifest: valid and complete (id, description, lang, maskable + any icons that exist at the declared size, shortcuts that resolve, start_url inside scope)",
+   "status": "PASS",
+   "ms": 86,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-P02",
+   "name": "offline notice: going offline shows an honest banner, coming back online removes it; the notice is plain text",
+   "status": "PASS",
+   "ms": 267,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-P03",
+   "name": "offline: a page opened before loads from the saved copy WITH the offline notice; a never-opened page falls back to offline.html",
+   "status": "PASS",
+   "ms": 1420,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-P04",
+   "name": "first install shows NO update banner; a real service-worker update (sw.js changed on the server) shows \"A new version is ready\" with a Reload button that is never auto-clicked",
+   "status": "PASS",
+   "ms": 1044,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-P05",
+   "name": "offline search never claims \"No names found\": with the catalog unreachable it says the catalog could not be loaded",
+   "status": "PASS",
+   "ms": 3813,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-R01",
+   "name": "recently viewed: opening name pages fills the home-page list (newest first, links work, text only), \"Clear list\" empties and hides it; empty state is hidden entirely",
+   "status": "PASS",
+   "ms": 904,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-R02",
+   "name": "recently viewed: accented slugs round-trip (Cl\u00e9mence), the list never exceeds 8, and hostile stored values neither run nor render as markup",
+   "status": "PASS",
+   "ms": 1439,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-A01",
+   "name": "axe-core (WCAG 2.x A/AA + 2.2 AA) finds no violation on the NEW states: home with the Recently viewed list, the offline banner, the update banner, and the Save-Data search opt-in",
+   "status": "PASS",
+   "ms": 6748,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V20-A02",
+   "name": "search dropdown is valid ARIA and keyboard-complete: the listbox holds only options, announcements sit in a live region outside it, and the \"search inside names\" action works with ArrowDown + Enter (no navigation to #)",
+   "status": "PASS",
+   "ms": 1750,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V201-L01",
+   "name": "review B-02: a search hit for a name listed for two animals (Luna) opens the name page, which lists BOTH animals with a working link to the other animal's own page that shows that animal",
+   "status": "PASS",
+   "ms": 1633,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V201-L02",
+   "name": "review B-02: on the pet list, every Luna card (dog and cat) leads to the page that shows THAT animal; 8 more multi-animal names checked through petUrl",
+   "status": "PASS",
+   "ms": 1607,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V201-L03",
+   "name": "review B-01/B-03: a page that used to be a stub (Apache) now has working action buttons and saves its OWN id, which the favourites page resolves back to Apache",
+   "status": "PASS",
+   "ms": 669,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V201-L04",
+   "name": "old alias URL (bailey-dog) used to save the non-existent id \"bailey-dog\"; it now saves the real record id \"bailey\" and the favourites page shows Bailey",
+   "status": "PASS",
+   "ms": 576,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V201-B01",
+   "name": "review B-04 (checked, not a bug): on /name/ren\u00e9e/ the saved id is exactly \"ren\u00e9e\" and the favourites page resolves it; the same for the other three accented pages",
+   "status": "PASS",
+   "ms": 1004,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V201-S01",
+   "name": "review S-01: typing Jonh or Sophai in the header search (two neighbouring letters swapped) offers John / Sophia",
+   "status": "PASS",
+   "ms": 1416,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V201-O01",
+   "name": "review N-05: after the service worker installed from ANOTHER page, going offline and opening the home page still works (with the offline notice)",
+   "status": "PASS",
+   "ms": 2004,
+   "error": ""
+  },
+  {
+   "suite": "browser:chromium",
+   "id": "V201-A01",
+   "name": "axe-core (WCAG 2.x A/AA + 2.2 AA) on the repaired and new pet pages (multi-animal page with the new links, ex-stub, alias, generated variant), phone and desktop",
+   "status": "PASS",
+   "ms": 3803,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "RS-01",
+   "name": "a name shard that cannot be downloaded shows \"Could not load\" + Retry (NOT \"Name not found\"); Retry recovers once the network is back",
+   "status": "PASS",
+   "ms": 744,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "RS-02",
+   "name": "core data file returns HTTP 404 -> visible role=alert with a Retry button; Retry (after the fix) restores the page",
+   "status": "PASS",
+   "ms": 2131,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "RS-03",
+   "name": "invalid JSON in a data file is reported (no silent empty page)",
+   "status": "PASS",
+   "ms": 238,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "RS-04",
+   "name": "search index unreachable: Browse says the catalog failed (still shows curated names); header search says results may be incomplete",
+   "status": "PASS",
+   "ms": 2071,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "RS-05",
+   "name": "detail page with a flaky shard (first request fails, second works) is recoverable and does not fetch the shard twice concurrently",
+   "status": "PASS",
+   "ms": 360,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "PW-01",
+   "name": "service worker installs, precaches the offline page + core assets, and exposes a versioned static cache",
+   "status": "PASS",
+   "ms": 755,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "PW-02",
+   "name": "manifest is installable per Chromium (no installability errors)",
+   "status": "PASS",
+   "ms": 302,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "PW-03",
+   "name": "OFFLINE: visited pages (home, detail with its data, browse) reload from cache; an unvisited page shows the offline page; back online everything loads",
+   "status": "PASS",
+   "ms": 2404,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "PW-04",
+   "name": "offline, an uncached DATA file fails gracefully: a catalog-only detail page offers Retry instead of crashing",
+   "status": "PASS",
+   "ms": 1113,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "PW-05",
+   "name": "cache cleanup: old nameatlas-* caches are deleted on activation, other apps' caches are left alone",
+   "status": "PASS",
+   "ms": 445,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "PW-06",
+   "name": "runtime cache is bounded (150) and NEVER evicts the precached offline page",
+   "status": "PASS",
+   "ms": 3522,
+   "error": ""
+  },
+  {
+   "suite": "resilience:chromium",
+   "id": "PW-07",
+   "name": "online users always get fresh HTML+JS (network-first): a changed file is served immediately, not the cached copy",
+   "status": "PASS",
+   "ms": 383,
+   "error": ""
+  },
+  {
+   "suite": "layout",
+   "id": "LAY-1",
+   "name": "220 page/width combinations loaded (20 pages x 11 widths)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "layout",
+   "id": "LAY-2",
+   "name": "no horizontal page overflow at any width on any page (320-1920px)",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "layout",
+   "id": "LAY-3",
+   "name": "no element extends past the viewport edge outside a scroll container",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "layout",
+   "id": "LAY-4",
+   "name": "no clipped text (overflow:hidden without ellipsis) on headings, names, buttons, table cells",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "layout",
+   "id": "LAY-5",
+   "name": "WCAG 2.2 AA 2.5.8: every visible non-inline interactive control is at least 24x24 CSS px",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "layout",
+   "id": "A11Y-AXE-390",
+   "name": "axe-core (wcag2a/2aa/21a/21aa/22aa) at 390px over 19 pages: no violations",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "layout",
+   "id": "A11Y-AXE-1280",
+   "name": "axe-core (wcag2a/2aa/21a/21aa/22aa) at 1280px over 19 pages: no violations",
+   "status": "PASS",
+   "error": ""
+  },
+  {
+   "suite": "regress",
+   "id": "B-01",
+   "name": "detail page for catalog name 'abd-al-rahman-2' resolves",
+   "status": "PASS",
+   "error": "",
+   "note": " Home / Baby Names / 'Abd al-Rahman 'Abd al-Rahman Meaning n"
+  },
+  {
+   "suite": "regress",
+   "id": "B-01",
+   "name": "catalog-only name appears on the compare page",
+   "status": "PASS",
+   "error": "",
+   "note": "Attribute|'Abd al-Rahman"
+  },
+  {
+   "suite": "regress",
+   "id": "S-03",
+   "name": "escapeHtml escapes quotes (attribute-safe)",
+   "status": "PASS",
+   "error": "",
+   "note": "a&quot;b&#39;c"
+  },
+  {
+   "suite": "regress",
+   "id": "S-10",
+   "name": "generatePetNames does not reorder shared pet data",
+   "status": "PASS",
+   "error": "",
+   "note": ""
+  },
+  {
+   "suite": "regress",
+   "id": "S-10",
+   "name": "generator returns nothing when no name matches (not unrelated names)",
+   "status": "PASS",
+   "error": "",
+   "note": "0 unrelated names returned"
+  },
+  {
+   "suite": "regress",
+   "id": "B-03",
+   "name": "concurrent loadAllData issues one request per file",
+   "status": "PASS",
+   "error": "",
+   "note": "1 requests for names.json"
+  },
+  {
+   "suite": "regress",
+   "id": "N-05",
+   "name": "offline.html is still cached after 220 other pages were cached",
+   "status": "PASS",
+   "error": "",
+   "note": ""
+  },
+  {
+   "suite": "firefox",
+   "id": "-",
+   "name": "browser-functional-firefox.json was never produced",
+   "status": "BLOCKED",
+   "error": "suite did not run"
+  },
+  {
+   "suite": "firefox",
+   "id": "-",
+   "name": "browser-resilience-firefox.json was never produced",
+   "status": "BLOCKED",
+   "error": "suite did not run"
+  },
+  {
+   "suite": "firefox",
+   "id": "-",
+   "name": "browser-v200-firefox.json was never produced",
+   "status": "BLOCKED",
+   "error": "suite did not run"
+  },
+  {
+   "suite": "firefox",
+   "id": "-",
+   "name": "browser-v201-firefox.json was never produced",
+   "status": "BLOCKED",
+   "error": "suite did not run"
+  },
+  {
+   "suite": "webkit",
+   "id": "-",
+   "name": "browser-functional-webkit.json was never produced",
+   "status": "BLOCKED",
+   "error": "suite did not run"
+  },
+  {
+   "suite": "webkit",
+   "id": "-",
+   "name": "browser-resilience-webkit.json was never produced",
+   "status": "BLOCKED",
+   "error": "suite did not run"
+  },
+  {
+   "suite": "webkit",
+   "id": "-",
+   "name": "browser-v200-webkit.json was never produced",
+   "status": "BLOCKED",
+   "error": "suite did not run"
+  },
+  {
+   "suite": "webkit",
+   "id": "-",
+   "name": "browser-v201-webkit.json was never produced",
+   "status": "BLOCKED",
+   "error": "suite did not run"
+  },
+  {
+   "suite": "environment",
+   "id": "ENV-1",
+   "name": "Real Android devices (low-end and mid-range) and real mobile hardware",
+   "status": "NOT TESTED",
+   "error": "No Android device or emulator is available here. What was run instead is emulation, not a device: Chromium at 390px with touch, Lighthouse mobile (simulated slow-4G network + 4x CPU slowdown), and CDP Fast-3G / Slow-3G network throttling for the search (tests/perf_search.js). Real memory pressure on a 1-2 GB phone was not measured; the heap figures are Chromium desktop JS heap after GC."
+  },
+  {
+   "suite": "environment",
+   "id": "ENV-2",
+   "name": "Manual screen-reader test (NVDA/JAWS/VoiceOver/TalkBack)",
+   "status": "NOT TESTED",
+   "error": "Requires a human with assistive technology. Only automated axe-core scans (including the new states: recently viewed, banners, search opt-in) and scripted keyboard checks were run; automated scans catch only part of WCAG issues."
+  },
+  {
+   "suite": "environment",
+   "id": "ENV-3",
+   "name": "Structured-data validation with Google Rich Results Test / schema.org validator",
+   "status": "BLOCKED",
+   "error": "The validators are web services and the sandbox network allows only package registries and GitHub. Every JSON-LD block is parsed as valid JSON, has schema.org @context and @type, and FAQ text equals visible text (tests/seo_aeo_geo.py, tests/browser_v140.js), but nothing was validated against Google's rules."
+  },
+  {
+   "suite": "environment",
+   "id": "ENV-4",
+   "name": "Live production check at https://sakibhtml323-source.github.io/NAMEATLAS/",
+   "status": "BLOCKED",
+   "error": "This package has not been pushed (no GitHub credentials here). The GitHub main branch holds only LICENSE (AGPL-3.0) and a one-line README (commit 2906b46). The sandbox cannot resolve the github.io host, so the live site was not checked. GitHub Pages behaviour (gzip, caching headers, case-sensitive paths) was tested only through the local project-path server tests/ghpages_server.py."
+  },
+  {
+   "suite": "environment",
+   "id": "ENV-5",
+   "name": "Field Core Web Vitals (real users: LCP, INP, CLS) and WebPageTest",
+   "status": "NOT TESTED",
+   "error": "Lab only: Lighthouse 13.9.0 mobile gave LCP 1.7-1.8 s, CLS 0-0.001, TBT 10-30 ms on the home and a name page ((Lighthouse evidence removed in 2.0.8)). INP is a field metric and was not measured; TBT is only a lab proxy. No WebPageTest run. No field data exists before the site is live."
+  },
+  {
+   "suite": "environment",
+   "id": "ENV-6",
+   "name": "Install Firefox and WebKit for Playwright",
+   "status": "BLOCKED",
+   "error": "npx playwright install firefox failed with a download error again in this build (the sandbox allows package registries and GitHub, not Playwright's browser CDN). Firefox and WebKit results are therefore NOT TESTED; run python3 tests/run_all.py --only firefox,webkit on a machine with those browsers."
+  },
+  {
+   "suite": "environment",
+   "id": "ENV-7",
+   "name": "Search Console indexing, keyword volumes and AI-search citation",
+   "status": "NOT TESTED",
+   "error": "Needs the deployed site and weeks of crawling, and Search Console / Keyword Planner / Trends access. No search volume, ranking, indexing or citation result is claimed or shown anywhere in this release."
+  },
+  {
+   "suite": "environment",
+   "id": "ENV-8",
+   "name": "Official trademark register search for NAMEATLAS (WIPO, EUIPO, USPTO, national office)",
+   "status": "NOT TESTED",
+   "error": "No access to the registers from this environment. See OWNERSHIP_AND_TRADEMARK.md for what the owner must search."
+  }
+ ]
+}

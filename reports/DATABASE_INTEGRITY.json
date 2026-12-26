@@ -1,0 +1,107 @@
+{
+ "counts": {
+  "name_gender_rows": 181179,
+  "unique_spellings": 181034,
+  "with_meaning": 739,
+  "with_origin": 739,
+  "ssa_observations": 2117219,
+  "insee_observations": 648359,
+  "observations": 2765578,
+  "search_index_lines": 181179,
+  "pet_records": 414,
+  "by_source": {
+   "wiktionary-appendix": 44438,
+   "uk-ons-derived": 12045,
+   "insee": 21103,
+   "ssa": 103564,
+   "nameatlas-curated": 29
+  },
+  "by_licence": {
+   "CC-BY-SA-4.0": 44438,
+   "OGL-UK": 12045,
+   "Licence-Ouverte-2.0": 21103,
+   "CC0/US-Gov": 103564,
+   "MIT": 18,
+   "curated": 11
+  }
+ },
+ "problems": {
+  "duplicate_id": {
+   "count": 0,
+   "examples": []
+  },
+  "duplicate_name_gender": {
+   "count": 0,
+   "examples": []
+  },
+  "missing_required": {
+   "count": 0,
+   "examples": []
+  },
+  "bad_gender": {
+   "count": 0,
+   "examples": []
+  },
+  "untrimmed_or_control_chars": {
+   "count": 0,
+   "examples": []
+  },
+  "replacement_char": {
+   "count": 0,
+   "examples": []
+  },
+  "wrong_length": {
+   "count": 0,
+   "examples": []
+  },
+  "non_positive_observation": {
+   "count": 0,
+   "examples": []
+  }
+ },
+ "not_checked": "Meanings and origins are not compared with external references; no per-record citation is stored.",
+ "cross_checks": {
+  "history_files_checked": 1500,
+  "history_files_not_matching_raw_years": [],
+  "history_mismatch_count": 0,
+  "curated_profiles": 3310,
+  "curated_name_gender_not_in_catalog": [
+   "Abir",
+   "Rayyan",
+   "Tasnim",
+   "Emre",
+   "Leander",
+   "Kwame",
+   "Kofi",
+   "Tendai",
+   "Makena",
+   "Rudra",
+   "Arka",
+   "Tahsin",
+   "Shakil",
+   "Kamal",
+   "Tanvir",
+   "Raihan",
+   "Mehr",
+   "Farah",
+   "Zarin",
+   "Jaya",
+   "Florian",
+   "Peregrine",
+   "Ansel",
+   "Pilar",
+   "Naoki"
+  ],
+  "non_nfc_names": 0,
+  "case_only_pairs": [
+   [
+    "Ilo",
+    "ilo"
+   ],
+   [
+    "Io",
+    "io"
+   ]
+  ]
+ }
+}

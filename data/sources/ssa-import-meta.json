@@ -1,0 +1,19 @@
+{
+  "dataset": "Baby Names from Social Security Card Applications \u2014 National Data",
+  "source_url": "https://www.ssa.gov/oact/babynames/names.zip",
+  "mirror_used": "https://archive.org/download/names_202502/names.zip",
+  "license": "US Government work / public domain; data.gov lists Creative Commons CC0",
+  "fields_in_source": [
+    "name",
+    "sex",
+    "count",
+    "year"
+  ],
+  "import_date": "2026-11-28",
+  "limitations": [
+    "Names with fewer than 5 occurrences in a year/state may be suppressed",
+    "No meanings, origins, or pronunciations in SSA data",
+    "US Social Security card applications only",
+    "Gender is application sex field (M/F), not identity"
+  ]
+}

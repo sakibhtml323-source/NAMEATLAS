@@ -1,0 +1,12 @@
+{
+ "release": "2.1.1",
+ "status": "release-candidate",
+ "date": "2026-12-25",
+ "tests": {
+  "PASS": 309,
+  "FAIL": 7,
+  "BLOCKED": 7,
+  "NOT TESTED": 5,
+  "NOT APPLICABLE": 0
+ }
+}

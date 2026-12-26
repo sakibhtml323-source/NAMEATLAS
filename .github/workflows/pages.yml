@@ -1,0 +1,42 @@
+# Lean publish to GitHub Pages (code review S-04) + live smoke test (S-07).
+# Use this INSTEAD of "deploy from a branch": in the repository settings choose  Pages -> Source -> GitHub Actions.
+# It publishes only what a visitor can fetch (scripts/stage_site.py: no tests, reports, scripts, raw per-year statistics), about 94 MB instead of about 151 MB.
+name: pages
+# Deploys only after the ci workflow has succeeded on main.
+on: { workflow_run: { workflows: [ci], types: [completed], branches: [main] } }
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  build:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.event.workflow_run.head_sha }}' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Stage and verify the site
+        run: python3 scripts/stage_site.py --out _site
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.deployment.outputs.page_url }}' }
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+  smoke:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.event.workflow_run.head_sha }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: |
+          npm install -g playwright
+          npx playwright install --with-deps chromium
+          echo "NODE_PATH=$(npm root -g)" >> "$GITHUB_ENV"
+      - name: Smoke test the live site
+        run: node tests/smoke_live.js "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"

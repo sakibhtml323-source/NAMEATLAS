@@ -1,0 +1,1049 @@
+# NameAtlas — full curated name list
+
+> 739 curated baby names and 297 pet names recorded in NameAtlas data release 2.1.4 (2026-12-26). Meanings are curated notes by the project owner with no per-record external citation; treat them as reference information. Site: https://sakibhtml323-source.github.io/NAMEATLAS/
+
+## Curated baby names
+
+Format: [Name](page) — gender; origin; "meaning"; pronounced X
+
+- [Aarav](https://sakibhtml323-source.github.io/NAMEATLAS/name/aarav/) — boy; Sanskrit; "Peaceful; melodious"; pronounced AH-rav
+- [Aaron](https://sakibhtml323-source.github.io/NAMEATLAS/name/aaron/) — boy; Hebrew; "High mountain; exalted"; pronounced AIR-on
+- [Abel](https://sakibhtml323-source.github.io/NAMEATLAS/name/abel/) — boy; Hebrew; "Breath; vanity"; pronounced AY-bel
+- [Abhijit](https://sakibhtml323-source.github.io/NAMEATLAS/name/abhijit/) — boy; Sanskrit; "Victorious"; pronounced AH-bee-jeet
+- [Abir](https://sakibhtml323-source.github.io/NAMEATLAS/name/abir/) — boy; Bengali; "Colored powder; fragrance"; pronounced ah-BEER
+- [Abraham](https://sakibhtml323-source.github.io/NAMEATLAS/name/abraham/) — boy; Hebrew; "Father of many"; pronounced AY-bra-ham
+- [Achilles](https://sakibhtml323-source.github.io/NAMEATLAS/name/achilles/) — boy; Greek; "Pain"
+- [Adam](https://sakibhtml323-source.github.io/NAMEATLAS/name/adam/) — boy; Hebrew; "Man; earth"; pronounced AD-am
+- [Adelaide](https://sakibhtml323-source.github.io/NAMEATLAS/name/adelaide/) — girl; German; "Noble kind"; pronounced AD-eh-layd
+- [Aditi](https://sakibhtml323-source.github.io/NAMEATLAS/name/aditi/) — girl; Sanskrit; "Boundless; free"; pronounced AH-dee-tee
+- [Aditya](https://sakibhtml323-source.github.io/NAMEATLAS/name/aditya/) — boy; Sanskrit; "Sun; belonging to Aditi"; pronounced ah-DIT-yah
+- [Adnan](https://sakibhtml323-source.github.io/NAMEATLAS/name/adnan/) — boy; Arabic; "Settler"; pronounced ad-NAHN
+- [Adriana](https://sakibhtml323-source.github.io/NAMEATLAS/name/adriana/) — girl; Latin; "From Hadria"; pronounced ah-dree-AH-nah
+- [Adrien](https://sakibhtml323-source.github.io/NAMEATLAS/name/adrien/) — boy; Latin; "From Hadria"; pronounced ah-dree-EN
+- [Advik](https://sakibhtml323-source.github.io/NAMEATLAS/name/advik/) — boy; Sanskrit; "Unique"; pronounced AD-vik
+- [Afsana](https://sakibhtml323-source.github.io/NAMEATLAS/name/afsana/) — girl; Persian; "Story; tale"
+- [Aiko](https://sakibhtml323-source.github.io/NAMEATLAS/name/aiko/) — girl; Japanese; "Love child; beloved"; pronounced EYE-koh
+- [Aisha](https://sakibhtml323-source.github.io/NAMEATLAS/name/aisha/) — girl; Arabic; "Alive; living; prosperous"; pronounced ah-EE-sha
+- [Akari](https://sakibhtml323-source.github.io/NAMEATLAS/name/akari/) — girl; Japanese; "Light; brightness"; pronounced ah-KAH-ree
+- [Akira](https://sakibhtml323-source.github.io/NAMEATLAS/name/akira/) — unisex; Japanese; "Bright; clear"; pronounced ah-KEE-rah
+- [Alaric](https://sakibhtml323-source.github.io/NAMEATLAS/name/alaric/) — boy; Germanic; "Ruler of all"
+- [Albert](https://sakibhtml323-source.github.io/NAMEATLAS/name/albert/) — boy; German; "Noble; bright"; pronounced AL-bert
+- [Alessandro](https://sakibhtml323-source.github.io/NAMEATLAS/name/alessandro/) — boy; Italian; "Defender of the people"; pronounced ah-les-SAHN-dro
+- [Alex](https://sakibhtml323-source.github.io/NAMEATLAS/name/alex/) — unisex; Greek; "Defender of the people"; pronounced ALEKS
+- [Alexander](https://sakibhtml323-source.github.io/NAMEATLAS/name/alexander/) — boy; Greek; "Defender of the people"; pronounced al-ig-ZAN-der
+- [Alexis](https://sakibhtml323-source.github.io/NAMEATLAS/name/alexis/) — unisex; Greek; "Defender"; pronounced ah-LEK-sis
+- [Alfred](https://sakibhtml323-source.github.io/NAMEATLAS/name/alfred/) — boy; English; "Elf counsel"; pronounced AL-fred
+- [Amanda](https://sakibhtml323-source.github.io/NAMEATLAS/name/amanda/) — girl; Latin; "Worthy of love"; pronounced ah-MAN-dah
+- [Amandine](https://sakibhtml323-source.github.io/NAMEATLAS/name/amandine/) — girl; Latin; "Worthy of love"; pronounced ah-mahn-DEEN
+- [Amber](https://sakibhtml323-source.github.io/NAMEATLAS/name/amber/) — girl; English; "Amber gemstone"; pronounced AM-ber
+- [Amelia](https://sakibhtml323-source.github.io/NAMEATLAS/name/amelia/) — girl; German; "Work; industrious"; pronounced ah-MEE-lee-ah
+- [Amelie](https://sakibhtml323-source.github.io/NAMEATLAS/name/amelie/) — girl; French; "Hard-working"; pronounced ah-meh-LEE
+- [Amir](https://sakibhtml323-source.github.io/NAMEATLAS/name/amir/) — boy; Arabic; "Prince; commander"; pronounced ah-MEER
+- [Amy](https://sakibhtml323-source.github.io/NAMEATLAS/name/amy/) — girl; French; "Beloved"; pronounced AY-mee
+- [Ana](https://sakibhtml323-source.github.io/NAMEATLAS/name/ana/) — girl; Hebrew; "Grace"; pronounced AH-nah
+- [Ananya](https://sakibhtml323-source.github.io/NAMEATLAS/name/ananya/) — girl; Sanskrit; "Unique; incomparable"; pronounced ah-NAN-yah
+- [Andres](https://sakibhtml323-source.github.io/NAMEATLAS/name/andres/) — boy; Greek; "Manly"; pronounced ahn-DRES
+- [Andrew](https://sakibhtml323-source.github.io/NAMEATLAS/name/andrew/) — boy; Greek; "Manly; brave"; pronounced AN-droo
+- [Angela](https://sakibhtml323-source.github.io/NAMEATLAS/name/angela/) — girl; Greek; "Messenger; angel"; pronounced AN-jel-ah
+- [Anika](https://sakibhtml323-source.github.io/NAMEATLAS/name/anika/) — girl; Sanskrit; "Grace; brilliance"; pronounced ah-NEE-kah
+- [Aniket](https://sakibhtml323-source.github.io/NAMEATLAS/name/aniket/) — boy; Sanskrit; "Without a fixed home; wanderer"; pronounced AH-nee-ket
+- [Anirban](https://sakibhtml323-source.github.io/NAMEATLAS/name/anirban/) — boy; Bengali; "Eternal flame; never extinguished"; pronounced AH-neer-bahn
+- [Anisa](https://sakibhtml323-source.github.io/NAMEATLAS/name/anisa/) — girl; Arabic; "Friendly companion"; pronounced ah-NEE-sah
+- [Ankita](https://sakibhtml323-source.github.io/NAMEATLAS/name/ankita/) — girl; Sanskrit; "Marked; conquered"; pronounced un-KEE-tah
+- [Ankur](https://sakibhtml323-source.github.io/NAMEATLAS/name/ankur/) — boy; Sanskrit; "Sprout"
+- [Anna](https://sakibhtml323-source.github.io/NAMEATLAS/name/anna/) — girl; Hebrew; "Grace"; pronounced AN-ah
+- [Annette](https://sakibhtml323-source.github.io/NAMEATLAS/name/annette/) — girl; French; "Grace"; pronounced an-ET
+- [Ansel](https://sakibhtml323-source.github.io/NAMEATLAS/name/ansel/) — boy; Germanic; "Protected by God"
+- [Anthony](https://sakibhtml323-source.github.io/NAMEATLAS/name/anthony/) — boy; Latin; "Priceless; highly praiseworthy"; pronounced AN-tho-nee
+- [Anushka](https://sakibhtml323-source.github.io/NAMEATLAS/name/anushka/) — girl; Sanskrit; "Grace; favor"; pronounced ah-NOOSH-kah
+- [Anwesha](https://sakibhtml323-source.github.io/NAMEATLAS/name/anwesha/) — girl; Bengali; "Search; quest"; pronounced un-WESH-ah
+- [Anya](https://sakibhtml323-source.github.io/NAMEATLAS/name/anya/) — girl; Russian; "Grace"; pronounced AHN-yah
+- [Aoi](https://sakibhtml323-source.github.io/NAMEATLAS/name/aoi/) — unisex; Japanese; "Hollyhock; blue"; pronounced AH-oh-ee
+- [Apolline](https://sakibhtml323-source.github.io/NAMEATLAS/name/apolline/) — girl; Greek; "Of Apollo"; pronounced ah-poh-LEEN
+- [Archana](https://sakibhtml323-source.github.io/NAMEATLAS/name/archana/) — girl; Sanskrit; "Worship"
+- [Aria](https://sakibhtml323-source.github.io/NAMEATLAS/name/aria/) — girl; Italian; "Air; song; melody"; pronounced AH-ree-ah
+- [Arijit](https://sakibhtml323-source.github.io/NAMEATLAS/name/arijit/) — boy; Sanskrit; "Conqueror of enemies"
+- [Arjun](https://sakibhtml323-source.github.io/NAMEATLAS/name/arjun/) — boy; Sanskrit; "Bright; shining; white"; pronounced AR-joon
+- [Arka](https://sakibhtml323-source.github.io/NAMEATLAS/name/arka/) — boy; Sanskrit; "Sun; ray of light"
+- [Arman](https://sakibhtml323-source.github.io/NAMEATLAS/name/arman/) — boy; Persian; "Ideal; wish"; pronounced ar-MAHN
+- [Arnab](https://sakibhtml323-source.github.io/NAMEATLAS/name/arnab/) — boy; Bengali; "Ocean"; pronounced AR-nob
+- [Arnold](https://sakibhtml323-source.github.io/NAMEATLAS/name/arnold/) — boy; German; "Eagle power"; pronounced AR-nold
+- [Arthur](https://sakibhtml323-source.github.io/NAMEATLAS/name/arthur/) — boy; Celtic; "Bear; noble"; pronounced AR-ther
+- [Aryan](https://sakibhtml323-source.github.io/NAMEATLAS/name/aryan/) — boy; Sanskrit; "Noble"; pronounced AR-yan
+- [Asahi](https://sakibhtml323-source.github.io/NAMEATLAS/name/asahi/) — unisex; Japanese; "Morning sun"; pronounced ah-SAH-hee
+- [Asher](https://sakibhtml323-source.github.io/NAMEATLAS/name/asher/) — boy; Hebrew; "Happy; blessed"; pronounced ASH-er
+- [Ashley](https://sakibhtml323-source.github.io/NAMEATLAS/name/ashley/) — unisex; English; "Ash tree meadow"; pronounced ASH-lee
+- [Astrid](https://sakibhtml323-source.github.io/NAMEATLAS/name/astrid/) — girl; Norse; "Divinely beautiful"; pronounced AS-trid
+- [Atlas](https://sakibhtml323-source.github.io/NAMEATLAS/name/atlas/) — boy; Greek; "Bearer; Titan"; pronounced AT-las
+- [Audrey](https://sakibhtml323-source.github.io/NAMEATLAS/name/audrey/) — girl; English; "Noble strength"; pronounced AW-dree
+- [Aurora](https://sakibhtml323-source.github.io/NAMEATLAS/name/aurora/) — girl; Latin; "Dawn"; pronounced aw-ROR-ah
+- [Ava](https://sakibhtml323-source.github.io/NAMEATLAS/name/ava/) — girl; Latin; "Bird; life"; pronounced AY-vah
+- [Avery](https://sakibhtml323-source.github.io/NAMEATLAS/name/avery/) — unisex; English; "Ruler of the elves"; pronounced AY-ver-ee
+- [Aya](https://sakibhtml323-source.github.io/NAMEATLAS/name/aya/) — girl; Japanese; "Color; design; beautiful"; pronounced AH-yah
+- [Ayaan](https://sakibhtml323-source.github.io/NAMEATLAS/name/ayaan/) — boy; Arabic; "Gift of God; long night"; pronounced ah-YAHN
+- [Ayo](https://sakibhtml323-source.github.io/NAMEATLAS/name/ayo/) — unisex; Yoruba; "Joy"; pronounced AH-yoh
+- [Ayush](https://sakibhtml323-source.github.io/NAMEATLAS/name/ayush/) — boy; Sanskrit; "Long life"; pronounced AH-yoosh
+- [Azar](https://sakibhtml323-source.github.io/NAMEATLAS/name/azar/) — unisex; Persian; "Fire"; pronounced ah-ZAR
+- [Bahar](https://sakibhtml323-source.github.io/NAMEATLAS/name/bahar/) — girl; Persian; "Spring"
+- [Baptiste](https://sakibhtml323-source.github.io/NAMEATLAS/name/baptiste/) — boy; Greek; "Baptizer"; pronounced bah-TEEST
+- [Beatrice](https://sakibhtml323-source.github.io/NAMEATLAS/name/beatrice/) — girl; Latin; "She who brings happiness"; pronounced BEE-ah-tris
+- [Beatriz](https://sakibhtml323-source.github.io/NAMEATLAS/name/beatriz/) — girl; Latin; "She who brings happiness"; pronounced beh-ah-TREES
+- [Belle](https://sakibhtml323-source.github.io/NAMEATLAS/name/belle/) — girl; French; "Beautiful"; pronounced BEL
+- [Benjamin](https://sakibhtml323-source.github.io/NAMEATLAS/name/benjamin/) — boy; Hebrew; "Son of the right hand"; pronounced BEN-jah-min
+- [Bernadette](https://sakibhtml323-source.github.io/NAMEATLAS/name/bernadette/) — girl; French; "Brave as a bear"; pronounced ber-nah-DET
+- [Bernice](https://sakibhtml323-source.github.io/NAMEATLAS/name/bernice/) — girl; Greek; "Bringer of victory"; pronounced ber-NEES
+- [Bertram](https://sakibhtml323-source.github.io/NAMEATLAS/name/bertram/) — boy; Germanic; "Bright raven"
+- [Bess](https://sakibhtml323-source.github.io/NAMEATLAS/name/bess/) — girl; Hebrew; "God is my oath"; pronounced BES
+- [Betty](https://sakibhtml323-source.github.io/NAMEATLAS/name/betty/) — girl; English; "Diminutive of Elizabeth"; pronounced BET-ee
+- [Bilal](https://sakibhtml323-source.github.io/NAMEATLAS/name/bilal/) — boy; Arabic; "Moisture; first muezzin"; pronounced bee-LAHL
+- [Billie](https://sakibhtml323-source.github.io/NAMEATLAS/name/billie/) — unisex; German; "Resolute protector"; pronounced BIL-ee
+- [Bipasha](https://sakibhtml323-source.github.io/NAMEATLAS/name/bipasha/) — girl; Bengali; "Name of the river Beas"
+- [Biplab](https://sakibhtml323-source.github.io/NAMEATLAS/name/biplab/) — boy; Bengali; "Revolution"; pronounced BIP-lob
+- [Birdie](https://sakibhtml323-source.github.io/NAMEATLAS/name/birdie/) — girl; English; "Bird"; pronounced BER-dee
+- [Bjorn](https://sakibhtml323-source.github.io/NAMEATLAS/name/bjorn/) — boy; Norse; "Bear"; pronounced BYORN
+- [Blake](https://sakibhtml323-source.github.io/NAMEATLAS/name/blake/) — unisex; English; "Dark; pale"; pronounced BLAYK
+- [Boaz](https://sakibhtml323-source.github.io/NAMEATLAS/name/boaz/) — boy; Hebrew; "Swiftness; strength"; pronounced BOH-az
+- [Bobby](https://sakibhtml323-source.github.io/NAMEATLAS/name/bobby/) — unisex; German; "Bright fame"; pronounced BOB-ee
+- [Brandon](https://sakibhtml323-source.github.io/NAMEATLAS/name/brandon/) — boy; English; "Hill covered with broom"; pronounced BRAN-don
+- [Brian](https://sakibhtml323-source.github.io/NAMEATLAS/name/brian/) — boy; Irish; "High; noble"; pronounced BRY-an
+- [Brigitte](https://sakibhtml323-source.github.io/NAMEATLAS/name/brigitte/) — girl; Irish; "Exalted one; strength"; pronounced bree-ZHEET
+- [Brittany](https://sakibhtml323-source.github.io/NAMEATLAS/name/brittany/) — girl; English; "From Brittany"; pronounced BRIT-ah-nee
+- [Bruce](https://sakibhtml323-source.github.io/NAMEATLAS/name/bruce/) — boy; Scottish; "From the brushwood thicket"; pronounced BROOS
+- [Caleb](https://sakibhtml323-source.github.io/NAMEATLAS/name/caleb/) — boy; Hebrew; "Faithful; devotion"; pronounced KAY-leb
+- [Calliope](https://sakibhtml323-source.github.io/NAMEATLAS/name/calliope/) — girl; Greek; "Beautiful voice"; pronounced kah-LY-oh-pee
+- [Callista](https://sakibhtml323-source.github.io/NAMEATLAS/name/callista/) — girl; Greek; "Most beautiful"
+- [Cameron](https://sakibhtml323-source.github.io/NAMEATLAS/name/cameron/) — unisex; Scottish; "Crooked nose"; pronounced KAM-er-on
+- [Camila](https://sakibhtml323-source.github.io/NAMEATLAS/name/camila/) — girl; Latin; "Attendant at a ritual"; pronounced kah-MEE-lah
+- [Camille](https://sakibhtml323-source.github.io/NAMEATLAS/name/camille/) — unisex; French; "Attendant"; pronounced kah-MEEL
+- [Capucine](https://sakibhtml323-source.github.io/NAMEATLAS/name/capucine/) — girl; French; "Nasturtium flower"; pronounced kah-poo-SEEN
+- [Carlos](https://sakibhtml323-source.github.io/NAMEATLAS/name/carlos/) — boy; Spanish; "Free man"; pronounced KAR-lohs
+- [Carol](https://sakibhtml323-source.github.io/NAMEATLAS/name/carol/) — girl; English; "Song of joy; free man"; pronounced KA-rol
+- [Casey](https://sakibhtml323-source.github.io/NAMEATLAS/name/casey/) — unisex; Irish; "Vigilant; brave"; pronounced KAY-see
+- [Caspian](https://sakibhtml323-source.github.io/NAMEATLAS/name/caspian/) — boy; Geographic; "From the Caspian Sea"; pronounced KAS-pee-an
+- [Catalina](https://sakibhtml323-source.github.io/NAMEATLAS/name/catalina/) — girl; Greek; "Pure"; pronounced kah-tah-LEE-nah
+- [Catherine](https://sakibhtml323-source.github.io/NAMEATLAS/name/catherine/) — girl; Greek; "Pure"; pronounced KATH-rin
+- [Cecil](https://sakibhtml323-source.github.io/NAMEATLAS/name/cecil/) — boy; Latin; "Blind"; pronounced SEE-sil
+- [Cecilia](https://sakibhtml323-source.github.io/NAMEATLAS/name/cecilia/) — girl; Latin; "Blind; patron of music"; pronounced seh-SEE-lee-ah
+- [Celine](https://sakibhtml323-source.github.io/NAMEATLAS/name/celine/) — girl; Latin; "Heavenly"; pronounced seh-LEEN
+- [Chandan](https://sakibhtml323-source.github.io/NAMEATLAS/name/chandan/) — boy; Sanskrit; "Sandalwood"
+- [Charles](https://sakibhtml323-source.github.io/NAMEATLAS/name/charles/) — boy; German; "Free man"; pronounced CHARLZ
+- [Charlie](https://sakibhtml323-source.github.io/NAMEATLAS/name/charlie/) — unisex; German; "Free man"; pronounced CHAR-lee
+- [Charlotte](https://sakibhtml323-source.github.io/NAMEATLAS/name/charlotte/) — girl; French; "Free man; petite"; pronounced SHAR-lot
+- [Chen](https://sakibhtml323-source.github.io/NAMEATLAS/name/chen/) — unisex; Chinese; "Morning; old"; pronounced CHEN
+- [Chester](https://sakibhtml323-source.github.io/NAMEATLAS/name/chester/) — boy; Latin; "Camp; fortress"; pronounced CHES-ter
+- [Chiara](https://sakibhtml323-source.github.io/NAMEATLAS/name/chiara/) — girl; Italian; "Clear; bright"; pronounced kee-AH-rah
+- [Chidi](https://sakibhtml323-source.github.io/NAMEATLAS/name/chidi/) — boy; Igbo; "God exists"; pronounced CHEE-dee
+- [Chris](https://sakibhtml323-source.github.io/NAMEATLAS/name/chris/) — unisex; Greek; "Bearer of Christ"; pronounced KRIS
+- [Christine](https://sakibhtml323-source.github.io/NAMEATLAS/name/christine/) — girl; Latin; "Follower of Christ"; pronounced kris-TEEN
+- [Christopher](https://sakibhtml323-source.github.io/NAMEATLAS/name/christopher/) — boy; Greek; "Christ-bearer"; pronounced KRIS-toh-fer
+- [Clara](https://sakibhtml323-source.github.io/NAMEATLAS/name/clara/) — girl; Latin; "Clear; bright"; pronounced KLAH-rah
+- [Clarence](https://sakibhtml323-source.github.io/NAMEATLAS/name/clarence/) — boy; Latin; "Bright; clear"; pronounced KLAIR-ens
+- [Claude](https://sakibhtml323-source.github.io/NAMEATLAS/name/claude/) — boy; Latin; "Lame"; pronounced KLAWD
+- [Claudette](https://sakibhtml323-source.github.io/NAMEATLAS/name/claudette/) — girl; French; "Lame"; pronounced kloh-DET
+- [Claudia](https://sakibhtml323-source.github.io/NAMEATLAS/name/claudia/) — girl; Latin; "Lame; enclosure"; pronounced KLAW-dee-ah
+- [Clifford](https://sakibhtml323-source.github.io/NAMEATLAS/name/clifford/) — boy; English; "Ford by a cliff"; pronounced KLIF-ord
+- [Clyde](https://sakibhtml323-source.github.io/NAMEATLAS/name/clyde/) — boy; Scottish; "From the river Clyde"; pronounced KLYD
+- [Clémence](https://sakibhtml323-source.github.io/NAMEATLAS/name/clémence/) — girl; Latin; "Mercy"; pronounced klay-MAHNS
+- [Cole](https://sakibhtml323-source.github.io/NAMEATLAS/name/cole/) — boy; English; "Charcoal; victory of the people"; pronounced KOHL
+- [Colette](https://sakibhtml323-source.github.io/NAMEATLAS/name/colette/) — girl; French; "Victory of the people"; pronounced koh-LET
+- [Cora](https://sakibhtml323-source.github.io/NAMEATLAS/name/cora/) — girl; Greek; "Maiden"; pronounced KOR-ah
+- [Corinne](https://sakibhtml323-source.github.io/NAMEATLAS/name/corinne/) — girl; French; "Maiden"; pronounced koh-RIN
+- [Cormac](https://sakibhtml323-source.github.io/NAMEATLAS/name/cormac/) — boy; Irish; "Charioteer"
+- [Cosette](https://sakibhtml323-source.github.io/NAMEATLAS/name/cosette/) — girl; French; "Little thing"; pronounced koh-ZET
+- [Craig](https://sakibhtml323-source.github.io/NAMEATLAS/name/craig/) — boy; Scottish; "Rock; crag"; pronounced KRAYG
+- [Curtis](https://sakibhtml323-source.github.io/NAMEATLAS/name/curtis/) — boy; French; "Courteous"; pronounced KER-tis
+- [Cyrus](https://sakibhtml323-source.github.io/NAMEATLAS/name/cyrus/) — boy; Persian; "Sun; throne"; pronounced SY-rus
+- [Daisy](https://sakibhtml323-source.github.io/NAMEATLAS/name/daisy/) — girl; English; "Day's eye; flower"; pronounced DAY-zee
+- [Dale](https://sakibhtml323-source.github.io/NAMEATLAS/name/dale/) — unisex; English; "Valley"; pronounced DAYL
+- [Daniel](https://sakibhtml323-source.github.io/NAMEATLAS/name/daniel/) — boy; Hebrew; "God is my judge"; pronounced DAN-yel
+- [Daphne](https://sakibhtml323-source.github.io/NAMEATLAS/name/daphne/) — girl; Greek; "Laurel tree"; pronounced DAF-nee
+- [Darius](https://sakibhtml323-source.github.io/NAMEATLAS/name/darius/) — boy; Persian; "Possessing goodness"; pronounced da-RY-us
+- [Dariush](https://sakibhtml323-source.github.io/NAMEATLAS/name/dariush/) — boy; Persian; "Possessing goodness"; pronounced dah-ree-OOSH
+- [Darya](https://sakibhtml323-source.github.io/NAMEATLAS/name/darya/) — girl; Persian; "Sea; wealth"; pronounced DAR-yah
+- [David](https://sakibhtml323-source.github.io/NAMEATLAS/name/david/) — boy; Hebrew; "Beloved"; pronounced DAY-vid
+- [Dean](https://sakibhtml323-source.github.io/NAMEATLAS/name/dean/) — boy; English; "Valley; church official"; pronounced DEEN
+- [Debashish](https://sakibhtml323-source.github.io/NAMEATLAS/name/debashish/) — boy; Bengali; "Blessing of the gods"; pronounced deb-ah-SHEESH
+- [Debjani](https://sakibhtml323-source.github.io/NAMEATLAS/name/debjani/) — girl; Sanskrit; "Divine"; pronounced deb-JAH-nee
+- [Delphine](https://sakibhtml323-source.github.io/NAMEATLAS/name/delphine/) — girl; French; "Of Delphi; dolphin"; pronounced del-FEEN
+- [Deniz](https://sakibhtml323-source.github.io/NAMEATLAS/name/deniz/) — unisex; Turkish; "Sea"; pronounced deh-NEEZ
+- [Dev](https://sakibhtml323-source.github.io/NAMEATLAS/name/dev/) — boy; Sanskrit; "God; deity"; pronounced DEV
+- [Devansh](https://sakibhtml323-source.github.io/NAMEATLAS/name/devansh/) — boy; Sanskrit; "Part of God"; pronounced DAY-vunsh
+- [Diego](https://sakibhtml323-source.github.io/NAMEATLAS/name/diego/) — boy; Spanish; "Supplanter (from James)"; pronounced dee-AY-go
+- [Dina](https://sakibhtml323-source.github.io/NAMEATLAS/name/dina/) — girl; Hebrew; "Judged; vindicated"; pronounced DEE-nah
+- [Dipankar](https://sakibhtml323-source.github.io/NAMEATLAS/name/dipankar/) — boy; Sanskrit; "Giver of light"; pronounced DEE-pun-kar
+- [Diya](https://sakibhtml323-source.github.io/NAMEATLAS/name/diya/) — girl; Sanskrit; "Lamp; light"; pronounced DEE-yah
+- [Dmitri](https://sakibhtml323-source.github.io/NAMEATLAS/name/dmitri/) — boy; Russian; "Follower of Demeter"; pronounced dmi-TREE
+- [Donald](https://sakibhtml323-source.github.io/NAMEATLAS/name/donald/) — boy; Scottish; "World ruler"; pronounced DON-ald
+- [Donna](https://sakibhtml323-source.github.io/NAMEATLAS/name/donna/) — girl; Italian; "Lady"; pronounced DON-ah
+- [Doris](https://sakibhtml323-source.github.io/NAMEATLAS/name/doris/) — girl; Greek; "Gift; of the sea"; pronounced DOR-is
+- [Dorothy](https://sakibhtml323-source.github.io/NAMEATLAS/name/dorothy/) — girl; Greek; "Gift of God"; pronounced DOR-oh-thee
+- [Drew](https://sakibhtml323-source.github.io/NAMEATLAS/name/drew/) — unisex; Greek; "Manly (from Andrew)"; pronounced DROO
+- [Dylan](https://sakibhtml323-source.github.io/NAMEATLAS/name/dylan/) — unisex; Welsh; "Son of the sea"; pronounced DIL-an
+- [Earl](https://sakibhtml323-source.github.io/NAMEATLAS/name/earl/) — boy; English; "Nobleman"; pronounced URL
+- [Earnest](https://sakibhtml323-source.github.io/NAMEATLAS/name/earnest/) — boy; German; "Serious"; pronounced ER-nest
+- [Eden](https://sakibhtml323-source.github.io/NAMEATLAS/name/eden/) — unisex; Hebrew; "Delight; paradise"; pronounced EE-den
+- [Edith](https://sakibhtml323-source.github.io/NAMEATLAS/name/edith/) — girl; English; "Prosperous in war"; pronounced EE-dith
+- [Edmund](https://sakibhtml323-source.github.io/NAMEATLAS/name/edmund/) — boy; English; "Prosperous protector"; pronounced ED-mund
+- [Edward](https://sakibhtml323-source.github.io/NAMEATLAS/name/edward/) — boy; English; "Wealthy guardian"; pronounced ED-ward
+- [Edwin](https://sakibhtml323-source.github.io/NAMEATLAS/name/edwin/) — boy; English; "Rich friend"; pronounced ED-win
+- [Ehsan](https://sakibhtml323-source.github.io/NAMEATLAS/name/ehsan/) — boy; Arabic; "Kindness; excellence"
+- [Elaine](https://sakibhtml323-source.github.io/NAMEATLAS/name/elaine/) — girl; French; "Bright; shining light"; pronounced eh-LAYN
+- [Elena](https://sakibhtml323-source.github.io/NAMEATLAS/name/elena/) — girl; Greek; "Torch; light"; pronounced eh-LAY-nah
+- [Eli](https://sakibhtml323-source.github.io/NAMEATLAS/name/eli/) — boy; Hebrew; "Ascended; my God"; pronounced EE-ly
+- [Elif](https://sakibhtml323-source.github.io/NAMEATLAS/name/elif/) — girl; Turkish; "The first letter of the alphabet"; pronounced eh-LEEF
+- [Elijah](https://sakibhtml323-source.github.io/NAMEATLAS/name/elijah/) — boy; Hebrew; "My God is Yahweh"; pronounced ee-LY-jah
+- [Elizabeth](https://sakibhtml323-source.github.io/NAMEATLAS/name/elizabeth/) — girl; Hebrew; "God is my oath"; pronounced eh-LIZ-ah-beth
+- [Elodie](https://sakibhtml323-source.github.io/NAMEATLAS/name/elodie/) — girl; French; "Foreign riches"; pronounced EL-oh-dee
+- [Eloise](https://sakibhtml323-source.github.io/NAMEATLAS/name/eloise/) — girl; French; "Healthy; wide"; pronounced EL-oh-eez
+- [Elsie](https://sakibhtml323-source.github.io/NAMEATLAS/name/elsie/) — girl; Scottish; "God is my oath (from Elizabeth)"; pronounced EL-see
+- [Emerson](https://sakibhtml323-source.github.io/NAMEATLAS/name/emerson/) — unisex; English; "Son of Emery"; pronounced EM-er-son
+- [Emi](https://sakibhtml323-source.github.io/NAMEATLAS/name/emi/) — girl; Japanese; "Beautiful blessing"; pronounced EH-mee
+- [Emilio](https://sakibhtml323-source.github.io/NAMEATLAS/name/emilio/) — boy; Latin; "Rival"; pronounced eh-MEE-lee-oh
+- [Emma](https://sakibhtml323-source.github.io/NAMEATLAS/name/emma/) — girl; German; "Universal; whole"; pronounced EM-ah
+- [Emre](https://sakibhtml323-source.github.io/NAMEATLAS/name/emre/) — boy; Turkish; "Friend; beloved"; pronounced EM-reh
+- [Enoch](https://sakibhtml323-source.github.io/NAMEATLAS/name/enoch/) — boy; Hebrew; "Dedicated; trained"; pronounced EE-nok
+- [Eric](https://sakibhtml323-source.github.io/NAMEATLAS/name/eric/) — boy; Norse; "Eternal ruler"; pronounced AIR-ik
+- [Erik](https://sakibhtml323-source.github.io/NAMEATLAS/name/erik/) — boy; Norse; "Eternal ruler"; pronounced AIR-ik
+- [Ernest](https://sakibhtml323-source.github.io/NAMEATLAS/name/ernest/) — boy; German; "Serious; resolute"; pronounced ER-nest
+- [Erwan](https://sakibhtml323-source.github.io/NAMEATLAS/name/erwan/) — boy; Breton; "Yew; archer"; pronounced er-WAHN
+- [Estelle](https://sakibhtml323-source.github.io/NAMEATLAS/name/estelle/) — girl; Latin; "Star"; pronounced es-TEL
+- [Ethan](https://sakibhtml323-source.github.io/NAMEATLAS/name/ethan/) — boy; Hebrew; "Strong; firm; enduring"; pronounced EE-than
+- [Etienne](https://sakibhtml323-source.github.io/NAMEATLAS/name/etienne/) — boy; Greek; "Crown"; pronounced eh-tee-EN
+- [Etta](https://sakibhtml323-source.github.io/NAMEATLAS/name/etta/) — girl; German; "Home ruler (from Henrietta)"; pronounced ET-ah
+- [Eudora](https://sakibhtml323-source.github.io/NAMEATLAS/name/eudora/) — girl; Greek; "Good gift"
+- [Eugene](https://sakibhtml323-source.github.io/NAMEATLAS/name/eugene/) — boy; Greek; "Well-born; noble"; pronounced yoo-JEEN
+- [Eunice](https://sakibhtml323-source.github.io/NAMEATLAS/name/eunice/) — girl; Greek; "Good victory"; pronounced YOO-nis
+- [Evander](https://sakibhtml323-source.github.io/NAMEATLAS/name/evander/) — boy; Greek; "Good man"; pronounced ee-VAN-der
+- [Evelyn](https://sakibhtml323-source.github.io/NAMEATLAS/name/evelyn/) — girl; English; "Desired; wished for"; pronounced EV-eh-lin
+- [Ewan](https://sakibhtml323-source.github.io/NAMEATLAS/name/ewan/) — boy; Scottish; "Born of the yew"
+- [Ezekiel](https://sakibhtml323-source.github.io/NAMEATLAS/name/ezekiel/) — boy; Hebrew; "God strengthens"; pronounced eh-ZEE-kee-el
+- [Ezra](https://sakibhtml323-source.github.io/NAMEATLAS/name/ezra/) — boy; Hebrew; "Help"; pronounced EZ-rah
+- [Fahim](https://sakibhtml323-source.github.io/NAMEATLAS/name/fahim/) — boy; Arabic; "Intelligent; understanding"; pronounced fah-HEEM
+- [Faisal](https://sakibhtml323-source.github.io/NAMEATLAS/name/faisal/) — boy; Arabic; "Decisive"; pronounced FY-sal
+- [Faith](https://sakibhtml323-source.github.io/NAMEATLAS/name/faith/) — girl; English; "Faith; trust"; pronounced FAYTH
+- [Farah](https://sakibhtml323-source.github.io/NAMEATLAS/name/farah/) — girl; Arabic; "Joy"
+- [Farhan](https://sakibhtml323-source.github.io/NAMEATLAS/name/farhan/) — boy; Arabic; "Happy; joyful"; pronounced far-HAHN
+- [Farid](https://sakibhtml323-source.github.io/NAMEATLAS/name/farid/) — boy; Arabic; "Unique; precious"; pronounced fah-REED
+- [Fariha](https://sakibhtml323-source.github.io/NAMEATLAS/name/fariha/) — girl; Arabic; "Happy"
+- [Fatima](https://sakibhtml323-source.github.io/NAMEATLAS/name/fatima/) — girl; Arabic; "One who abstains"; pronounced fah-TEE-mah
+- [Fay](https://sakibhtml323-source.github.io/NAMEATLAS/name/fay/) — girl; English; "Fairy; faith"; pronounced FAY
+- [Felipe](https://sakibhtml323-source.github.io/NAMEATLAS/name/felipe/) — boy; Greek; "Friend of horses"; pronounced feh-LEE-peh
+- [Felix](https://sakibhtml323-source.github.io/NAMEATLAS/name/felix/) — boy; Latin; "Happy; fortunate"; pronounced FEE-liks
+- [Fergus](https://sakibhtml323-source.github.io/NAMEATLAS/name/fergus/) — boy; Celtic; "Man of vigor"
+- [Finley](https://sakibhtml323-source.github.io/NAMEATLAS/name/finley/) — unisex; Scottish; "Fair-haired hero"; pronounced FIN-lee
+- [Finnian](https://sakibhtml323-source.github.io/NAMEATLAS/name/finnian/) — boy; Irish; "Fair"
+- [Fiorella](https://sakibhtml323-source.github.io/NAMEATLAS/name/fiorella/) — girl; Italian; "Little flower"
+- [Flavie](https://sakibhtml323-source.github.io/NAMEATLAS/name/flavie/) — girl; Latin; "Golden; blonde"; pronounced flah-VEE
+- [Fleur](https://sakibhtml323-source.github.io/NAMEATLAS/name/fleur/) — girl; French; "Flower"; pronounced FLUR
+- [Florian](https://sakibhtml323-source.github.io/NAMEATLAS/name/florian/) — boy; Latin; "Flowering"
+- [Floyd](https://sakibhtml323-source.github.io/NAMEATLAS/name/floyd/) — boy; Welsh; "Gray; hollow"; pronounced FLOYD
+- [Frankie](https://sakibhtml323-source.github.io/NAMEATLAS/name/frankie/) — unisex; Latin; "Free one (from Francis)"; pronounced FRANK-ee
+- [Franklin](https://sakibhtml323-source.github.io/NAMEATLAS/name/franklin/) — boy; English; "Free landholder"; pronounced FRANK-lin
+- [Freya](https://sakibhtml323-source.github.io/NAMEATLAS/name/freya/) — girl; Norse; "Lady; goddess of love"; pronounced FRAY-ah
+- [Friedrich](https://sakibhtml323-source.github.io/NAMEATLAS/name/friedrich/) — boy; German; "Peaceful ruler"; pronounced FREED-rik
+- [Gabriel](https://sakibhtml323-source.github.io/NAMEATLAS/name/gabriel/) — boy; Hebrew; "God is my strength"; pronounced gah-bree-EL
+- [Gabriela](https://sakibhtml323-source.github.io/NAMEATLAS/name/gabriela/) — girl; Hebrew; "God is my strength"; pronounced gah-bree-EL-ah
+- [Galahad](https://sakibhtml323-source.github.io/NAMEATLAS/name/galahad/) — boy; Arthurian; "Pure; noble"; pronounced GAL-ah-had
+- [Gary](https://sakibhtml323-source.github.io/NAMEATLAS/name/gary/) — boy; English; "Spear"; pronounced GAIR-ee
+- [Gaspard](https://sakibhtml323-source.github.io/NAMEATLAS/name/gaspard/) — boy; Persian; "Treasurer"; pronounced gas-PAR
+- [Gawain](https://sakibhtml323-source.github.io/NAMEATLAS/name/gawain/) — boy; Welsh; "White hawk"; pronounced gah-WAYN
+- [Genevieve](https://sakibhtml323-source.github.io/NAMEATLAS/name/genevieve/) — girl; French; "Tribe woman; white wave"; pronounced jen-eh-VEEV
+- [George](https://sakibhtml323-source.github.io/NAMEATLAS/name/george/) — boy; Greek; "Farmer; earth worker"; pronounced JORJ
+- [Georgette](https://sakibhtml323-source.github.io/NAMEATLAS/name/georgette/) — girl; French; "Farmer"; pronounced jor-JET
+- [Gerald](https://sakibhtml323-source.github.io/NAMEATLAS/name/gerald/) — boy; German; "Rule of the spear"; pronounced JER-ald
+- [Gideon](https://sakibhtml323-source.github.io/NAMEATLAS/name/gideon/) — boy; Hebrew; "Hewer; mighty warrior"; pronounced GID-ee-on
+- [Gilbert](https://sakibhtml323-source.github.io/NAMEATLAS/name/gilbert/) — boy; German; "Bright pledge"; pronounced GIL-bert
+- [Giulia](https://sakibhtml323-source.github.io/NAMEATLAS/name/giulia/) — girl; Italian; "Youthful"; pronounced JOO-lee-ah
+- [Gladys](https://sakibhtml323-source.github.io/NAMEATLAS/name/gladys/) — girl; Welsh; "Land; nation"; pronounced GLAD-is
+- [Golshan](https://sakibhtml323-source.github.io/NAMEATLAS/name/golshan/) — girl; Persian; "Rose garden"; pronounced gol-SHAHN
+- [Gordon](https://sakibhtml323-source.github.io/NAMEATLAS/name/gordon/) — boy; Scottish; "Great hill"; pronounced GOR-don
+- [Gouri](https://sakibhtml323-source.github.io/NAMEATLAS/name/gouri/) — girl; Sanskrit; "Fair one"
+- [Grace](https://sakibhtml323-source.github.io/NAMEATLAS/name/grace/) — girl; Latin; "Grace; favor"; pronounced GRAYS
+- [Grant](https://sakibhtml323-source.github.io/NAMEATLAS/name/grant/) — boy; English; "Great; large"; pronounced GRANT
+- [Greta](https://sakibhtml323-source.github.io/NAMEATLAS/name/greta/) — girl; German; "Pearl"; pronounced GRET-ah
+- [Guinevere](https://sakibhtml323-source.github.io/NAMEATLAS/name/guinevere/) — girl; Welsh; "White phantom; fair one"; pronounced GWIN-eh-veer
+- [Gwenael](https://sakibhtml323-source.github.io/NAMEATLAS/name/gwenael/) — boy; Breton; "Blessed and generous"; pronounced gwen-AH-el
+- [Ha-eun](https://sakibhtml323-source.github.io/NAMEATLAS/name/ha-eun/) — girl; Korean; "Grace; kindness"; pronounced hah-EUN
+- [Hafsa](https://sakibhtml323-source.github.io/NAMEATLAS/name/hafsa/) — girl; Arabic; "Young lioness"; pronounced HAF-sah
+- [Hamza](https://sakibhtml323-source.github.io/NAMEATLAS/name/hamza/) — boy; Arabic; "Strong; steadfast"; pronounced HAM-zah
+- [Hana](https://sakibhtml323-source.github.io/NAMEATLAS/name/hana/) — girl; Japanese; "Flower"; pronounced HAH-nah
+- [Hans](https://sakibhtml323-source.github.io/NAMEATLAS/name/hans/) — boy; German; "God is gracious"; pronounced HAHNS
+- [Harold](https://sakibhtml323-source.github.io/NAMEATLAS/name/harold/) — boy; Norse; "Army ruler"; pronounced HAIR-old
+- [Harper](https://sakibhtml323-source.github.io/NAMEATLAS/name/harper/) — unisex; English; "Harp player"; pronounced HAR-per
+- [Haru](https://sakibhtml323-source.github.io/NAMEATLAS/name/haru/) — unisex; Japanese; "Spring; sunlight"; pronounced HAH-roo
+- [Haruto](https://sakibhtml323-source.github.io/NAMEATLAS/name/haruto/) — boy; Japanese; "Sun; soar"; pronounced hah-ROO-toh
+- [Harvey](https://sakibhtml323-source.github.io/NAMEATLAS/name/harvey/) — boy; French; "Battle worthy"; pronounced HAR-vee
+- [Hassan](https://sakibhtml323-source.github.io/NAMEATLAS/name/hassan/) — boy; Arabic; "Handsome; good"; pronounced hah-SAHN
+- [Hattie](https://sakibhtml323-source.github.io/NAMEATLAS/name/hattie/) — girl; German; "Home ruler (from Harriet)"; pronounced HAT-ee
+- [Hayden](https://sakibhtml323-source.github.io/NAMEATLAS/name/hayden/) — unisex; English; "Hay valley"; pronounced HAY-den
+- [Hazel](https://sakibhtml323-source.github.io/NAMEATLAS/name/hazel/) — girl; English; "Hazel tree"; pronounced HAY-zel
+- [Heather](https://sakibhtml323-source.github.io/NAMEATLAS/name/heather/) — girl; English; "Heather flower"; pronounced HETH-er
+- [Helen](https://sakibhtml323-source.github.io/NAMEATLAS/name/helen/) — girl; Greek; "Torch; light"; pronounced HEL-en
+- [Henry](https://sakibhtml323-source.github.io/NAMEATLAS/name/henry/) — boy; German; "Home ruler"; pronounced HEN-ree
+- [Herbert](https://sakibhtml323-source.github.io/NAMEATLAS/name/herbert/) — boy; German; "Bright army"; pronounced HER-bert
+- [Hiba](https://sakibhtml323-source.github.io/NAMEATLAS/name/hiba/) — girl; Arabic; "Gift"; pronounced HEE-bah
+- [Hikari](https://sakibhtml323-source.github.io/NAMEATLAS/name/hikari/) — unisex; Japanese; "Light"; pronounced hee-KAH-ree
+- [Hilda](https://sakibhtml323-source.github.io/NAMEATLAS/name/hilda/) — girl; German; "Battle"; pronounced HIL-dah
+- [Hinata](https://sakibhtml323-source.github.io/NAMEATLAS/name/hinata/) — unisex; Japanese; "Sunny place"; pronounced hee-NAH-tah
+- [Hiroshi](https://sakibhtml323-source.github.io/NAMEATLAS/name/hiroshi/) — boy; Japanese; "Generous; prosperous"; pronounced hee-ROH-shee
+- [Hope](https://sakibhtml323-source.github.io/NAMEATLAS/name/hope/) — girl; English; "Hope"; pronounced HOHP
+- [Horace](https://sakibhtml323-source.github.io/NAMEATLAS/name/horace/) — boy; Latin; "Timekeeper"; pronounced HOR-is
+- [Howard](https://sakibhtml323-source.github.io/NAMEATLAS/name/howard/) — boy; English; "High guardian"; pronounced HOW-ard
+- [Hugo](https://sakibhtml323-source.github.io/NAMEATLAS/name/hugo/) — boy; German; "Mind; intellect"; pronounced HOO-go
+- [Ibrahim](https://sakibhtml323-source.github.io/NAMEATLAS/name/ibrahim/) — boy; Arabic; "Father of many (Abraham)"; pronounced ib-rah-HEEM
+- [Idris](https://sakibhtml323-source.github.io/NAMEATLAS/name/idris/) — boy; Arabic; "Interpreter; studious"; pronounced ID-ris
+- [Imogen](https://sakibhtml323-source.github.io/NAMEATLAS/name/imogen/) — girl; Celtic; "Maiden; beloved child"; pronounced IM-oh-jen
+- [Imran](https://sakibhtml323-source.github.io/NAMEATLAS/name/imran/) — boy; Arabic; "Prosperity; host"; pronounced im-RAHN
+- [Imtiaz](https://sakibhtml323-source.github.io/NAMEATLAS/name/imtiaz/) — boy; Arabic; "Distinction; excellence"; pronounced im-tee-AHZ
+- [Inaya](https://sakibhtml323-source.github.io/NAMEATLAS/name/inaya/) — girl; Arabic; "Care; concern"; pronounced ee-NYE-ah
+- [Indrajit](https://sakibhtml323-source.github.io/NAMEATLAS/name/indrajit/) — boy; Sanskrit; "Conqueror of Indra"; pronounced in-druh-JEET
+- [Ines](https://sakibhtml323-source.github.io/NAMEATLAS/name/ines/) — girl; Greek; "Pure; holy"; pronounced ee-NES
+- [Ingrid](https://sakibhtml323-source.github.io/NAMEATLAS/name/ingrid/) — girl; Norse; "Beautiful; beloved"; pronounced ING-rid
+- [Iori](https://sakibhtml323-source.github.io/NAMEATLAS/name/iori/) — unisex; Japanese; "Dependent; hermitage"; pronounced ee-OH-ree
+- [Iris](https://sakibhtml323-source.github.io/NAMEATLAS/name/iris/) — girl; Greek; "Rainbow; messenger"; pronounced EYE-ris
+- [Irving](https://sakibhtml323-source.github.io/NAMEATLAS/name/irving/) — boy; Scottish; "Green water"; pronounced ER-ving
+- [Isaac](https://sakibhtml323-source.github.io/NAMEATLAS/name/isaac/) — boy; Hebrew; "He will laugh"; pronounced EYE-zak
+- [Isabella](https://sakibhtml323-source.github.io/NAMEATLAS/name/isabella/) — girl; Italian; "Devoted to God"; pronounced iz-ah-BEL-ah
+- [Isadora](https://sakibhtml323-source.github.io/NAMEATLAS/name/isadora/) — girl; Greek; "Gift of Isis"; pronounced iz-ah-DOR-ah
+- [Isaiah](https://sakibhtml323-source.github.io/NAMEATLAS/name/isaiah/) — boy; Hebrew; "Salvation of the Lord"; pronounced eye-ZAY-ah
+- [Isha](https://sakibhtml323-source.github.io/NAMEATLAS/name/isha/) — girl; Sanskrit; "Goddess; one who protects"; pronounced EE-shah
+- [Ishaan](https://sakibhtml323-source.github.io/NAMEATLAS/name/ishaan/) — boy; Sanskrit; "Lord; sun"; pronounced ish-AHN
+- [Ishita](https://sakibhtml323-source.github.io/NAMEATLAS/name/ishita/) — girl; Sanskrit; "Desired; superior"; pronounced ee-SHEE-tah
+- [Isla](https://sakibhtml323-source.github.io/NAMEATLAS/name/isla/) — girl; Scottish; "Island"; pronounced EYE-lah
+- [Isolde](https://sakibhtml323-source.github.io/NAMEATLAS/name/isolde/) — girl; Welsh; "Ice ruler; fair lady"; pronounced ih-SOLD
+- [Ivan](https://sakibhtml323-source.github.io/NAMEATLAS/name/ivan/) — boy; Russian; "God is gracious"; pronounced ee-VAHN
+- [Ivy](https://sakibhtml323-source.github.io/NAMEATLAS/name/ivy/) — girl; English; "Ivy plant"; pronounced EYE-vee
+- [Jackie](https://sakibhtml323-source.github.io/NAMEATLAS/name/jackie/) — unisex; English; "God is gracious (from John/Jacqueline)"; pronounced JAK-ee
+- [Jackson](https://sakibhtml323-source.github.io/NAMEATLAS/name/jackson/) — boy; English; "Son of Jack"; pronounced JAK-sun
+- [Jamal](https://sakibhtml323-source.github.io/NAMEATLAS/name/jamal/) — boy; Arabic; "Beauty"; pronounced jah-MAHL
+- [James](https://sakibhtml323-source.github.io/NAMEATLAS/name/james/) — boy; Hebrew; "Supplanter"; pronounced JAYMZ
+- [Jamie](https://sakibhtml323-source.github.io/NAMEATLAS/name/jamie/) — unisex; English; "Supplanter (from James)"; pronounced JAY-mee
+- [Jana](https://sakibhtml323-source.github.io/NAMEATLAS/name/jana/) — girl; Arabic; "Garden; harvest"; pronounced JAH-nah
+- [Jannat](https://sakibhtml323-source.github.io/NAMEATLAS/name/jannat/) — girl; Arabic; "Paradise; garden"; pronounced jun-NAHT
+- [Jasmine](https://sakibhtml323-source.github.io/NAMEATLAS/name/jasmine/) — girl; Persian; "Jasmine flower"; pronounced JAZ-min
+- [Jason](https://sakibhtml323-source.github.io/NAMEATLAS/name/jason/) — boy; Greek; "Healer"; pronounced JAY-sun
+- [Javier](https://sakibhtml323-source.github.io/NAMEATLAS/name/javier/) — boy; Spanish; "New house"; pronounced hah-vee-AIR
+- [Jaya](https://sakibhtml323-source.github.io/NAMEATLAS/name/jaya/) — girl; Sanskrit; "Victory"
+- [Jean](https://sakibhtml323-source.github.io/NAMEATLAS/name/jean/) — unisex; French; "God is gracious"; pronounced JEEN
+- [Jeffrey](https://sakibhtml323-source.github.io/NAMEATLAS/name/jeffrey/) — boy; German; "Peaceful territory"; pronounced JEF-ree
+- [Jeremiah](https://sakibhtml323-source.github.io/NAMEATLAS/name/jeremiah/) — boy; Hebrew; "God will exalt"; pronounced jer-eh-MY-ah
+- [Jesse](https://sakibhtml323-source.github.io/NAMEATLAS/name/jesse/) — unisex; Hebrew; "Gift"; pronounced JES-ee
+- [Jessica](https://sakibhtml323-source.github.io/NAMEATLAS/name/jessica/) — girl; Hebrew; "God beholds"; pronounced JES-ih-kah
+- [Jethro](https://sakibhtml323-source.github.io/NAMEATLAS/name/jethro/) — boy; Hebrew; "Excellence; abundance"; pronounced JETH-roh
+- [Ji-ho](https://sakibhtml323-source.github.io/NAMEATLAS/name/ji-ho/) — boy; Korean; "Wisdom; vast"; pronounced jee-HO
+- [Jo](https://sakibhtml323-source.github.io/NAMEATLAS/name/jo/) — unisex; Hebrew; "God will increase"; pronounced JO
+- [Joao](https://sakibhtml323-source.github.io/NAMEATLAS/name/joao/) — boy; Portuguese; "God is gracious"; pronounced zhoo-OW
+- [Joel](https://sakibhtml323-source.github.io/NAMEATLAS/name/joel/) — boy; Hebrew; "The Lord is God"; pronounced JOHL
+- [John](https://sakibhtml323-source.github.io/NAMEATLAS/name/john/) — boy; Hebrew; "God is gracious"; pronounced JON
+- [Johnny](https://sakibhtml323-source.github.io/NAMEATLAS/name/johnny/) — unisex; Hebrew; "God is gracious"; pronounced JON-ee
+- [Jonah](https://sakibhtml323-source.github.io/NAMEATLAS/name/jonah/) — boy; Hebrew; "Dove"; pronounced JO-nah
+- [Jonathan](https://sakibhtml323-source.github.io/NAMEATLAS/name/jonathan/) — boy; Hebrew; "God has given"; pronounced JON-ah-than
+- [Jordan](https://sakibhtml323-source.github.io/NAMEATLAS/name/jordan/) — unisex; Hebrew; "To flow down"; pronounced JOR-dan
+- [Joseph](https://sakibhtml323-source.github.io/NAMEATLAS/name/joseph/) — boy; Hebrew; "He will add"; pronounced JO-sef
+- [Josephine](https://sakibhtml323-source.github.io/NAMEATLAS/name/josephine/) — girl; French; "God will add"; pronounced JO-seh-feen
+- [Joshua](https://sakibhtml323-source.github.io/NAMEATLAS/name/joshua/) — boy; Hebrew; "The Lord is salvation"; pronounced JOSH-oo-ah
+- [Josie](https://sakibhtml323-source.github.io/NAMEATLAS/name/josie/) — girl; Hebrew; "God will add"; pronounced JO-zee
+- [Joy](https://sakibhtml323-source.github.io/NAMEATLAS/name/joy/) — girl; English; "Joy"; pronounced JOY
+- [Joydeep](https://sakibhtml323-source.github.io/NAMEATLAS/name/joydeep/) — boy; Bengali; "Lamp of victory"; pronounced JOY-deep
+- [Judah](https://sakibhtml323-source.github.io/NAMEATLAS/name/judah/) — boy; Hebrew; "Praised"; pronounced JOO-dah
+- [Julia](https://sakibhtml323-source.github.io/NAMEATLAS/name/julia/) — girl; Latin; "Youthful"; pronounced JOO-lee-ah
+- [Julian](https://sakibhtml323-source.github.io/NAMEATLAS/name/julian/) — boy; Latin; "Youthful"; pronounced JOO-lee-an
+- [June](https://sakibhtml323-source.github.io/NAMEATLAS/name/june/) — girl; Latin; "Born in June"; pronounced JOON
+- [Justin](https://sakibhtml323-source.github.io/NAMEATLAS/name/justin/) — boy; Latin; "Just; fair"; pronounced JUS-tin
+- [Kabir](https://sakibhtml323-source.github.io/NAMEATLAS/name/kabir/) — boy; Arabic; "Great; powerful"; pronounced kah-BEER
+- [Kai](https://sakibhtml323-source.github.io/NAMEATLAS/name/kai/) — unisex; Hawaiian; "Sea; ocean (Hawaiian); forgiveness (Japanese)"; pronounced KY
+- [Kaito](https://sakibhtml323-source.github.io/NAMEATLAS/name/kaito/) — boy; Japanese; "Ocean; soaring"; pronounced KY-toh
+- [Kalpana](https://sakibhtml323-source.github.io/NAMEATLAS/name/kalpana/) — girl; Sanskrit; "Imagination"
+- [Kamal](https://sakibhtml323-source.github.io/NAMEATLAS/name/kamal/) — boy; Arabic; "Perfection"
+- [Kamala](https://sakibhtml323-source.github.io/NAMEATLAS/name/kamala/) — girl; Sanskrit; "Lotus"
+- [Karen](https://sakibhtml323-source.github.io/NAMEATLAS/name/karen/) — girl; Danish; "Pure"; pronounced KAIR-en
+- [Karim](https://sakibhtml323-source.github.io/NAMEATLAS/name/karim/) — boy; Arabic; "Generous; noble"; pronounced kah-REEM
+- [Karima](https://sakibhtml323-source.github.io/NAMEATLAS/name/karima/) — girl; Arabic; "Generous"; pronounced kah-REE-mah
+- [Kavya](https://sakibhtml323-source.github.io/NAMEATLAS/name/kavya/) — girl; Sanskrit; "Poetry; poem"; pronounced KAHV-yah
+- [Kayla](https://sakibhtml323-source.github.io/NAMEATLAS/name/kayla/) — girl; Hebrew; "Crown of laurel; pure"; pronounced KAY-lah
+- [Kelly](https://sakibhtml323-source.github.io/NAMEATLAS/name/kelly/) — unisex; Irish; "Bright-headed; warrior"; pronounced KEL-ee
+- [Kenji](https://sakibhtml323-source.github.io/NAMEATLAS/name/kenji/) — boy; Japanese; "Strong; second son"; pronounced KEN-jee
+- [Kenneth](https://sakibhtml323-source.github.io/NAMEATLAS/name/kenneth/) — boy; Scottish; "Born of fire; handsome"; pronounced KEN-eth
+- [Kenzo](https://sakibhtml323-source.github.io/NAMEATLAS/name/kenzo/) — boy; Japanese; "Strong and healthy"; pronounced KEN-zoh
+- [Kerry](https://sakibhtml323-source.github.io/NAMEATLAS/name/kerry/) — unisex; Irish; "Dark-haired; from Ciarraí"; pronounced KAIR-ee
+- [Kevin](https://sakibhtml323-source.github.io/NAMEATLAS/name/kevin/) — boy; Irish; "Gentle; handsome"; pronounced KEV-in
+- [Khalid](https://sakibhtml323-source.github.io/NAMEATLAS/name/khalid/) — boy; Arabic; "Eternal; immortal"; pronounced KHA-lid
+- [Kim](https://sakibhtml323-source.github.io/NAMEATLAS/name/kim/) — unisex; English; "From Kimberly; fortress meadow"; pronounced KIM
+- [Kimberly](https://sakibhtml323-source.github.io/NAMEATLAS/name/kimberly/) — girl; English; "From the meadow of the royal fortress"; pronounced KIM-ber-lee
+- [Kiran](https://sakibhtml323-source.github.io/NAMEATLAS/name/kiran/) — unisex; Sanskrit; "Ray of light"; pronounced KEE-run
+- [Kofi](https://sakibhtml323-source.github.io/NAMEATLAS/name/kofi/) — boy; Akan; "Born on Friday"; pronounced KOH-fee
+- [Kokoro](https://sakibhtml323-source.github.io/NAMEATLAS/name/kokoro/) — unisex; Japanese; "Heart; mind; spirit"; pronounced koh-KOH-roh
+- [Kwame](https://sakibhtml323-source.github.io/NAMEATLAS/name/kwame/) — boy; Akan; "Born on Saturday"; pronounced KWAH-meh
+- [Kyle](https://sakibhtml323-source.github.io/NAMEATLAS/name/kyle/) — boy; Scottish; "Narrow strait"; pronounced KYL
+- [Lakshmi](https://sakibhtml323-source.github.io/NAMEATLAS/name/lakshmi/) — girl; Sanskrit; "Goddess of wealth and fortune"
+- [Laleh](https://sakibhtml323-source.github.io/NAMEATLAS/name/laleh/) — girl; Persian; "Tulip"; pronounced lah-LEH
+- [Lamia](https://sakibhtml323-source.github.io/NAMEATLAS/name/lamia/) — girl; Arabic; "Radiant; shining"
+- [Lancelot](https://sakibhtml323-source.github.io/NAMEATLAS/name/lancelot/) — boy; French; "Servant"; pronounced LAN-seh-lot
+- [Lars](https://sakibhtml323-source.github.io/NAMEATLAS/name/lars/) — boy; Scandinavian; "Crowned with laurel"; pronounced LARS
+- [Laura](https://sakibhtml323-source.github.io/NAMEATLAS/name/laura/) — girl; Latin; "Laurel"; pronounced LOR-ah
+- [Lavinia](https://sakibhtml323-source.github.io/NAMEATLAS/name/lavinia/) — girl; Latin; "Woman of Rome"
+- [Lawrence](https://sakibhtml323-source.github.io/NAMEATLAS/name/lawrence/) — boy; Latin; "From Laurentum; laurel"; pronounced LOR-ens
+- [Layla](https://sakibhtml323-source.github.io/NAMEATLAS/name/layla/) — girl; Arabic; "Night; dark beauty"; pronounced LAY-lah
+- [Leah](https://sakibhtml323-source.github.io/NAMEATLAS/name/leah/) — girl; Hebrew; "Weary; delicate"; pronounced LEE-ah
+- [Leander](https://sakibhtml323-source.github.io/NAMEATLAS/name/leander/) — boy; Greek; "Lion-man"; pronounced lee-AN-der
+- [Lee](https://sakibhtml323-source.github.io/NAMEATLAS/name/lee/) — unisex; English; "Meadow; clearing"; pronounced LEE
+- [Leila](https://sakibhtml323-source.github.io/NAMEATLAS/name/leila/) — girl; Arabic; "Night"; pronounced LAY-lah
+- [Leo](https://sakibhtml323-source.github.io/NAMEATLAS/name/leo/) — boy; Latin; "Lion"; pronounced LEE-oh
+- [Leonard](https://sakibhtml323-source.github.io/NAMEATLAS/name/leonard/) — boy; German; "Brave lion"; pronounced LEN-ard
+- [Leopold](https://sakibhtml323-source.github.io/NAMEATLAS/name/leopold/) — boy; German; "Brave people"; pronounced LEE-oh-pold
+- [Leroy](https://sakibhtml323-source.github.io/NAMEATLAS/name/leroy/) — boy; French; "The king"; pronounced leh-ROY
+- [Leslie](https://sakibhtml323-source.github.io/NAMEATLAS/name/leslie/) — unisex; Scottish; "Garden of hollies"; pronounced LEZ-lee
+- [Lester](https://sakibhtml323-source.github.io/NAMEATLAS/name/lester/) — boy; English; "From Leicester"; pronounced LES-ter
+- [Levi](https://sakibhtml323-source.github.io/NAMEATLAS/name/levi/) — boy; Hebrew; "Joined; attached"; pronounced LEE-vy
+- [Li](https://sakibhtml323-source.github.io/NAMEATLAS/name/li/) — unisex; Chinese; "Plum; reason"; pronounced LEE
+- [Liam](https://sakibhtml323-source.github.io/NAMEATLAS/name/liam/) — boy; Irish; "Strong-willed warrior; protector"; pronounced LEE-um
+- [Lily](https://sakibhtml323-source.github.io/NAMEATLAS/name/lily/) — girl; English; "Lily flower"; pronounced LIL-ee
+- [Lina](https://sakibhtml323-source.github.io/NAMEATLAS/name/lina/) — girl; Arabic; "Tender; palm tree"; pronounced LEE-nah
+- [Linnea](https://sakibhtml323-source.github.io/NAMEATLAS/name/linnea/) — girl; Swedish; "Twinflower"; pronounced lin-NAY-ah
+- [Lisa](https://sakibhtml323-source.github.io/NAMEATLAS/name/lisa/) — girl; English; "God is my oath (from Elizabeth)"; pronounced LEE-sah
+- [Lisette](https://sakibhtml323-source.github.io/NAMEATLAS/name/lisette/) — girl; French; "God is my oath"; pronounced lee-ZET
+- [Logan](https://sakibhtml323-source.github.io/NAMEATLAS/name/logan/) — unisex; Scottish; "Little hollow"; pronounced LOH-gan
+- [Loic](https://sakibhtml323-source.github.io/NAMEATLAS/name/loic/) — boy; German; "Famous warrior"; pronounced loh-EEK
+- [Lottie](https://sakibhtml323-source.github.io/NAMEATLAS/name/lottie/) — girl; French; "Free woman (from Charlotte)"; pronounced LOT-ee
+- [Lou](https://sakibhtml323-source.github.io/NAMEATLAS/name/lou/) — unisex; German; "Famous warrior"; pronounced LOO
+- [Louis](https://sakibhtml323-source.github.io/NAMEATLAS/name/louis/) — boy; German; "Famous warrior"; pronounced LOO-ee
+- [Luca](https://sakibhtml323-source.github.io/NAMEATLAS/name/luca/) — boy; Italian; "From Lucania; light"; pronounced LOO-kah
+- [Lucas](https://sakibhtml323-source.github.io/NAMEATLAS/name/lucas/) — boy; Latin; "Light; from Lucania"; pronounced LOO-kas
+- [Lucia](https://sakibhtml323-source.github.io/NAMEATLAS/name/lucia/) — girl; Latin; "Light"; pronounced loo-CHEE-ah
+- [Luna](https://sakibhtml323-source.github.io/NAMEATLAS/name/luna/) — girl; Latin; "Moon"; pronounced LOO-nah
+- [Lyra](https://sakibhtml323-source.github.io/NAMEATLAS/name/lyra/) — girl; Greek; "Lyre; constellation"; pronounced LY-rah
+- [Lysander](https://sakibhtml323-source.github.io/NAMEATLAS/name/lysander/) — boy; Greek; "Liberator"
+- [Mabel](https://sakibhtml323-source.github.io/NAMEATLAS/name/mabel/) — girl; Latin; "Lovable"; pronounced MAY-bel
+- [Madhuri](https://sakibhtml323-source.github.io/NAMEATLAS/name/madhuri/) — girl; Sanskrit; "Sweetness"; pronounced MAH-doo-ree
+- [Mae](https://sakibhtml323-source.github.io/NAMEATLAS/name/mae/) — girl; English; "Pearl; month of May"; pronounced MAY
+- [Mael](https://sakibhtml323-source.github.io/NAMEATLAS/name/mael/) — boy; Breton; "Chief; prince"; pronounced MAYL
+- [Magnus](https://sakibhtml323-source.github.io/NAMEATLAS/name/magnus/) — boy; Latin; "Great"; pronounced MAG-nus
+- [Mahdi](https://sakibhtml323-source.github.io/NAMEATLAS/name/mahdi/) — boy; Arabic; "Guided"; pronounced MAH-dee
+- [Mahfuz](https://sakibhtml323-source.github.io/NAMEATLAS/name/mahfuz/) — boy; Arabic; "Protected"
+- [Mahir](https://sakibhtml323-source.github.io/NAMEATLAS/name/mahir/) — boy; Arabic; "Skilled"
+- [Maisie](https://sakibhtml323-source.github.io/NAMEATLAS/name/maisie/) — girl; Scottish; "Pearl (from Margaret)"; pronounced MAY-zee
+- [Makena](https://sakibhtml323-source.github.io/NAMEATLAS/name/makena/) — girl; Kikuyu; "Happy one"; pronounced mah-KEH-nah
+- [Mala](https://sakibhtml323-source.github.io/NAMEATLAS/name/mala/) — girl; Sanskrit; "Garland"
+- [Malachi](https://sakibhtml323-source.github.io/NAMEATLAS/name/malachi/) — boy; Hebrew; "My messenger"; pronounced MAL-ah-ky
+- [Marco](https://sakibhtml323-source.github.io/NAMEATLAS/name/marco/) — boy; Latin; "Dedicated to Mars"; pronounced MAR-koh
+- [Margaret](https://sakibhtml323-source.github.io/NAMEATLAS/name/margaret/) — girl; Greek; "Pearl"; pronounced MAR-garet
+- [Margaux](https://sakibhtml323-source.github.io/NAMEATLAS/name/margaux/) — girl; French; "Pearl"
+- [Margot](https://sakibhtml323-source.github.io/NAMEATLAS/name/margot/) — girl; French; "Pearl"; pronounced MAR-go
+- [Mariana](https://sakibhtml323-source.github.io/NAMEATLAS/name/mariana/) — girl; Latin; "Of the sea; bitter"; pronounced mah-ree-AH-nah
+- [Marine](https://sakibhtml323-source.github.io/NAMEATLAS/name/marine/) — girl; Latin; "Of the sea"; pronounced mah-REEN
+- [Marius](https://sakibhtml323-source.github.io/NAMEATLAS/name/marius/) — boy; Latin; "Of Mars"
+- [Mark](https://sakibhtml323-source.github.io/NAMEATLAS/name/mark/) — boy; Latin; "Warlike; dedicated to Mars"; pronounced MARK
+- [Marvin](https://sakibhtml323-source.github.io/NAMEATLAS/name/marvin/) — boy; Welsh; "Sea hill"; pronounced MAR-vin
+- [Mary](https://sakibhtml323-source.github.io/NAMEATLAS/name/mary/) — girl; Hebrew; "Beloved; bitter"; pronounced MAIR-ee
+- [Maryam](https://sakibhtml323-source.github.io/NAMEATLAS/name/maryam/) — girl; Arabic; "Beloved (Mary)"; pronounced mar-YAM
+- [Mason](https://sakibhtml323-source.github.io/NAMEATLAS/name/mason/) — boy; English; "Stone worker"; pronounced MAY-sun
+- [Mateo](https://sakibhtml323-source.github.io/NAMEATLAS/name/mateo/) — boy; Spanish; "Gift of God"; pronounced mah-TAY-oh
+- [Matteo](https://sakibhtml323-source.github.io/NAMEATLAS/name/matteo/) — boy; Italian; "Gift of God"; pronounced maht-TAY-oh
+- [Matthew](https://sakibhtml323-source.github.io/NAMEATLAS/name/matthew/) — boy; Hebrew; "Gift of God"; pronounced MATH-yoo
+- [Max](https://sakibhtml323-source.github.io/NAMEATLAS/name/max/) — unisex; Latin; "Greatest"; pronounced MAKS
+- [Maxime](https://sakibhtml323-source.github.io/NAMEATLAS/name/maxime/) — unisex; Latin; "Greatest"; pronounced mak-SEEM
+- [Maya](https://sakibhtml323-source.github.io/NAMEATLAS/name/maya/) — girl; Sanskrit; "Illusion; water"; pronounced MY-ah
+- [Meera](https://sakibhtml323-source.github.io/NAMEATLAS/name/meera/) — girl; Sanskrit; "Prosperous; saint"; pronounced MEE-rah
+- [Megan](https://sakibhtml323-source.github.io/NAMEATLAS/name/megan/) — girl; Welsh; "Pearl"; pronounced MEG-an
+- [Mehnaz](https://sakibhtml323-source.github.io/NAMEATLAS/name/mehnaz/) — girl; Persian; "Pride of the moon"
+- [Mehr](https://sakibhtml323-source.github.io/NAMEATLAS/name/mehr/) — unisex; Persian; "Sun; kindness"
+- [Mei](https://sakibhtml323-source.github.io/NAMEATLAS/name/mei/) — girl; Chinese; "Beautiful"; pronounced MAY
+- [Melissa](https://sakibhtml323-source.github.io/NAMEATLAS/name/melissa/) — girl; Greek; "Honeybee"; pronounced meh-LIS-ah
+- [Merlin](https://sakibhtml323-source.github.io/NAMEATLAS/name/merlin/) — boy; Welsh; "Sea fortress"; pronounced MER-lin
+- [Mia](https://sakibhtml323-source.github.io/NAMEATLAS/name/mia/) — girl; Scandinavian; "Mine; wished-for child"; pronounced MEE-ah
+- [Micah](https://sakibhtml323-source.github.io/NAMEATLAS/name/micah/) — boy; Hebrew; "Who is like the Lord?"; pronounced MY-kah
+- [Michael](https://sakibhtml323-source.github.io/NAMEATLAS/name/michael/) — boy; Hebrew; "Who is like God?"; pronounced MY-kul
+- [Michelle](https://sakibhtml323-source.github.io/NAMEATLAS/name/michelle/) — girl; French; "Who is like God?"; pronounced mi-SHELL
+- [Miguel](https://sakibhtml323-source.github.io/NAMEATLAS/name/miguel/) — boy; Hebrew; "Who is like God?"; pronounced mee-GEL
+- [Mihir](https://sakibhtml323-source.github.io/NAMEATLAS/name/mihir/) — boy; Sanskrit; "The sun; wind"; pronounced MEE-hir
+- [Mika](https://sakibhtml323-source.github.io/NAMEATLAS/name/mika/) — unisex; Japanese; "Beautiful fragrance"; pronounced MEE-kah
+- [Mildred](https://sakibhtml323-source.github.io/NAMEATLAS/name/mildred/) — girl; English; "Gentle strength"; pronounced MIL-dred
+- [Miles](https://sakibhtml323-source.github.io/NAMEATLAS/name/miles/) — boy; Latin; "Soldier; merciful"; pronounced MYLZ
+- [Milton](https://sakibhtml323-source.github.io/NAMEATLAS/name/milton/) — boy; English; "Mill town"; pronounced MIL-ton
+- [Min-jun](https://sakibhtml323-source.github.io/NAMEATLAS/name/min-jun/) — boy; Korean; "Clever; talented"; pronounced min-JOON
+- [Minnie](https://sakibhtml323-source.github.io/NAMEATLAS/name/minnie/) — girl; German; "Will; helmet (from Wilhelmina)"; pronounced MIN-ee
+- [Mio](https://sakibhtml323-source.github.io/NAMEATLAS/name/mio/) — unisex; Japanese; "Beautiful cherry blossom"; pronounced MEE-oh
+- [Mitali](https://sakibhtml323-source.github.io/NAMEATLAS/name/mitali/) — girl; Bengali; "Friendship"; pronounced mee-TAH-lee
+- [Mohini](https://sakibhtml323-source.github.io/NAMEATLAS/name/mohini/) — girl; Sanskrit; "Enchanting"
+- [Monique](https://sakibhtml323-source.github.io/NAMEATLAS/name/monique/) — girl; French; "Advisor; alone"; pronounced moh-NEEK
+- [Morgan](https://sakibhtml323-source.github.io/NAMEATLAS/name/morgan/) — unisex; Welsh; "Sea-born; circle"; pronounced MOR-gan
+- [Morgana](https://sakibhtml323-source.github.io/NAMEATLAS/name/morgana/) — girl; Welsh; "Sea-born"; pronounced mor-GAH-nah
+- [Morris](https://sakibhtml323-source.github.io/NAMEATLAS/name/morris/) — boy; Latin; "Dark-skinned; Moorish"; pronounced MOR-is
+- [Moses](https://sakibhtml323-source.github.io/NAMEATLAS/name/moses/) — boy; Hebrew; "Drawn from the water"; pronounced MOH-zez
+- [Mousumi](https://sakibhtml323-source.github.io/NAMEATLAS/name/mousumi/) — girl; Bengali; "Monsoon; seasonal wind"
+- [Mushfiq](https://sakibhtml323-source.github.io/NAMEATLAS/name/mushfiq/) — boy; Arabic; "Kind; compassionate"
+- [Nabil](https://sakibhtml323-source.github.io/NAMEATLAS/name/nabil/) — boy; Arabic; "Noble"; pronounced nah-BEEL
+- [Nabila](https://sakibhtml323-source.github.io/NAMEATLAS/name/nabila/) — girl; Arabic; "Noble"; pronounced nah-BEE-lah
+- [Nadia](https://sakibhtml323-source.github.io/NAMEATLAS/name/nadia/) — girl; Arabic; "Hope; delicate"; pronounced NAH-dee-ah
+- [Nana](https://sakibhtml323-source.github.io/NAMEATLAS/name/nana/) — girl; Japanese; "Seven; greens"; pronounced NAH-nah
+- [Nancy](https://sakibhtml323-source.github.io/NAMEATLAS/name/nancy/) — girl; English; "Grace (from Anne)"; pronounced NAN-see
+- [Nandini](https://sakibhtml323-source.github.io/NAMEATLAS/name/nandini/) — girl; Sanskrit; "Daughter; delightful"; pronounced nun-DEE-nee
+- [Nanette](https://sakibhtml323-source.github.io/NAMEATLAS/name/nanette/) — girl; French; "Grace"; pronounced nan-ET
+- [Nao](https://sakibhtml323-source.github.io/NAMEATLAS/name/nao/) — unisex; Japanese; "Honest; straight"; pronounced NAH-oh
+- [Naoki](https://sakibhtml323-source.github.io/NAMEATLAS/name/naoki/) — boy; Japanese; "Honest tree"
+- [Naomi](https://sakibhtml323-source.github.io/NAMEATLAS/name/naomi/) — girl; Hebrew; "Pleasantness"; pronounced nay-OH-mee
+- [Nasreen](https://sakibhtml323-source.github.io/NAMEATLAS/name/nasreen/) — girl; Persian; "Wild rose"
+- [Natasha](https://sakibhtml323-source.github.io/NAMEATLAS/name/natasha/) — girl; Russian; "Birthday; Christmas"; pronounced nah-TAH-shah
+- [Nathan](https://sakibhtml323-source.github.io/NAMEATLAS/name/nathan/) — boy; Hebrew; "He gave"; pronounced NAY-than
+- [Navya](https://sakibhtml323-source.github.io/NAMEATLAS/name/navya/) — girl; Sanskrit; "New; praiseworthy"; pronounced NAHV-yah
+- [Nayeem](https://sakibhtml323-source.github.io/NAMEATLAS/name/nayeem/) — boy; Arabic; "Comfort; blessing"
+- [Neel](https://sakibhtml323-source.github.io/NAMEATLAS/name/neel/) — boy; Sanskrit; "Blue"; pronounced NEEL
+- [Nell](https://sakibhtml323-source.github.io/NAMEATLAS/name/nell/) — girl; English; "Bright"; pronounced NEL
+- [Nellie](https://sakibhtml323-source.github.io/NAMEATLAS/name/nellie/) — girl; English; "Bright (from Helen/Eleanor)"; pronounced NEL-ee
+- [Nicholas](https://sakibhtml323-source.github.io/NAMEATLAS/name/nicholas/) — boy; Greek; "Victory of the people"; pronounced NIK-oh-las
+- [Nicolas](https://sakibhtml323-source.github.io/NAMEATLAS/name/nicolas/) — boy; Greek; "Victory of the people"; pronounced nee-ko-LAHS
+- [Nicole](https://sakibhtml323-source.github.io/NAMEATLAS/name/nicole/) — girl; Greek; "Victory of the people"; pronounced ni-KOHL
+- [Nicolette](https://sakibhtml323-source.github.io/NAMEATLAS/name/nicolette/) — girl; French; "Victory of the people"; pronounced nik-oh-LET
+- [Niloofar](https://sakibhtml323-source.github.io/NAMEATLAS/name/niloofar/) — girl; Persian; "Water lily"; pronounced nee-loo-FAR
+- [Nimue](https://sakibhtml323-source.github.io/NAMEATLAS/name/nimue/) — girl; Arthurian; "Lady of the Lake"; pronounced NIM-oo-ay
+- [Nina](https://sakibhtml323-source.github.io/NAMEATLAS/name/nina/) — girl; Spanish; "Little girl; dream"; pronounced NEE-nah
+- [Nisha](https://sakibhtml323-source.github.io/NAMEATLAS/name/nisha/) — girl; Sanskrit; "Night"; pronounced NEE-shah
+- [Noah](https://sakibhtml323-source.github.io/NAMEATLAS/name/noah/) — boy; Hebrew; "Rest; comfort"; pronounced NO-ah
+- [Noelle](https://sakibhtml323-source.github.io/NAMEATLAS/name/noelle/) — girl; French; "Christmas"; pronounced no-EL
+- [Noor](https://sakibhtml323-source.github.io/NAMEATLAS/name/noor/) — unisex; Arabic; "Light"; pronounced NOOR
+- [Nora](https://sakibhtml323-source.github.io/NAMEATLAS/name/nora/) — girl; Irish; "Honor; light"; pronounced NOR-ah
+- [Norman](https://sakibhtml323-source.github.io/NAMEATLAS/name/norman/) — boy; English; "Northman"; pronounced NOR-man
+- [Nova](https://sakibhtml323-source.github.io/NAMEATLAS/name/nova/) — girl; Latin; "New; star"; pronounced NO-vah
+- [Nusrat](https://sakibhtml323-source.github.io/NAMEATLAS/name/nusrat/) — girl; Arabic; "Victory; help"; pronounced NOOS-rut
+- [Océane](https://sakibhtml323-source.github.io/NAMEATLAS/name/océane/) — girl; French; "Ocean"; pronounced oh-say-AHN
+- [Odette](https://sakibhtml323-source.github.io/NAMEATLAS/name/odette/) — girl; French; "Wealth"; pronounced oh-DET
+- [Odile](https://sakibhtml323-source.github.io/NAMEATLAS/name/odile/) — girl; German; "Prosperity in battle"; pronounced oh-DEEL
+- [Olaf](https://sakibhtml323-source.github.io/NAMEATLAS/name/olaf/) — boy; Norse; "Ancestor's relic"; pronounced OH-lahf
+- [Oliver](https://sakibhtml323-source.github.io/NAMEATLAS/name/oliver/) — boy; Latin; "Olive tree"; pronounced OL-ih-ver
+- [Olivia](https://sakibhtml323-source.github.io/NAMEATLAS/name/olivia/) — girl; Latin; "Olive tree"; pronounced oh-LIV-ee-ah
+- [Omar](https://sakibhtml323-source.github.io/NAMEATLAS/name/omar/) — boy; Arabic; "Flourishing; long-lived"; pronounced OH-mar
+- [Opal](https://sakibhtml323-source.github.io/NAMEATLAS/name/opal/) — girl; Sanskrit; "Gem"; pronounced OH-pal
+- [Orion](https://sakibhtml323-source.github.io/NAMEATLAS/name/orion/) — boy; Greek; "Hunter; constellation"; pronounced oh-RY-on
+- [Oscar](https://sakibhtml323-source.github.io/NAMEATLAS/name/oscar/) — boy; Irish; "Deer friend; champion"; pronounced OS-kar
+- [Otto](https://sakibhtml323-source.github.io/NAMEATLAS/name/otto/) — boy; German; "Wealth; fortune"; pronounced OT-oh
+- [Owen](https://sakibhtml323-source.github.io/NAMEATLAS/name/owen/) — boy; Welsh; "Young warrior; well-born"; pronounced OH-en
+- [Padma](https://sakibhtml323-source.github.io/NAMEATLAS/name/padma/) — girl; Sanskrit; "Lotus"
+- [Pallab](https://sakibhtml323-source.github.io/NAMEATLAS/name/pallab/) — boy; Bengali; "Sprout; new leaf"
+- [Parisa](https://sakibhtml323-source.github.io/NAMEATLAS/name/parisa/) — girl; Persian; "Fairy; like a fairy"; pronounced pah-REE-sah
+- [Parker](https://sakibhtml323-source.github.io/NAMEATLAS/name/parker/) — unisex; English; "Park keeper"; pronounced PAR-ker
+- [Pascal](https://sakibhtml323-source.github.io/NAMEATLAS/name/pascal/) — boy; Latin; "Born at Easter"; pronounced pas-KAL
+- [Pat](https://sakibhtml323-source.github.io/NAMEATLAS/name/pat/) — unisex; Latin; "Noble (from Patrick/Patricia)"; pronounced PAT
+- [Patrick](https://sakibhtml323-source.github.io/NAMEATLAS/name/patrick/) — boy; Latin; "Nobleman"; pronounced PAT-rik
+- [Paul](https://sakibhtml323-source.github.io/NAMEATLAS/name/paul/) — boy; Latin; "Small; humble"; pronounced PAWL
+- [Paula](https://sakibhtml323-source.github.io/NAMEATLAS/name/paula/) — girl; Latin; "Small"; pronounced POW-lah
+- [Paulette](https://sakibhtml323-source.github.io/NAMEATLAS/name/paulette/) — girl; French; "Small"; pronounced paw-LET
+- [Pearl](https://sakibhtml323-source.github.io/NAMEATLAS/name/pearl/) — girl; English; "Pearl"; pronounced PURL
+- [Pedro](https://sakibhtml323-source.github.io/NAMEATLAS/name/pedro/) — boy; Greek; "Rock; stone"; pronounced PEH-dro
+- [Penelope](https://sakibhtml323-source.github.io/NAMEATLAS/name/penelope/) — girl; Greek; "Weaver; duck"; pronounced peh-NEL-oh-pee
+- [Percival](https://sakibhtml323-source.github.io/NAMEATLAS/name/percival/) — boy; French; "Pierces the valley"; pronounced PER-si-val
+- [Peregrine](https://sakibhtml323-source.github.io/NAMEATLAS/name/peregrine/) — boy; Latin; "Traveler; wanderer"
+- [Perrine](https://sakibhtml323-source.github.io/NAMEATLAS/name/perrine/) — girl; French; "Rock"; pronounced peh-REEN
+- [Peter](https://sakibhtml323-source.github.io/NAMEATLAS/name/peter/) — boy; Greek; "Rock"; pronounced PEE-ter
+- [Peyton](https://sakibhtml323-source.github.io/NAMEATLAS/name/peyton/) — unisex; English; "Fighting man's estate"; pronounced PAY-ton
+- [Philip](https://sakibhtml323-source.github.io/NAMEATLAS/name/philip/) — boy; Greek; "Friend of horses"; pronounced FIL-ip
+- [Phoenix](https://sakibhtml323-source.github.io/NAMEATLAS/name/phoenix/) — unisex; Greek; "Dark red; mythical bird"; pronounced FEE-niks
+- [Phyllis](https://sakibhtml323-source.github.io/NAMEATLAS/name/phyllis/) — girl; Greek; "Foliage; green branch"; pronounced FIL-is
+- [Pilar](https://sakibhtml323-source.github.io/NAMEATLAS/name/pilar/) — girl; Spanish; "Pillar"
+- [Pooja](https://sakibhtml323-source.github.io/NAMEATLAS/name/pooja/) — girl; Sanskrit; "Worship; prayer"; pronounced POO-jah
+- [Poppy](https://sakibhtml323-source.github.io/NAMEATLAS/name/poppy/) — girl; English; "Poppy flower"; pronounced POP-ee
+- [Prabir](https://sakibhtml323-source.github.io/NAMEATLAS/name/prabir/) — boy; Sanskrit; "Heroic; brave"; pronounced pro-BEER
+- [Pranav](https://sakibhtml323-source.github.io/NAMEATLAS/name/pranav/) — boy; Sanskrit; "The sacred sound Om"
+- [Prantik](https://sakibhtml323-source.github.io/NAMEATLAS/name/prantik/) — boy; Bengali; "Edge; frontier"
+- [Priya](https://sakibhtml323-source.github.io/NAMEATLAS/name/priya/) — girl; Sanskrit; "Beloved; dear"; pronounced PREE-yah
+- [Priyanka](https://sakibhtml323-source.github.io/NAMEATLAS/name/priyanka/) — girl; Sanskrit; "Dearest"; pronounced pree-YUN-kah
+- [Puja](https://sakibhtml323-source.github.io/NAMEATLAS/name/puja/) — girl; Sanskrit; "Worship; reverence"; pronounced POO-jah
+- [Pushpa](https://sakibhtml323-source.github.io/NAMEATLAS/name/pushpa/) — girl; Sanskrit; "Flower"
+- [Quinn](https://sakibhtml323-source.github.io/NAMEATLAS/name/quinn/) — unisex; Irish; "Descendant of Conn; wise"; pronounced KWIN
+- [Rachel](https://sakibhtml323-source.github.io/NAMEATLAS/name/rachel/) — girl; Hebrew; "Ewe; gentle"; pronounced RAY-chel
+- [Radha](https://sakibhtml323-source.github.io/NAMEATLAS/name/radha/) — girl; Sanskrit; "Success"
+- [Rafael](https://sakibhtml323-source.github.io/NAMEATLAS/name/rafael/) — boy; Hebrew; "God has healed"; pronounced rah-fah-EL
+- [Rafferty](https://sakibhtml323-source.github.io/NAMEATLAS/name/rafferty/) — boy; Irish; "Prosperity"
+- [Rafiq](https://sakibhtml323-source.github.io/NAMEATLAS/name/rafiq/) — boy; Arabic; "Friend; companion"
+- [Ragnar](https://sakibhtml323-source.github.io/NAMEATLAS/name/ragnar/) — boy; Norse; "Warrior of judgment"
+- [Rahim](https://sakibhtml323-source.github.io/NAMEATLAS/name/rahim/) — boy; Arabic; "Merciful"; pronounced rah-HEEM
+- [Raihan](https://sakibhtml323-source.github.io/NAMEATLAS/name/raihan/) — boy; Arabic; "Fragrant basil"
+- [Rajesh](https://sakibhtml323-source.github.io/NAMEATLAS/name/rajesh/) — boy; Sanskrit; "Lord of kings"
+- [Rakib](https://sakibhtml323-source.github.io/NAMEATLAS/name/rakib/) — boy; Arabic; "Guardian; watchful"
+- [Ralph](https://sakibhtml323-source.github.io/NAMEATLAS/name/ralph/) — boy; Norse; "Wolf counsel"; pronounced RALF
+- [Rania](https://sakibhtml323-source.github.io/NAMEATLAS/name/rania/) — girl; Arabic; "Queenly; gazing"; pronounced rah-NEE-ah
+- [Rashid](https://sakibhtml323-source.github.io/NAMEATLAS/name/rashid/) — boy; Arabic; "Rightly guided"; pronounced rah-SHEED
+- [Ravi](https://sakibhtml323-source.github.io/NAMEATLAS/name/ravi/) — boy; Sanskrit; "Sun"; pronounced RAH-vee
+- [Ray](https://sakibhtml323-source.github.io/NAMEATLAS/name/ray/) — unisex; English; "Counsel; beam of light"; pronounced RAY
+- [Raymond](https://sakibhtml323-source.github.io/NAMEATLAS/name/raymond/) — boy; German; "Wise protector"; pronounced RAY-mond
+- [Rayyan](https://sakibhtml323-source.github.io/NAMEATLAS/name/rayyan/) — boy; Arabic; "Gate of Paradise"; pronounced rye-YAHN
+- [Rebecca](https://sakibhtml323-source.github.io/NAMEATLAS/name/rebecca/) — girl; Hebrew; "To bind; captivating"; pronounced reh-BEK-ah
+- [Reese](https://sakibhtml323-source.github.io/NAMEATLAS/name/reese/) — unisex; Welsh; "Enthusiasm"; pronounced REES
+- [Remi](https://sakibhtml323-source.github.io/NAMEATLAS/name/remi/) — unisex; French; "Oarsman"; pronounced reh-MEE
+- [Remy](https://sakibhtml323-source.github.io/NAMEATLAS/name/remy/) — unisex; French; "Oarsman"; pronounced reh-MEE
+- [Ren](https://sakibhtml323-source.github.io/NAMEATLAS/name/ren/) — unisex; Japanese; "Lotus; love"; pronounced REN
+- [Renata](https://sakibhtml323-source.github.io/NAMEATLAS/name/renata/) — girl; Latin; "Reborn"; pronounced reh-NAH-tah
+- [Renée](https://sakibhtml323-source.github.io/NAMEATLAS/name/renée/) — girl; French; "Reborn"; pronounced reh-NAY
+- [Reuben](https://sakibhtml323-source.github.io/NAMEATLAS/name/reuben/) — boy; Hebrew; "Behold, a son"; pronounced ROO-ben
+- [Reyansh](https://sakibhtml323-source.github.io/NAMEATLAS/name/reyansh/) — boy; Sanskrit; "Ray of light"; pronounced ray-AHNSH
+- [Richard](https://sakibhtml323-source.github.io/NAMEATLAS/name/richard/) — boy; German; "Brave ruler"; pronounced RICH-ard
+- [Riku](https://sakibhtml323-source.github.io/NAMEATLAS/name/riku/) — boy; Japanese; "Land"; pronounced REE-koo
+- [Riley](https://sakibhtml323-source.github.io/NAMEATLAS/name/riley/) — unisex; Irish; "Valiant; rye clearing"; pronounced RY-lee
+- [Rimjhim](https://sakibhtml323-source.github.io/NAMEATLAS/name/rimjhim/) — girl; Hindi; "Light rain; drizzle"
+- [Rin](https://sakibhtml323-source.github.io/NAMEATLAS/name/rin/) — unisex; Japanese; "Dignified; cold"; pronounced RIN
+- [Ritwik](https://sakibhtml323-source.github.io/NAMEATLAS/name/ritwik/) — boy; Sanskrit; "Priest; one who conducts rites"; pronounced RIT-vik
+- [River](https://sakibhtml323-source.github.io/NAMEATLAS/name/river/) — unisex; English; "River; flowing water"; pronounced RIV-er
+- [Riya](https://sakibhtml323-source.github.io/NAMEATLAS/name/riya/) — girl; Hindi; "Singer; graceful"; pronounced REE-ah
+- [Rizwan](https://sakibhtml323-source.github.io/NAMEATLAS/name/rizwan/) — boy; Arabic; "Divine pleasure"; pronounced riz-WAHN
+- [Robert](https://sakibhtml323-source.github.io/NAMEATLAS/name/robert/) — boy; German; "Bright fame"; pronounced ROB-ert
+- [Robin](https://sakibhtml323-source.github.io/NAMEATLAS/name/robin/) — unisex; English; "Bright fame; bird"; pronounced ROB-in
+- [Rohan](https://sakibhtml323-source.github.io/NAMEATLAS/name/rohan/) — boy; Sanskrit; "Ascending; growing"; pronounced RO-han
+- [Roman](https://sakibhtml323-source.github.io/NAMEATLAS/name/roman/) — boy; Latin; "Citizen of Rome"; pronounced ROH-man
+- [Ronnie](https://sakibhtml323-source.github.io/NAMEATLAS/name/ronnie/) — unisex; Norse; "Ruler's counsel"; pronounced RON-ee
+- [Rosalie](https://sakibhtml323-source.github.io/NAMEATLAS/name/rosalie/) — girl; Latin; "Rose"; pronounced ROH-zah-lee
+- [Rose](https://sakibhtml323-source.github.io/NAMEATLAS/name/rose/) — girl; Latin; "Rose flower"; pronounced ROHZ
+- [Rosette](https://sakibhtml323-source.github.io/NAMEATLAS/name/rosette/) — girl; French; "Little rose"; pronounced roh-ZET
+- [Rowan](https://sakibhtml323-source.github.io/NAMEATLAS/name/rowan/) — unisex; Irish; "Little red one; rowan tree"; pronounced ROH-an
+- [Roxana](https://sakibhtml323-source.github.io/NAMEATLAS/name/roxana/) — girl; Persian; "Bright; dawn"; pronounced rok-SAH-nah
+- [Ruby](https://sakibhtml323-source.github.io/NAMEATLAS/name/ruby/) — girl; English; "Red gemstone"; pronounced ROO-bee
+- [Rudra](https://sakibhtml323-source.github.io/NAMEATLAS/name/rudra/) — boy; Sanskrit; "Roaring storm; a name of Shiva"
+- [Rukhsana](https://sakibhtml323-source.github.io/NAMEATLAS/name/rukhsana/) — girl; Persian; "Brilliant; radiant"
+- [Rupali](https://sakibhtml323-source.github.io/NAMEATLAS/name/rupali/) — girl; Sanskrit; "Beautiful; adorned with silver"; pronounced roo-PAH-lee
+- [Ruth](https://sakibhtml323-source.github.io/NAMEATLAS/name/ruth/) — girl; Hebrew; "Companion; friend"; pronounced ROOTH
+- [Ryan](https://sakibhtml323-source.github.io/NAMEATLAS/name/ryan/) — boy; Irish; "Little king"; pronounced RY-an
+- [Sabbir](https://sakibhtml323-source.github.io/NAMEATLAS/name/sabbir/) — boy; Arabic; "Patient"
+- [Sadia](https://sakibhtml323-source.github.io/NAMEATLAS/name/sadia/) — girl; Arabic; "Fortunate"
+- [Sadie](https://sakibhtml323-source.github.io/NAMEATLAS/name/sadie/) — girl; Hebrew; "Princess (from Sarah)"; pronounced SAY-dee
+- [Sage](https://sakibhtml323-source.github.io/NAMEATLAS/name/sage/) — unisex; Latin; "Wise; herb"; pronounced SAYJ
+- [Saikat](https://sakibhtml323-source.github.io/NAMEATLAS/name/saikat/) — boy; Bengali; "Sandy riverbank"; pronounced SY-kot
+- [Saki](https://sakibhtml323-source.github.io/NAMEATLAS/name/saki/) — girl; Japanese; "Blossom; cape"; pronounced SAH-kee
+- [Sakura](https://sakibhtml323-source.github.io/NAMEATLAS/name/sakura/) — girl; Japanese; "Cherry blossom"; pronounced sah-KOO-rah
+- [Salma](https://sakibhtml323-source.github.io/NAMEATLAS/name/salma/) — girl; Arabic; "Peaceful; safe"; pronounced SAL-mah
+- [Salman](https://sakibhtml323-source.github.io/NAMEATLAS/name/salman/) — boy; Arabic; "Safe; secure"; pronounced sal-MAHN
+- [Sam](https://sakibhtml323-source.github.io/NAMEATLAS/name/sam/) — unisex; Hebrew; "God has heard (from Samuel/Samantha)"; pronounced SAM
+- [Samantha](https://sakibhtml323-source.github.io/NAMEATLAS/name/samantha/) — girl; Aramaic; "Listener"; pronounced sah-MAN-tha
+- [Samiha](https://sakibhtml323-source.github.io/NAMEATLAS/name/samiha/) — girl; Arabic; "Generous; forgiving"; pronounced sah-MEE-hah
+- [Samir](https://sakibhtml323-source.github.io/NAMEATLAS/name/samir/) — boy; Arabic; "Entertaining companion"; pronounced sah-MEER
+- [Samuel](https://sakibhtml323-source.github.io/NAMEATLAS/name/samuel/) — boy; Hebrew; "God has heard"; pronounced SAM-yoo-el
+- [Sana](https://sakibhtml323-source.github.io/NAMEATLAS/name/sana/) — girl; Arabic; "Brilliance; radiance"; pronounced SAH-nah
+- [Sandra](https://sakibhtml323-source.github.io/NAMEATLAS/name/sandra/) — girl; Greek; "Defender of men (from Alexandra)"; pronounced SAN-dra
+- [Sandy](https://sakibhtml323-source.github.io/NAMEATLAS/name/sandy/) — unisex; Greek; "Defender of men"; pronounced SAN-dee
+- [Sarah](https://sakibhtml323-source.github.io/NAMEATLAS/name/sarah/) — girl; Hebrew; "Princess"; pronounced SAIR-ah
+- [Sawyer](https://sakibhtml323-source.github.io/NAMEATLAS/name/sawyer/) — unisex; English; "Wood cutter"; pronounced SOY-er
+- [Scarlett](https://sakibhtml323-source.github.io/NAMEATLAS/name/scarlett/) — girl; English; "Red"; pronounced SKAR-let
+- [Scott](https://sakibhtml323-source.github.io/NAMEATLAS/name/scott/) — boy; English; "From Scotland"; pronounced SKOT
+- [Sebastian](https://sakibhtml323-source.github.io/NAMEATLAS/name/sebastian/) — boy; Greek; "Venerable; revered"; pronounced seh-BAS-chan
+- [Seo-yeon](https://sakibhtml323-source.github.io/NAMEATLAS/name/seo-yeon/) — girl; Korean; "Auspicious; beautiful"; pronounced soh-YUN
+- [Seraphina](https://sakibhtml323-source.github.io/NAMEATLAS/name/seraphina/) — girl; Hebrew; "Fiery; burning one"; pronounced sair-ah-FEE-nah
+- [Seth](https://sakibhtml323-source.github.io/NAMEATLAS/name/seth/) — boy; Hebrew; "Appointed; placed"; pronounced SETH
+- [Severin](https://sakibhtml323-source.github.io/NAMEATLAS/name/severin/) — boy; Latin; "Stern"
+- [Shadi](https://sakibhtml323-source.github.io/NAMEATLAS/name/shadi/) — unisex; Persian; "Happiness"; pronounced SHAH-dee
+- [Shafiq](https://sakibhtml323-source.github.io/NAMEATLAS/name/shafiq/) — boy; Arabic; "Compassionate"; pronounced shah-FEEK
+- [Shahriar](https://sakibhtml323-source.github.io/NAMEATLAS/name/shahriar/) — boy; Persian; "King of the city"
+- [Shakil](https://sakibhtml323-source.github.io/NAMEATLAS/name/shakil/) — boy; Arabic; "Handsome"
+- [Shannon](https://sakibhtml323-source.github.io/NAMEATLAS/name/shannon/) — unisex; Irish; "Old river"; pronounced SHAN-on
+- [Sharmila](https://sakibhtml323-source.github.io/NAMEATLAS/name/sharmila/) — girl; Sanskrit; "Protector; one who gives comfort"; pronounced shar-MEE-lah
+- [Sharmin](https://sakibhtml323-source.github.io/NAMEATLAS/name/sharmin/) — girl; Persian; "Shy; modest"
+- [Shilpi](https://sakibhtml323-source.github.io/NAMEATLAS/name/shilpi/) — girl; Sanskrit; "Artist"
+- [Shirin](https://sakibhtml323-source.github.io/NAMEATLAS/name/shirin/) — girl; Persian; "Sweet"; pronounced shee-REEN
+- [Shreya](https://sakibhtml323-source.github.io/NAMEATLAS/name/shreya/) — girl; Sanskrit; "Auspicious; excellent"; pronounced SHRAY-ah
+- [Shuvo](https://sakibhtml323-source.github.io/NAMEATLAS/name/shuvo/) — boy; Bengali; "Auspicious"; pronounced SHOO-bo
+- [Sidney](https://sakibhtml323-source.github.io/NAMEATLAS/name/sidney/) — unisex; English; "Wide island"; pronounced SID-nee
+- [Sidonie](https://sakibhtml323-source.github.io/NAMEATLAS/name/sidonie/) — girl; French; "From Sidon"; pronounced see-doh-NEE
+- [Sienna](https://sakibhtml323-source.github.io/NAMEATLAS/name/sienna/) — girl; Italian; "Orange-red; from Siena"; pronounced see-EN-ah
+- [Sigrid](https://sakibhtml323-source.github.io/NAMEATLAS/name/sigrid/) — girl; Norse; "Victory; beautiful"; pronounced SIG-rid
+- [Silas](https://sakibhtml323-source.github.io/NAMEATLAS/name/silas/) — boy; Latin; "Forest; wood"; pronounced SY-las
+- [Simon](https://sakibhtml323-source.github.io/NAMEATLAS/name/simon/) — boy; Hebrew; "He has heard"; pronounced SY-mon
+- [Simone](https://sakibhtml323-source.github.io/NAMEATLAS/name/simone/) — unisex; Hebrew; "He has heard"; pronounced see-MOHN
+- [Sita](https://sakibhtml323-source.github.io/NAMEATLAS/name/sita/) — girl; Sanskrit; "Furrow; goddess"; pronounced SEE-tah
+- [Skyler](https://sakibhtml323-source.github.io/NAMEATLAS/name/skyler/) — unisex; Dutch; "Scholar; sheltering"; pronounced SKY-ler
+- [Sneha](https://sakibhtml323-source.github.io/NAMEATLAS/name/sneha/) — girl; Sanskrit; "Affection; love"; pronounced SNAY-hah
+- [Sofia](https://sakibhtml323-source.github.io/NAMEATLAS/name/sofia/) — girl; Greek; "Wisdom"; pronounced so-FEE-ah
+- [Solange](https://sakibhtml323-source.github.io/NAMEATLAS/name/solange/) — girl; French; "Solemn; dignified"; pronounced soh-LAHNZH
+- [Solène](https://sakibhtml323-source.github.io/NAMEATLAS/name/solène/) — girl; Latin; "Solemn"; pronounced soh-LEN
+- [Sophia](https://sakibhtml323-source.github.io/NAMEATLAS/name/sophia/) — girl; Greek; "Wisdom"; pronounced so-FEE-ah
+- [Sora](https://sakibhtml323-source.github.io/NAMEATLAS/name/sora/) — unisex; Japanese; "Sky"; pronounced SOH-rah
+- [Soraya](https://sakibhtml323-source.github.io/NAMEATLAS/name/soraya/) — girl; Persian; "Pleiades; princess"; pronounced soh-RY-ah
+- [Soren](https://sakibhtml323-source.github.io/NAMEATLAS/name/soren/) — boy; Danish; "Stern"; pronounced SOR-en
+- [Sota](https://sakibhtml323-source.github.io/NAMEATLAS/name/sota/) — boy; Japanese; "Sudden sound; soar"; pronounced SOH-tah
+- [Soumik](https://sakibhtml323-source.github.io/NAMEATLAS/name/soumik/) — boy; Bengali; "Gentle; friendly"
+- [Sourav](https://sakibhtml323-source.github.io/NAMEATLAS/name/sourav/) — boy; Sanskrit; "Fragrance"
+- [Sraboni](https://sakibhtml323-source.github.io/NAMEATLAS/name/sraboni/) — girl; Bengali; "Born in the monsoon month of Shravan"; pronounced shrah-BO-nee
+- [Srijan](https://sakibhtml323-source.github.io/NAMEATLAS/name/srijan/) — boy; Sanskrit; "Creation"
+- [Stanley](https://sakibhtml323-source.github.io/NAMEATLAS/name/stanley/) — boy; English; "Stone clearing"; pronounced STAN-lee
+- [Stella](https://sakibhtml323-source.github.io/NAMEATLAS/name/stella/) — girl; Latin; "Star"; pronounced STEL-ah
+- [Stephanie](https://sakibhtml323-source.github.io/NAMEATLAS/name/stephanie/) — girl; Greek; "Crown"; pronounced STEF-ah-nee
+- [Stephen](https://sakibhtml323-source.github.io/NAMEATLAS/name/stephen/) — boy; Greek; "Crown"; pronounced STEE-ven
+- [Steven](https://sakibhtml323-source.github.io/NAMEATLAS/name/steven/) — boy; Greek; "Crown; garland"; pronounced STEE-ven
+- [Stevie](https://sakibhtml323-source.github.io/NAMEATLAS/name/stevie/) — unisex; Greek; "Crown"; pronounced STEE-vee
+- [Subhankar](https://sakibhtml323-source.github.io/NAMEATLAS/name/subhankar/) — boy; Sanskrit; "Doer of good"; pronounced shoo-BUN-kar
+- [Sujata](https://sakibhtml323-source.github.io/NAMEATLAS/name/sujata/) — girl; Sanskrit; "Well-born; noble"; pronounced soo-JAH-tah
+- [Sultan](https://sakibhtml323-source.github.io/NAMEATLAS/name/sultan/) — boy; Arabic; "Ruler"
+- [Sumaiya](https://sakibhtml323-source.github.io/NAMEATLAS/name/sumaiya/) — girl; Arabic; "High; exalted"
+- [Susan](https://sakibhtml323-source.github.io/NAMEATLAS/name/susan/) — girl; Hebrew; "Lily"; pronounced SOO-zan
+- [Suzette](https://sakibhtml323-source.github.io/NAMEATLAS/name/suzette/) — girl; French; "Lily"; pronounced soo-ZET
+- [Sven](https://sakibhtml323-source.github.io/NAMEATLAS/name/sven/) — boy; Norse; "Young man; boy"
+- [Tahmina](https://sakibhtml323-source.github.io/NAMEATLAS/name/tahmina/) — girl; Persian; "Strong"
+- [Tahsin](https://sakibhtml323-source.github.io/NAMEATLAS/name/tahsin/) — boy; Arabic; "Improvement; praise"
+- [Tamim](https://sakibhtml323-source.github.io/NAMEATLAS/name/tamim/) — boy; Arabic; "Strong; complete"
+- [Tanguy](https://sakibhtml323-source.github.io/NAMEATLAS/name/tanguy/) — boy; Breton; "Fire dog; warrior"; pronounced tahn-GEE
+- [Tanmoy](https://sakibhtml323-source.github.io/NAMEATLAS/name/tanmoy/) — boy; Bengali; "Absorbed; engrossed"; pronounced TON-moy
+- [Tanvir](https://sakibhtml323-source.github.io/NAMEATLAS/name/tanvir/) — boy; Arabic; "Illumination"
+- [Tapan](https://sakibhtml323-source.github.io/NAMEATLAS/name/tapan/) — boy; Sanskrit; "The sun"; pronounced TAH-pun
+- [Tara](https://sakibhtml323-source.github.io/NAMEATLAS/name/tara/) — girl; Sanskrit; "Star; goddess"; pronounced TAH-rah
+- [Tariq](https://sakibhtml323-source.github.io/NAMEATLAS/name/tariq/) — boy; Arabic; "Morning star; path"; pronounced TAH-rik
+- [Tasnim](https://sakibhtml323-source.github.io/NAMEATLAS/name/tasnim/) — girl; Arabic; "Spring in Paradise"; pronounced tas-NEEM
+- [Taylor](https://sakibhtml323-source.github.io/NAMEATLAS/name/taylor/) — unisex; English; "Tailor"; pronounced TAY-lor
+- [Tendai](https://sakibhtml323-source.github.io/NAMEATLAS/name/tendai/) — unisex; Shona; "Be thankful"; pronounced ten-DYE
+- [Terry](https://sakibhtml323-source.github.io/NAMEATLAS/name/terry/) — unisex; Latin; "Soft; tender (from Terence)"; pronounced TAIR-ee
+- [Thalia](https://sakibhtml323-source.github.io/NAMEATLAS/name/thalia/) — girl; Greek; "To blossom; muse of comedy"; pronounced THAY-lee-ah
+- [Thandiwe](https://sakibhtml323-source.github.io/NAMEATLAS/name/thandiwe/) — girl; Zulu; "Beloved"; pronounced tahn-DEE-weh
+- [Thea](https://sakibhtml323-source.github.io/NAMEATLAS/name/thea/) — girl; Greek; "Goddess"; pronounced THEE-ah
+- [Thelma](https://sakibhtml323-source.github.io/NAMEATLAS/name/thelma/) — girl; Greek; "Will; wish"; pronounced THEL-mah
+- [Theodore](https://sakibhtml323-source.github.io/NAMEATLAS/name/theodore/) — boy; Greek; "Gift of God"; pronounced thee-oh-DOR
+- [Thiago](https://sakibhtml323-source.github.io/NAMEATLAS/name/thiago/) — boy; Portuguese; "Supplanter (from James)"; pronounced chee-AH-go
+- [Thibault](https://sakibhtml323-source.github.io/NAMEATLAS/name/thibault/) — boy; German; "Bold people"; pronounced tee-BOH
+- [Thomas](https://sakibhtml323-source.github.io/NAMEATLAS/name/thomas/) — boy; Aramaic; "Twin"; pronounced TOM-as
+- [Thora](https://sakibhtml323-source.github.io/NAMEATLAS/name/thora/) — girl; Norse; "Thunder"
+- [Timothy](https://sakibhtml323-source.github.io/NAMEATLAS/name/timothy/) — boy; Greek; "Honoring God"; pronounced TIM-oh-thee
+- [Tithi](https://sakibhtml323-source.github.io/NAMEATLAS/name/tithi/) — girl; Bengali; "Lunar day; date"; pronounced TEE-tee
+- [Tobias](https://sakibhtml323-source.github.io/NAMEATLAS/name/tobias/) — boy; Hebrew; "God is good"; pronounced toh-BY-as
+- [Tony](https://sakibhtml323-source.github.io/NAMEATLAS/name/tony/) — unisex; Latin; "Priceless"; pronounced TOH-nee
+- [Tracy](https://sakibhtml323-source.github.io/NAMEATLAS/name/tracy/) — unisex; English; "Warlike; from place name"; pronounced TRAY-see
+- [Tristan](https://sakibhtml323-source.github.io/NAMEATLAS/name/tristan/) — boy; Celtic; "Tumult; sad"; pronounced TRIS-tan
+- [Tyler](https://sakibhtml323-source.github.io/NAMEATLAS/name/tyler/) — unisex; English; "Tile maker"; pronounced TY-ler
+- [Uma](https://sakibhtml323-source.github.io/NAMEATLAS/name/uma/) — girl; Sanskrit; "Tranquility"
+- [Valentina](https://sakibhtml323-source.github.io/NAMEATLAS/name/valentina/) — girl; Latin; "Strong; healthy"; pronounced vah-len-TEE-nah
+- [Valeria](https://sakibhtml323-source.github.io/NAMEATLAS/name/valeria/) — girl; Latin; "Strength"; pronounced vah-LEH-ree-ah
+- [Vera](https://sakibhtml323-source.github.io/NAMEATLAS/name/vera/) — girl; Russian; "Faith; truth"; pronounced VEER-ah
+- [Vernon](https://sakibhtml323-source.github.io/NAMEATLAS/name/vernon/) — boy; French; "Alder grove"; pronounced VER-non
+- [Victor](https://sakibhtml323-source.github.io/NAMEATLAS/name/victor/) — boy; Latin; "Conqueror"; pronounced VIK-tor
+- [Vihaan](https://sakibhtml323-source.github.io/NAMEATLAS/name/vihaan/) — boy; Sanskrit; "Dawn; morning"; pronounced vee-HAHN
+- [Vikram](https://sakibhtml323-source.github.io/NAMEATLAS/name/vikram/) — boy; Sanskrit; "Valour; prowess"; pronounced VIK-ram
+- [Vincent](https://sakibhtml323-source.github.io/NAMEATLAS/name/vincent/) — boy; Latin; "Conquering"; pronounced VIN-sent
+- [Violet](https://sakibhtml323-source.github.io/NAMEATLAS/name/violet/) — girl; Latin; "Purple flower"; pronounced VY-oh-let
+- [Violette](https://sakibhtml323-source.github.io/NAMEATLAS/name/violette/) — girl; French; "Little violet"; pronounced vee-oh-LET
+- [Virginia](https://sakibhtml323-source.github.io/NAMEATLAS/name/virginia/) — girl; Latin; "Maiden; pure"; pronounced ver-JIN-ya
+- [Vivian](https://sakibhtml323-source.github.io/NAMEATLAS/name/vivian/) — unisex; Latin; "Alive"; pronounced VIV-ee-an
+- [Viviane](https://sakibhtml323-source.github.io/NAMEATLAS/name/viviane/) — girl; Latin; "Alive"; pronounced viv-ee-AHN
+- [Wade](https://sakibhtml323-source.github.io/NAMEATLAS/name/wade/) — boy; English; "To go; river crossing"; pronounced WAYD
+- [Wallace](https://sakibhtml323-source.github.io/NAMEATLAS/name/wallace/) — boy; French; "Foreigner; Welshman"; pronounced WAL-is
+- [Walter](https://sakibhtml323-source.github.io/NAMEATLAS/name/walter/) — boy; German; "Ruler of the army"; pronounced WAL-ter
+- [Wayne](https://sakibhtml323-source.github.io/NAMEATLAS/name/wayne/) — boy; English; "Wagon maker"; pronounced WAYN
+- [Wei](https://sakibhtml323-source.github.io/NAMEATLAS/name/wei/) — unisex; Chinese; "Greatness; power"; pronounced WAY
+- [William](https://sakibhtml323-source.github.io/NAMEATLAS/name/william/) — boy; German; "Resolute protector"; pronounced WIL-yum
+- [Willow](https://sakibhtml323-source.github.io/NAMEATLAS/name/willow/) — girl; English; "Willow tree"; pronounced WIL-oh
+- [Wilma](https://sakibhtml323-source.github.io/NAMEATLAS/name/wilma/) — girl; German; "Resolute protector"; pronounced WIL-mah
+- [Winnie](https://sakibhtml323-source.github.io/NAMEATLAS/name/winnie/) — girl; Welsh; "Fair; blessed"; pronounced WIN-ee
+- [Xenia](https://sakibhtml323-source.github.io/NAMEATLAS/name/xenia/) — girl; Greek; "Hospitality"
+- [Xerxes](https://sakibhtml323-source.github.io/NAMEATLAS/name/xerxes/) — boy; Persian; "Ruler over heroes"; pronounced ZERK-seez
+- [Yann](https://sakibhtml323-source.github.io/NAMEATLAS/name/yann/) — boy; Breton; "God is gracious"; pronounced YAHN
+- [Yasmin](https://sakibhtml323-source.github.io/NAMEATLAS/name/yasmin/) — girl; Persian; "Jasmine flower"; pronounced YAZ-min
+- [Yasmina](https://sakibhtml323-source.github.io/NAMEATLAS/name/yasmina/) — girl; Persian; "Jasmine"; pronounced yaz-MEE-nah
+- [Yseult](https://sakibhtml323-source.github.io/NAMEATLAS/name/yseult/) — girl; Welsh; "Fair lady"; pronounced ee-SULT
+- [Yui](https://sakibhtml323-source.github.io/NAMEATLAS/name/yui/) — girl; Japanese; "Tie; bind; excellence"; pronounced YOO-ee
+- [Yuki](https://sakibhtml323-source.github.io/NAMEATLAS/name/yuki/) — unisex; Japanese; "Snow; happiness"; pronounced YOO-kee
+- [Yuna](https://sakibhtml323-source.github.io/NAMEATLAS/name/yuna/) — girl; Japanese; "Excellence; kindness"; pronounced YOO-nah
+- [Yusuf](https://sakibhtml323-source.github.io/NAMEATLAS/name/yusuf/) — boy; Arabic; "God increases (Joseph)"; pronounced YOO-suf
+- [Yuto](https://sakibhtml323-source.github.io/NAMEATLAS/name/yuto/) — boy; Japanese; "Gentle; superior"; pronounced YOO-toh
+- [Yvette](https://sakibhtml323-source.github.io/NAMEATLAS/name/yvette/) — girl; French; "Yew tree"; pronounced ee-VET
+- [Zachary](https://sakibhtml323-source.github.io/NAMEATLAS/name/zachary/) — boy; Hebrew; "The Lord has remembered"; pronounced ZAK-ah-ree
+- [Zahid](https://sakibhtml323-source.github.io/NAMEATLAS/name/zahid/) — boy; Arabic; "Devout; ascetic"
+- [Zain](https://sakibhtml323-source.github.io/NAMEATLAS/name/zain/) — boy; Arabic; "Beauty; grace"; pronounced ZAYN
+- [Zara](https://sakibhtml323-source.github.io/NAMEATLAS/name/zara/) — girl; Arabic; "Blooming flower; radiance"; pronounced ZAH-rah
+- [Zarin](https://sakibhtml323-source.github.io/NAMEATLAS/name/zarin/) — girl; Persian; "Golden"
+- [Zayan](https://sakibhtml323-source.github.io/NAMEATLAS/name/zayan/) — boy; Arabic; "Beauty; grace"; pronounced zay-AHN
+- [Zayn](https://sakibhtml323-source.github.io/NAMEATLAS/name/zayn/) — boy; Arabic; "Beauty; grace"; pronounced ZAYN
+- [Zoya](https://sakibhtml323-source.github.io/NAMEATLAS/name/zoya/) — girl; Russian; "Life"; pronounced ZOY-ah
+- [Zubair](https://sakibhtml323-source.github.io/NAMEATLAS/name/zubair/) — boy; Arabic; "Strong; intelligent"; pronounced zoo-BAYR
+
+## Pet names
+
+Format: [Name](page) — animals; "meaning" (informal). Names without a link have no standalone page yet.
+
+- [Abby](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/abby/) — dog; "Father's joy"
+- [Ace](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ace/) — dog; "One; expert"
+- [Angel](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/angel/) — bird; "Messenger"
+- [Annie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/annie/) — dog; "Grace"
+- [Anubis](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/anubis/) — cat; "Egyptian jackal god"
+- Apache — horse
+- [Apollo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/apollo/) — cat, dog; "God of light; God of light and music (mythology)"
+- Aqua — fish
+- [Archie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/archie/) — dog; "Genuine; bold"
+- [Artemis](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/artemis/) — cat; "Goddess of hunt"
+- [Ash](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ash/) — cat, dog; "Ash tree; Ash tree; gray"
+- [Athena](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/athena/) — cat; "Goddess of wisdom"
+- [Atlas](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/atlas/) — dog; "Bearer; Titan"
+- [Atticus](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/atticus/) — cat; "From Attica; literary"
+- Baba — dog
+- [Bailey](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bailey/) — dog; "Bailiff; berry clearing"
+- [Bandit](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bandit/) — dog; "Outlaw"
+- [Basil](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/basil/) — cat; "Royal; herb"
+- [Bastet](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bastet/) — cat; "Egyptian cat goddess"
+- [Baxter](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/baxter/) — dog; "Baker"
+- Bean — guinea-pig, hamster, rabbit
+- [Beans](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/beans/) — dog; "Legume"
+- [Bear](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bear/) — dog; "Bear"
+- [Bella](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bella/) — cat, dog; "Beautiful"
+- [Bentley](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bentley/) — dog; "Bent grass meadow"
+- Berry — bird
+- [Binx](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/binx/) — cat; "From Hocus Pocus"
+- [Biscuit](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/biscuit/) — cat, dog, guinea-pig; "Baked good"
+- [Blaze](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/blaze/) — cat, dog, horse, reptile; "Flame; Flame; fire"
+- [Blue](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/blue/) — bird, dog; "Color; Color blue"
+- [Bonnie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bonnie/) — dog; "Pretty; cheerful"
+- [Boomer](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/boomer/) — dog; "Loud sound"
+- [Boots](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/boots/) — cat; "Footwear"
+- Brownie — dog
+- Bruiser — dog
+- [Bruno](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bruno/) — dog; "Brown"
+- [Bubbles](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bubbles/) — fish; "Air bubbles"
+- [Buddy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/buddy/) — bird, dog, hamster; "Friend"
+- [Bunny](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/bunny/) — rabbit; "Young rabbit"
+- [Buster](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/buster/) — dog; "Breaker"
+- [Buttercup](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/buttercup/) — guinea-pig; "Yellow flower"
+- [Caesar](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/caesar/) — cat; "Hairy; emperor"
+- [Cardamom](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cardamom/) — cat; "Spice"
+- [Cash](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cash/) — dog; "Money; hollow"
+- Champ — dog, horse
+- [Charlie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/charlie/) — bird, cat, dog; "Free man"
+- Chewie — dog
+- Chili — bird, dog
+- [Chip](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/chip/) — dog; "Small piece"
+- [Chirpy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/chirpy/) — bird; "One who chirps"
+- [Chloe](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/chloe/) — cat, dog; "Blooming"
+- [Churchill](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/churchill/) — cat; "Church hill"
+- [Cinnamon](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cinnamon/) — cat, dog, rabbit; "Spice"
+- [Cleo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cleo/) — cat, dog; "Glory; Glory; fame"
+- [Cleopatra](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cleopatra/) — cat; "Glory of the father"
+- Cloud — bird
+- [Cloudy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cloudy/) — cat; "Cloud-like"
+- [Clover](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/clover/) — cat, rabbit; "Lucky plant"
+- [Coco](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/coco/) — bird, cat, dog, guinea-pig, hamster; "Chocolate; Chocolate; coconut"
+- [Cocoa](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cocoa/) — dog, guinea-pig, rabbit; "Chocolate"
+- [Cody](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cody/) — dog; "Helper"
+- Comanche — horse
+- [Comet](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/comet/) — cat, horse; "Celestial; Celestial body"
+- [Cookie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cookie/) — dog, guinea-pig, hamster; "Cookie; Sweet biscuit"
+- [Cooper](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cooper/) — dog; "Barrel maker"
+- [Coral](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/coral/) — fish; "Marine growth"
+- [Cosmo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cosmo/) — cat; "Universe"
+- [Cotton](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/cotton/) — rabbit; "Soft fiber"
+- [Crush](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/crush/) — turtle; "From Finding Nemo"
+- Cupcake — dog
+- [Daisy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/daisy/) — cat, dog, hamster, horse; "Day's eye; flower; Flower"
+- Dakota — horse
+- [Darcy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/darcy/) — cat; "Dark one; literary"
+- [Diesel](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/diesel/) — dog; "Fuel"
+- [Dixie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/dixie/) — dog; "From the South"
+- Donatello — turtle
+- Dory — fish
+- Draco — reptile
+- [Dragon](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/dragon/) — lizard; "Mythical creature"
+- [Duke](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/duke/) — dog; "Nobleman"
+- Dusty — horse; "Dust-colored"
+- [Echo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/echo/) — bird, dog; "Sound reflection"
+- [Ellie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ellie/) — dog; "Light; bright"
+- Ember — cat, reptile
+- [Emma](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/emma/) — dog; "Universal"
+- Espresso — dog
+- Fang — reptile
+- [Felix](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/felix/) — cat; "Happy; fortunate"
+- [Fern](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/fern/) — dog; "Fern plant"
+- [Fig](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/fig/) — cat; "Fruit"
+- [Figaro](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/figaro/) — cat; "Literary; opera"
+- [Fin](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/fin/) — fish; "Fish fin"
+- [Finn](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/finn/) — dog, fish; "Fair; from Finland; Fin"
+- [Fitz](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/fitz/) — cat; "Son of"
+- Floppy — rabbit
+- Fluffy — cat
+- [Freya](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/freya/) — cat; "Norse goddess"
+- Garfield — cat
+- Ghost — horse
+- [Gigi](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/gigi/) — dog; "Earth worker"
+- [Ginger](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ginger/) — cat, dog; "Spice; Spice; reddish"
+- [Gizmo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/gizmo/) — cat, hamster; "Gadget"
+- [Goldie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/goldie/) — fish; "Golden"
+- [Grace](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/grace/) — dog; "Grace"
+- Groot — dog
+- [Gunner](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/gunner/) — dog; "Artilleryman"
+- [Hammy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/hammy/) — hamster; "Hamster diminutive"
+- [Hank](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/hank/) — dog; "Home ruler"
+- [Harley](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/harley/) — dog; "Hare meadow"
+- [Hazel](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/hazel/) — cat, dog; "Hazel tree"
+- [Hemingway](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/hemingway/) — cat; "Author name"
+- [Hera](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/hera/) — cat; "Queen of gods"
+- [Hermes](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/hermes/) — cat; "Messenger god"
+- [Honey](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/honey/) — dog; "Sweet"
+- Hop — rabbit
+- [Hopper](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/hopper/) — rabbit; "One who hops"
+- [Hunter](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/hunter/) — dog; "One who hunts"
+- Iago — bird
+- [Iggy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/iggy/) — lizard; "From iguana"
+- [Indigo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/indigo/) — dog; "Deep blue dye"
+- [Ivy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ivy/) — cat, dog; "Climbing plant"
+- [Jack](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/jack/) — cat, dog; "God is gracious"
+- [Jackson](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/jackson/) — dog; "Son of Jack"
+- Jade — reptile
+- [Jasper](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/jasper/) — cat, dog; "Treasured stone; Treasurer; stone"
+- Jax — dog
+- [June](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/june/) — dog; "June month"
+- [King](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/king/) — dog; "Ruler"
+- Kitty — cat
+- [Kiwi](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/kiwi/) — bird; "Flightless bird; fruit"
+- Kobe — dog
+- [Koda](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/koda/) — dog; "Friend; bear"
+- [Lady](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/lady/) — dog; "Noble woman"
+- Latte — dog
+- [Leo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/leo/) — cat, dog; "Lion"
+- Leonardo — turtle
+- Lightning — horse
+- [Lily](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/lily/) — cat, dog; "Lily flower"
+- [Loki](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/loki/) — cat, dog; "Trickster god"
+- [Lola](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/lola/) — dog; "Sorrows (from Dolores)"
+- [Louie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/louie/) — dog; "Famous warrior"
+- [Lucky](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/lucky/) — bird, dog; "Fortunate"
+- [Lucy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/lucy/) — cat, dog; "Light"
+- [Luke](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/luke/) — dog; "Light"
+- [Luna](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/luna/) — cat, dog; "Moon"
+- [Lyra](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/lyra/) — cat; "Lyre constellation"
+- [Maggie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/maggie/) — dog; "Pearl"
+- Majesty — horse
+- Major — dog
+- [Mango](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/mango/) — bird; "Tropical fruit"
+- [Maple](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/maple/) — cat, dog, rabbit; "Maple tree"
+- [Marina](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/marina/) — fish; "Of the sea"
+- [Marley](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/marley/) — dog; "Pleasant meadow"
+- [Marshmallow](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/marshmallow/) — cat; "Soft candy"
+- [Maverick](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/maverick/) — dog; "Independent"
+- [Max](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/max/) — bird, cat, dog, hamster; "Greatest"
+- Michelangelo — turtle
+- [Midnight](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/midnight/) — cat, horse; "Middle of night"
+- [Millie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/millie/) — dog; "Gentle strength"
+- [Milo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/milo/) — cat, dog; "Soldier; merciful"
+- Mint — cat
+- [Miso](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/miso/) — cat; "Japanese soup"
+- [Misty](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/misty/) — cat, dog; "Covered in mist"
+- Mittens — cat
+- [Mocha](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/mocha/) — dog; "Coffee"
+- [Mochi](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/mochi/) — cat, dog, guinea-pig, rabbit; "Japanese rice cake; Rice cake"
+- [Molly](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/molly/) — dog; "Star of the sea"
+- [Moose](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/moose/) — dog; "Moose"
+- [Muffin](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/muffin/) — dog, guinea-pig, hamster; "Small cake"
+- [Murphy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/murphy/) — dog; "Sea warrior"
+- Mustard — dog
+- [Naga](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/naga/) — snake; "Serpent deity"
+- [Nala](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/nala/) — cat, dog; "Gift; successful"
+- [Napoleon](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/napoleon/) — cat; "Lion of the new city"
+- [Nebula](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/nebula/) — cat; "Cosmic cloud"
+- [Neko](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/neko/) — cat; "Cat (Japanese)"
+- [Nemo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/nemo/) — fish; "Nobody; from Finding Nemo"
+- [Neptune](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/neptune/) — fish; "Sea god"
+- [Nibbles](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/nibbles/) — hamster, rabbit; "One who nibbles"
+- Noodle — dog
+- Nori — dog
+- [Nova](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/nova/) — cat, dog; "New; star; Star explosion"
+- [Nugget](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/nugget/) — dog, hamster; "Small golden piece; Small piece of gold"
+- [Nutmeg](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/nutmeg/) — cat; "Spice"
+- [Oakley](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/oakley/) — dog; "Oak meadow"
+- [Odin](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/odin/) — cat, dog; "Fury; Norse god; Norse chief god"
+- [Olive](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/olive/) — cat, dog, guinea-pig, rabbit; "Olive; Olive tree"
+- [Oliver](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/oliver/) — cat; "Olive tree"
+- [Oreo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/oreo/) — cat, rabbit; "Cookie"
+- [Orion](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/orion/) — cat; "Hunter constellation"
+- [Oscar](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/oscar/) — cat, dog; "God spear; champion"
+- [Otis](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/otis/) — dog; "Wealth; fortune"
+- Pancake — dog
+- [Parsley](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/parsley/) — cat; "Herb"
+- Pascal — bird, reptile
+- Peach — bird
+- [Peanut](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/peanut/) — bird, dog, guinea-pig, hamster, rabbit; "Nut; Peanut"
+- [Pearl](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/pearl/) — dog, fish; "Pearl"
+- [Pepper](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/pepper/) — bird, cat, dog; "Spice"
+- Phantom — horse
+- [Phoebe](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/phoebe/) — dog; "Bright; pure"
+- [Phoenix](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/phoenix/) — bird; "Mythical bird"
+- Pickle — dog
+- [Pickles](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/pickles/) — dog; "Pickled cucumber"
+- Pico — bird; "Beak; peak"
+- Piggy — guinea-pig
+- [Pip](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/pip/) — bird, hamster; "Seed; small"
+- [Piper](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/piper/) — dog; "Pipe player"
+- [Pixel](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/pixel/) — cat; "Image element"
+- [Poe](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/poe/) — cat; "Author name"
+- [Polly](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/polly/) — bird; "Popular form of Pollyanna"
+- Poppy — cat, dog; "Red flower"
+- Pretzel — dog
+- [Princess](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/princess/) — cat, dog; "Royal; Royal daughter"
+- [Pumpkin](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/pumpkin/) — cat, dog, guinea-pig; "Gourd; Orange gourd"
+- [Queen](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/queen/) — dog; "Female ruler"
+- [Rainbow](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/rainbow/) — bird; "Spectrum of light"
+- Rambo — dog
+- [Ramen](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ramen/) — cat, dog; "Noodle soup"
+- [Ranger](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ranger/) — dog, horse; "Forest guardian"
+- Rango — reptile
+- Raphael — turtle
+- Raven — cat
+- Reef — fish
+- [Remy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/remy/) — dog; "Oarsman"
+- [Rex](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/rex/) — dog, lizard, reptile; "King"
+- [Rio](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/rio/) — bird; "River"
+- [River](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/river/) — dog; "Flowing water"
+- [Rocco](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/rocco/) — dog; "Rest"
+- [Rocky](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/rocky/) — dog; "Rock; strong"
+- Rose — cat
+- [Rosemary](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/rosemary/) — cat; "Herb"
+- [Rosie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/rosie/) — dog; "Rose"
+- [Roxy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/roxy/) — dog; "Dawn"
+- [Ruby](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ruby/) — dog; "Red gem"
+- [Rusty](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/rusty/) — dog; "Red-haired"
+- [Sadie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/sadie/) — dog; "Princess"
+- [Saffron](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/saffron/) — cat; "Spice; color"
+- [Sage](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/sage/) — cat; "Herb; wise"
+- [Salem](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/salem/) — cat; "Peace; place name"
+- Salt — dog
+- [Sasha](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/sasha/) — dog; "Defender"
+- [Scales](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/scales/) — reptile, snake; "Skin covering"
+- [Scout](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/scout/) — cat, dog, horse; "Explorer; Explorer; literary"
+- [Shadow](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/shadow/) — cat, dog, horse; "Shade; Shade; darkness"
+- [Sheldon](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/sheldon/) — turtle; "From the shell"
+- [Shelly](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/shelly/) — turtle; "From the shell"
+- [Simba](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/simba/) — cat, dog; "Lion; Lion (Swahili)"
+- [Sky](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/sky/) — bird; "Heaven; atmosphere"
+- [Skye](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/skye/) — dog; "Cloud; island"
+- [Slither](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/slither/) — snake; "To glide"
+- [Smokey](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/smokey/) — cat; "Smoke-colored"
+- [Snowball](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/snowball/) — rabbit; "Ball of snow"
+- [Snowy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/snowy/) — guinea-pig; "Snow-like"
+- Socks — cat
+- [Sophie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/sophie/) — cat, dog; "Wisdom"
+- Speedy — turtle
+- [Spike](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/spike/) — bird, dog, lizard, reptile; "Sharp point"
+- [Spirit](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/spirit/) — dog, horse; "Soul; energy"
+- [Splash](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/splash/) — fish; "Water splash"
+- Squirt — turtle
+- [Star](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/star/) — horse; "Celestial body"
+- [Stella](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/stella/) — cat, dog; "Star"
+- [Storm](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/storm/) — cat, dog, horse; "Storm"
+- [Stormy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/stormy/) — cat; "Storm-like"
+- Sugar — dog
+- [Sunny](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/sunny/) — bird, dog; "Bright; cheerful"
+- [Sushi](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/sushi/) — cat, dog; "Japanese dish"
+- [Tank](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/tank/) — dog, turtle; "Armored vehicle; Sturdy"
+- [Teddy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/teddy/) — dog; "Gift of God; teddy bear"
+- [Thor](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/thor/) — cat, dog; "Thunder god"
+- [Thumper](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/thumper/) — rabbit; "One who thumps"
+- [Thunder](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/thunder/) — horse; "Loud sound from sky"
+- [Thyme](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/thyme/) — cat; "Herb"
+- [Tiger](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/tiger/) — cat; "Tiger"
+- Toby — dog
+- [Tofu](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/tofu/) — cat, dog; "Bean curd"
+- Tom — cat
+- [Trixie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/trixie/) — dog; "Bringer of joy"
+- [Tucker](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/tucker/) — dog; "Fabric pleater"
+- [Turbo](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/turbo/) — turtle; "Fast; powerful"
+- Turtle — turtle
+- [Tweety](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/tweety/) — bird; "Tweet sound"
+- Velvet — rabbit
+- [Waffles](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/waffles/) — dog; "Breakfast food"
+- [Wasabi](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/wasabi/) — cat, dog; "Spicy paste"
+- [Whiskers](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/whiskers/) — cat, hamster; "Facial hair"
+- [Willow](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/willow/) — cat, dog, guinea-pig, rabbit; "Willow tree"
+- [Winnie](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/winnie/) — dog; "Fair; blessed"
+- [Winston](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/winston/) — cat, dog; "Joyful stone"
+- Yertle — turtle
+- Yoda — dog
+- Zazu — bird
+- [Zelda](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/zelda/) — dog; "Gray fighting maid"
+- [Zeus](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/zeus/) — cat, dog; "God of the sky (mythology); Sky god"
+- [Ziggy](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/ziggy/) — cat, dog, reptile; "Playful, zigzagging; Victory"
+- [Zoe](https://sakibhtml323-source.github.io/NAMEATLAS/pet-name/zoe/) — dog; "Life"

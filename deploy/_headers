@@ -1,0 +1,11 @@
+# Real HTTP security headers for hosts that support them (Netlify, Cloudflare Pages: copy this file to the site root as "_headers").
+# GitHub Pages CANNOT send custom headers, so there these protections are NOT in effect - see GITHUB_PAGES_DEPLOYMENT.md and SECURITY.md.
+# The per-page meta CSP (scripts/styles hashed, no unsafe-inline) works everywhere; the header below adds what a meta tag cannot do.
+/*
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+/sw.js
+  Cache-Control: no-cache

@@ -1,0 +1,4 @@
+# Copy to robots.txt in the sakibhtml323-source.github.io repository (domain root).
+User-agent: *
+Allow: /
+Sitemap: https://sakibhtml323-source.github.io/NAMEATLAS/sitemap.xml

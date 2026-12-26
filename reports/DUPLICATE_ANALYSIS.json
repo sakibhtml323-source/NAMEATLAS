@@ -1,0 +1,13 @@
+{
+ "rows": 181179,
+ "names_with_more_than_one_record": 147,
+ "classification": {
+  "same name, different gender (legitimate: per-gender record)": 147
+ },
+ "examples_3plus_records": [],
+ "folded_by_build_merge": 390,
+ "merge_rule": "same NFC/casefold/whitespace-normalised name AND same gender; the folded row is kept whole in source_history, its id in merged_ids",
+ "merge_log_entries": 390,
+ "merged_by_hyphen_cleanup_2026_build": 25,
+ "records_renamed_by_trim": 43
+}

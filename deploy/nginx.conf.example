@@ -1,0 +1,14 @@
+# Example for a self-hosted nginx. Not needed on GitHub Pages (which cannot set headers).
+server {
+  listen 443 ssl http2;
+  server_name example.com;
+  root /var/www/nameatlas;
+  add_header Content-Security-Policy "frame-ancestors 'none'" always;
+  add_header X-Content-Type-Options "nosniff" always;
+  add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+  add_header Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()" always;
+  add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+  gzip on; gzip_types text/plain text/tab-separated-values application/json application/manifest+json text/css application/javascript image/svg+xml;
+  location = /sw.js { add_header Cache-Control "no-cache"; }
+  error_page 404 /404.html;
+}

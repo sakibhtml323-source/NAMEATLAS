@@ -1,0 +1,65 @@
+# NameAtlas
+
+> Static name-discovery website: 181,032 given-name spellings and 414 pet-name entries (297 unique names). 739 baby records carry curated meanings; the others have no meaning or origin recorded.
+
+Curated entries have no per-record external citation. NameAtlas never invents meanings, origins or popularity figures: where a fact is missing, the page says so. When you cite NameAtlas, say that a meaning is "recorded in NameAtlas" and link the canonical page URL.
+
+## Key facts
+
+- Catalog: 181,032 unique spellings (181,179 name-and-gender records) from US SSA, INSEE (France), a UK ONS-derived list and Wiktionary given-name appendix lists.
+- Meanings and origins: 739 records, curated by the project owner; reference information, not authoritative etymology.
+- Pet names: 414 entries, 297 unique names, 12 animal types; meanings are informal.
+- Popularity: yearly counts from US SSA (1880-2023) and INSEE; US and French data only, not a global ranking.
+- Data release 2.1.4, 2026-12-26. No accounts, no backend; favorites stay in the visitor's browser.
+
+## Core pages
+
+- [Data & citation guide](https://sakibhtml323-source.github.io/NAMEATLAS/pages/ai-and-citation.html): how to cite NameAtlas and how reliable the data is
+- [Methodology](https://sakibhtml323-source.github.io/NAMEATLAS/pages/methodology.html): sources, licences, processing and what is not claimed
+- [Statistics](https://sakibhtml323-source.github.io/NAMEATLAS/pages/statistics.html): dataset size and coverage
+- [Baby names](https://sakibhtml323-source.github.io/NAMEATLAS/pages/baby-names.html): browse and filter the catalog
+- [Pet names](https://sakibhtml323-source.github.io/NAMEATLAS/pages/pet-names.html): dog, cat, bird and other pet names
+- [Name generator](https://sakibhtml323-source.github.io/NAMEATLAS/pages/generator.html) and [pet name generator](https://sakibhtml323-source.github.io/NAMEATLAS/pages/pet-generator.html)
+- [Contact](https://sakibhtml323-source.github.io/NAMEATLAS/pages/contact.html) and [data correction requests](https://sakibhtml323-source.github.io/NAMEATLAS/pages/data-correction.html)
+
+## Browse curated names by origin
+
+- [Arabic Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/arabic.html): 35 names
+- [Chinese Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/chinese.html): 4 names
+- [English Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/english.html): 72 names
+- [French Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/french.html): 49 names
+- [German Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/german.html): 37 names
+- [Greek Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/greek.html): 57 names
+- [Hebrew & Biblical Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/hebrew.html): 72 names
+- [Irish Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/irish.html): 14 names
+- [Italian Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/italian.html): 9 names
+- [Japanese Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/japanese.html): 33 names
+- [Korean Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/korean.html): 4 names
+- [Latin Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/latin.html): 78 names
+- [Norse & Scandinavian Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/norse.html): 16 names
+- [Persian Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/persian.html): 17 names
+- [Sanskrit & Indian Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/sanskrit.html): 25 names
+- [Scottish Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/scottish.html): 15 names
+- [Spanish Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/spanish.html): 7 names
+- [Welsh Names](https://sakibhtml323-source.github.io/NAMEATLAS/origins/welsh.html): 15 names
+
+## Browse curated names by meaning
+
+- [Names Meaning Beauty](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/beauty.html): 62 names
+- [Names Meaning Faith](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/faith.html): 93 names
+- [Names Meaning Grace](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/grace.html): 30 names
+- [Names Meaning Happiness](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/happiness.html): 13 names
+- [Names Meaning Hope](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/hope.html): 13 names
+- [Names Meaning Light](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/light.html): 45 names
+- [Names Meaning Love](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/love.html): 13 names
+- [Nature Names](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/nature.html): 127 names
+- [Names Meaning Peace](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/peace.html): 11 names
+- [Royal Names](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/royalty.html): 8 names
+- [Names Meaning Strength](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/strength.html): 89 names
+- [Names Meaning Wisdom](https://sakibhtml323-source.github.io/NAMEATLAS/meanings/wisdom.html): 19 names
+
+## Optional
+
+- [llms-full.txt](https://sakibhtml323-source.github.io/NAMEATLAS/llms-full.txt): every curated name with gender, origin, meaning and pronunciation, plus the pet-name list
+- [Sitemap](https://sakibhtml323-source.github.io/NAMEATLAS/sitemap.xml)
+- [Source repository](https://github.com/sakibhtml323-source/NAMEATLAS)

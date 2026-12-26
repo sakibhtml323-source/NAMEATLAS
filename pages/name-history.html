@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lSH6WhIHj/paDtETxTlWFlaGP6mkfXYVTGFgzwcrWiM='; style-src 'self' 'sha256-7Pm8XTQ3T81vYSbAqueDkFp9s9dRxM2ydDFZ2kO9f0U='; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Name History | NameAtlas</title>
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://sakibhtml323-source.github.io/NAMEATLAS/pages/name-history.html">
+  <meta name="description" content="Historical US SSA popularity series for selected baby names.">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    .hist-chart { display: flex; align-items: flex-end; gap: 1px; height: 160px; width: 100%; overflow-x: auto; padding-bottom: 0.5rem; }
+    .hist-chart i { display: block; background: linear-gradient(180deg, var(--gold), var(--navy-light)); border-radius: 2px 2px 0 0; min-width: 3px; flex: 1 0 3px; }
+    .kpi { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0.75rem; margin: 1.25rem 0; }
+    .kpi div { background: var(--cream); border-radius: var(--radius-sm); padding: 0.85rem; }
+    .kpi strong { display: block; font-size: 1.1rem; color: var(--navy); }
+    .kpi span { font-size: 0.75rem; color: var(--text-muted); }
+  </style>
+<meta property="og:image" content="https://sakibhtml323-source.github.io/NAMEATLAS/icons/og-default.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="NameAtlas"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://sakibhtml323-source.github.io/NAMEATLAS/icons/og-default.png"><link rel="manifest" href="../manifest.webmanifest"><meta property="og:locale" content="en_US"><meta name="theme-color" content="#0B1426"></head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo"><span class="logo-mark">N</span> NameAtlas</a>
+      <nav class="nav" aria-label="Main navigation">
+        <div class="nav-dropdown">
+          <a href="../pages/baby-names.html" class="nav-link">Baby Names</a>
+          <div class="nav-dropdown-menu">
+            <a href="../pages/baby-names.html?gender=boy">Boy Names</a>
+            <a href="../pages/baby-names.html?gender=girl">Girl Names</a>
+            <a href="../pages/baby-names.html?gender=unisex">Unisex Names</a>
+            <a href="../pages/generator.html">Name Generator</a>
+            <a href="../pages/finder.html">Name Finder</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="../pages/pet-names.html" class="nav-link">Pet Names</a>
+          <div class="nav-dropdown-menu">
+            <a href="../pages/pet-names.html?animal=dog">Dog Names</a>
+            <a href="../pages/pet-names.html?animal=cat">Cat Names</a>
+            <a href="../pages/pet-names.html?animal=bird">Bird Names</a>
+            <a href="../pages/pet-generator.html">Pet Name Generator</a>
+          </div>
+        </div>
+        <a href="../pages/trends.html" class="nav-link">Trends</a>
+        <a href="../pages/statistics.html" class="nav-link">Statistics</a>
+        <a href="../pages/collections.html" class="nav-link">Collections</a>
+        <a href="../origins/" class="nav-link">Origins</a>
+        <a href="../pages/about.html" class="nav-link">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="mobile-toggle" id="mobile-toggle" type="button">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+      <a href="../index.html" class="logo"><span class="logo-mark">N</span> NameAtlas</a>
+      <button id="mobile-close" type="button">✕</button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="../pages/baby-names.html">Baby Names</a>
+      <a href="../pages/baby-names.html?gender=boy">Boy Names</a>
+      <a href="../pages/baby-names.html?gender=girl">Girl Names</a>
+      <a href="../pages/generator.html">Baby Name Generator</a>
+      <a href="../pages/finder.html">Name Finder</a>
+      <a href="../pages/pet-names.html">Pet Names</a>
+      <a href="../pages/pet-generator.html">Pet Name Generator</a>
+      <a href="../pages/collections.html">Collections</a>
+      <a href="../pages/trends.html">Trends</a>
+      <a href="../pages/statistics.html">Statistics</a>
+      <a href="../origins/">Origins</a>
+      <a href="../pages/favorites.html">Favorites</a>
+      <a href="../pages/compare.html">Compare</a>
+      <a href="../pages/about.html">About</a>
+    </nav>
+  </div>
+<main id="main" tabindex="-1">
+
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="../index.html">Home</a> <span class="sep">/</span> <a href="trends.html">Trends</a> <span class="sep">/</span> <span id="crumb-name">History</span></nav>
+      <h1 id="title-name">Name History</h1>
+      <p id="scope" class="text-muted"></p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container u-1d34c09">
+      <div id="status" class="text-muted mb-2">Loading…</div>
+      <div id="kpis" class="kpi u-6b99de8"></div>
+      <div class="u-6b99de8" id="chart-wrap">
+        <h2 class="mb-2 h3-style">Annual uses (both sexes combined)</h2>
+        <div class="hist-chart" id="chart" role="group" aria-label="Popularity chart"></div>
+      </div>
+      <p class="text-muted mt-3 u-1e8f47b">
+        Only names in the precomputed top set (by lifetime SSA count) have full series here.
+        The raw per-year source files are kept in the project repository under <code>data/statistics/ssa/</code>.
+      </p>
+      <div class="mt-3 flex gap-2 u-62da067">
+        <a class="btn btn-outline btn-sm" href="trends.html">Back to trends</a>
+        <a class="btn btn-outline btn-sm" id="link-catalog" href="baby-names.html">Browse names</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+<footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo"><span class="logo-mark">N</span> NameAtlas</a>
+          <p>A global platform for discovering baby names, pet names, and animal names — with meaning, origin, and story where the data supports it.</p>
+        </div>
+        <nav class="footer-col" aria-label="Baby names">
+          <p class="footer-heading">Baby Names</p>
+          <a href="../pages/baby-names.html">All Baby Names</a>
+          <a href="../pages/baby-names.html?gender=boy">Boy Names</a>
+          <a href="../pages/baby-names.html?gender=girl">Girl Names</a>
+          <a href="../pages/generator.html">Name Generator</a>
+          <a href="../pages/finder.html">Name Finder</a>
+          <a href="../origins/">Browse by Origin</a>
+        </nav>
+        <nav class="footer-col" aria-label="Pet names">
+          <p class="footer-heading">Pet Names</p>
+          <a href="../pages/pet-names.html">All Pet Names</a>
+          <a href="../pages/pet-names.html?animal=dog">Dog Names</a>
+          <a href="../pages/pet-names.html?animal=cat">Cat Names</a>
+          <a href="../pages/pet-generator.html">Pet Generator</a>
+          <a href="../pages/collections.html">Collections</a>
+        </nav>
+        <nav class="footer-col" aria-label="About and legal">
+          <p class="footer-heading">About &amp; Trust</p>
+          <a href="../pages/about.html">About</a>
+          <a href="../pages/methodology.html">Data Methodology</a> · <a href="../pages/guides.html">Naming Guides</a>
+          <a href="../pages/ai-and-citation.html">Data &amp; Citation</a>
+          <a href="../pages/data-correction.html">Data Correction</a>
+          <a href="../pages/accessibility.html">Accessibility</a>
+          <a href="../pages/privacy.html">Privacy Policy</a>
+          <a href="../pages/terms.html">Terms of Use</a>
+          <a href="../pages/disclaimer.html">Disclaimer</a>
+          <a href="../pages/contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NameAtlas (sakibhtml323-source). Site code under the <a href="../LICENSE">GNU AGPL-3.0</a>; name data keeps its <a href="../pages/methodology.html">source licences</a>.</span>
+        <span>Find a Name. Discover Its Story.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/core.js"></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', async () => {
+    NameAtlas.initCommon();
+    const params = new URLSearchParams(location.search);
+    const name = params.get('name') || '';
+    document.getElementById('crumb-name').textContent = name || 'History';
+    document.getElementById('title-name').textContent = name || 'Name History';
+    document.title = (name ? name + ' — History | NameAtlas' : 'Name History | NameAtlas');
+    if (!name) {
+      document.getElementById('status').textContent = 'Add ?name=Sophia to the URL.';
+      return;
+    }
+    const base = NameAtlas.getBase();
+    // Find in history index
+    let index;
+    try {
+      index = await (await fetch(base + 'data/statistics/history-index.json')).json();
+    } catch (e) {
+      document.getElementById('status').textContent = 'History index unavailable.';
+      return;
+    }
+    const entry = index.find(x => x.name.toLowerCase() === name.toLowerCase());
+    if (!entry) {
+      document.getElementById('status').innerHTML = 'No precomputed US SSA series for <strong>' +
+        NameAtlas.escapeHtml(name) + '</strong>. Histories exist for the top ~1,500 names by lifetime SSA count.';
+      return;
+    }
+    let rec;
+    try {
+      rec = await (await fetch(base + entry.file)).json();
+    } catch (e) {
+      document.getElementById('status').textContent = 'Could not load history file.';
+      return;
+    }
+    document.getElementById('status').style.display = 'none';
+    document.getElementById('scope').textContent = rec.scope + ' · ' + rec.license;
+    const fmt = n => Number(n).toLocaleString();
+    const kpis = document.getElementById('kpis');
+    kpis.style.display = 'grid';
+    const change = rec.change_2010s_vs_2000s_pct;
+    kpis.innerHTML = `
+      <div><strong>${NameAtlas.escapeHtml(fmt(rec.total))}</strong><span>Lifetime SSA uses</span></div>
+      <div><strong>${NameAtlas.escapeHtml(rec.peak_year || '—')}</strong><span>Peak year (${NameAtlas.escapeHtml(fmt(rec.peak_count || 0))})</span></div>
+      <div><strong>${NameAtlas.escapeHtml(rec.first_year || '—')}–${NameAtlas.escapeHtml(rec.last_year || '—')}</strong><span>Data range</span></div>
+      <div><strong>${change == null ? '—' : ((change>0?'+':'')+change+'%')}</strong><span>2010s vs 2000s</span></div>
+      <div><strong>${NameAtlas.escapeHtml(rec.gender_stat || '—')}</strong><span>Sex skew in SSA counts</span></div>
+    `;
+    const series = rec.series || [];
+    const max = Math.max(...series.map(x => x[1]), 1);
+    const chart = document.getElementById('chart');
+    document.getElementById('chart-wrap').style.display = 'block';
+    chart.innerHTML = series.map(([y, c]) => {
+      const h = Math.max(2, Math.round(150 * c / max));
+      return `<i title="${y}: ${c}" data-h="${h}"></i>`;
+    }).join('');
+    chart.querySelectorAll('i').forEach(i => { i.style.height = i.dataset.h + 'px'; });  // CSSOM: allowed by a strict style-src
+  });
+  </script>
+</body>
+</html>

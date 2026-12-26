@@ -1,0 +1,17 @@
+{
+ "release": "2.0.20",
+ "date": "2026-12-24",
+ "readiness": "CONDITIONALLY READY",
+ "tests": {
+  "PASS": 256,
+  "FAIL": 0,
+  "BLOCKED": 11,
+  "NOT TESTED": 5,
+  "NOT APPLICABLE": 0
+ },
+ "baby_rows": 181179,
+ "unique_spellings": 181032,
+ "pet_records": 414,
+ "html_files": 1321,
+ "sitemap_urls": 1089
+}

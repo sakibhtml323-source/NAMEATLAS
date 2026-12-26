@@ -1,0 +1,18 @@
+[
+ {
+  "id": "roxan1",
+  "name": "Roxan1",
+  "gender": "girl",
+  "reasons": [
+   "digit"
+  ]
+ },
+ {
+  "id": "name-259",
+  "name": "(א",
+  "gender": "boy",
+  "reasons": [
+   "unusual character"
+  ]
+ }
+]

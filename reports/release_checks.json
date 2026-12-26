@@ -1,0 +1,20 @@
+{
+ "info": {
+  "sitemap_urls": 1089,
+  "html_pages": 1321,
+  "pet_records": 414,
+  "unique_pet_names": 297
+ },
+ "checks": {
+  "sitemap_duplicates": 0,
+  "sitemap_problems": 0,
+  "broken_internal_refs": 0,
+  "jsonld_syntax_errors": 0,
+  "pet_count_claims_wrong": 0
+ },
+ "examples": {
+  "sitemap": [],
+  "links": [],
+  "jsonld": []
+ }
+}

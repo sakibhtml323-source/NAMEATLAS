@@ -1,0 +1,50 @@
+{
+ "computed_from_source_data": {
+  "baby_rows": 181179,
+  "unique_spellings": 181032,
+  "name_gender": 181179,
+  "gender": {
+   "boy": 82526,
+   "girl": 90998,
+   "unisex": 7655
+  },
+  "with_meaning": 739,
+  "with_origin": 739,
+  "missing_license": [],
+  "pet_records": 414,
+  "pet_names": 297,
+  "multi_animal_names": 81,
+  "pet_animal_types": 12,
+  "pet_pages_updated": 81,
+  "curated_profiles": 3310,
+  "curated_seo_pages": 739,
+  "search_index_rows": 181179,
+  "ssa_observations": 2117219,
+  "insee_observations": 648359,
+  "observations": 2765578,
+  "ssa_year_range": [
+   1880,
+   2023
+  ],
+  "histories_precomputed": 1500,
+  "html_pages": 1321,
+  "sitemap_urls": 1089,
+  "total_structured": 2947024,
+  "years_of_history": 144
+ },
+ "before_v1_3_3": {
+  "RELEASE_MANIFEST.baby_rows": 181204,
+  "shard_rows": 181179,
+  "difference": 25,
+  "explanation": "the 25 rows were merged by the hyphen/space clean-up build; the manifest was never regenerated",
+  "import_log_final_human_total_before_any_merge": 181569,
+  "folded_total": 390,
+  "check": "181179 + 390 = 181569"
+ },
+ "duplicate_slugs": {
+  "count": 0,
+  "examples": [],
+  "note": "ids, not slugs, identify records; detail pages resolve by id"
+ },
+ "documented_figure_sources": "scripts/stats.py registry"
+}

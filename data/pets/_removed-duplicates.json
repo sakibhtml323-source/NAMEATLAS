@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "apollo-dog",
+  "name": "Apollo",
+  "animal": "dog",
+  "gender": "boy",
+  "meaning": "God of light",
+  "style": [
+   "mythology",
+   "strong",
+   "elegant"
+  ],
+  "length": 6,
+  "startsWith": "A",
+  "endsWith": "O",
+  "syllables": 3,
+  "personality": [
+   "confident",
+   "noble"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "bailey-dog",
+  "name": "Bailey",
+  "animal": "dog",
+  "gender": "unisex",
+  "meaning": "Bailiff",
+  "style": [
+   "friendly",
+   "classic",
+   "popular"
+  ],
+  "length": 6,
+  "startsWith": "B",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "friendly",
+   "gentle"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "bella-dog",
+  "name": "Bella",
+  "animal": "dog",
+  "gender": "girl",
+  "meaning": "Beautiful",
+  "style": [
+   "elegant",
+   "cute",
+   "classic"
+  ],
+  "length": 5,
+  "startsWith": "B",
+  "endsWith": "A",
+  "syllables": 2,
+  "personality": [
+   "sweet",
+   "gentle"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "buddy-dog",
+  "name": "Buddy",
+  "animal": "dog",
+  "gender": "boy",
+  "meaning": "Friend",
+  "style": [
+   "classic",
+   "friendly"
+  ],
+  "length": 5,
+  "startsWith": "B",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "loyal",
+   "friendly"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "charlie-dog",
+  "name": "Charlie",
+  "animal": "dog",
+  "gender": "unisex",
+  "meaning": "Free man",
+  "style": [
+   "classic",
+   "friendly",
+   "popular"
+  ],
+  "length": 7,
+  "startsWith": "C",
+  "endsWith": "E",
+  "syllables": 2,
+  "personality": [
+   "playful",
+   "loyal"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "coco-dog",
+  "name": "Coco",
+  "animal": "dog",
+  "gender": "unisex",
+  "meaning": "Chocolate",
+  "style": [
+   "cute",
+   "food",
+   "short"
+  ],
+  "length": 4,
+  "startsWith": "C",
+  "endsWith": "O",
+  "syllables": 2,
+  "personality": [
+   "playful",
+   "sweet"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "cooper-dog",
+  "name": "Cooper",
+  "animal": "dog",
+  "gender": "boy",
+  "meaning": "Barrel maker",
+  "style": [
+   "modern",
+   "friendly",
+   "strong"
+  ],
+  "length": 6,
+  "startsWith": "C",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "energetic",
+   "loyal"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "daisy-dog",
+  "name": "Daisy",
+  "animal": "dog",
+  "gender": "girl",
+  "meaning": "Day's eye flower",
+  "style": [
+   "cute",
+   "nature",
+   "classic"
+  ],
+  "length": 5,
+  "startsWith": "D",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "cheerful",
+   "playful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "ginger-dog",
+  "name": "Ginger",
+  "animal": "dog",
+  "gender": "girl",
+  "meaning": "Spice; reddish",
+  "style": [
+   "cute",
+   "food",
+   "classic"
+  ],
+  "length": 6,
+  "startsWith": "G",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "spirited",
+   "playful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "luna-dog",
+  "name": "Luna",
+  "animal": "dog",
+  "gender": "girl",
+  "meaning": "Moon",
+  "style": [
+   "elegant",
+   "nature",
+   "unique"
+  ],
+  "length": 4,
+  "startsWith": "L",
+  "endsWith": "A",
+  "syllables": 2,
+  "personality": [
+   "gentle",
+   "curious"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "max-dog",
+  "name": "Max",
+  "animal": "dog",
+  "gender": "unisex",
+  "meaning": "Greatest",
+  "style": [
+   "classic",
+   "strong",
+   "short"
+  ],
+  "length": 3,
+  "startsWith": "M",
+  "endsWith": "X",
+  "syllables": 1,
+  "personality": [
+   "loyal",
+   "energetic"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "molly-dog",
+  "name": "Molly",
+  "animal": "dog",
+  "gender": "girl",
+  "meaning": "Star of the sea",
+  "style": [
+   "classic",
+   "cute",
+   "friendly"
+  ],
+  "length": 5,
+  "startsWith": "M",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "gentle",
+   "loyal"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "pepper-dog",
+  "name": "Pepper",
+  "animal": "dog",
+  "gender": "unisex",
+  "meaning": "Spice",
+  "style": [
+   "cute",
+   "food",
+   "unique"
+  ],
+  "length": 6,
+  "startsWith": "P",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "spirited",
+   "playful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "rex-dog",
+  "name": "Rex",
+  "animal": "dog",
+  "gender": "boy",
+  "meaning": "King",
+  "style": [
+   "strong",
+   "short",
+   "royal"
+  ],
+  "length": 3,
+  "startsWith": "R",
+  "endsWith": "X",
+  "syllables": 1,
+  "personality": [
+   "confident",
+   "protective"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "rocky-dog",
+  "name": "Rocky",
+  "animal": "dog",
+  "gender": "boy",
+  "meaning": "Rock; strong",
+  "style": [
+   "strong",
+   "tough",
+   "classic"
+  ],
+  "length": 5,
+  "startsWith": "R",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "brave",
+   "energetic"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "sadie-dog",
+  "name": "Sadie",
+  "animal": "dog",
+  "gender": "girl",
+  "meaning": "Princess",
+  "style": [
+   "cute",
+   "classic",
+   "friendly"
+  ],
+  "length": 5,
+  "startsWith": "S",
+  "endsWith": "E",
+  "syllables": 2,
+  "personality": [
+   "sweet",
+   "playful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "scout-dog",
+  "name": "Scout",
+  "animal": "dog",
+  "gender": "unisex",
+  "meaning": "Explorer",
+  "style": [
+   "unique",
+   "strong",
+   "nature"
+  ],
+  "length": 5,
+  "startsWith": "S",
+  "endsWith": "T",
+  "syllables": 1,
+  "personality": [
+   "curious",
+   "brave"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "teddy-dog",
+  "name": "Teddy",
+  "animal": "dog",
+  "gender": "boy",
+  "meaning": "Gift of God; teddy bear",
+  "style": [
+   "cute",
+   "friendly",
+   "classic"
+  ],
+  "length": 5,
+  "startsWith": "T",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "cuddly",
+   "gentle"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "willow-dog",
+  "name": "Willow",
+  "animal": "dog",
+  "gender": "girl",
+  "meaning": "Willow tree",
+  "style": [
+   "nature",
+   "elegant",
+   "unique"
+  ],
+  "length": 6,
+  "startsWith": "W",
+  "endsWith": "W",
+  "syllables": 2,
+  "personality": [
+   "gentle",
+   "graceful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "zeus-dog",
+  "name": "Zeus",
+  "animal": "dog",
+  "gender": "boy",
+  "meaning": "God of the sky",
+  "style": [
+   "strong",
+   "mythology",
+   "unique"
+  ],
+  "length": 4,
+  "startsWith": "Z",
+  "endsWith": "S",
+  "syllables": 1,
+  "personality": [
+   "powerful",
+   "protective"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "cleo-cat",
+  "name": "Cleo",
+  "animal": "cat",
+  "gender": "girl",
+  "meaning": "Glory",
+  "style": [
+   "elegant",
+   "classic",
+   "royal"
+  ],
+  "length": 4,
+  "startsWith": "C",
+  "endsWith": "O",
+  "syllables": 1,
+  "personality": [
+   "regal",
+   "independent"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "felix-cat",
+  "name": "Felix",
+  "animal": "cat",
+  "gender": "boy",
+  "meaning": "Happy; fortunate",
+  "style": [
+   "classic",
+   "friendly"
+  ],
+  "length": 5,
+  "startsWith": "F",
+  "endsWith": "X",
+  "syllables": 2,
+  "personality": [
+   "cheerful",
+   "curious"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "ivy-cat",
+  "name": "Ivy",
+  "animal": "cat",
+  "gender": "girl",
+  "meaning": "Ivy plant",
+  "style": [
+   "nature",
+   "elegant",
+   "short"
+  ],
+  "length": 3,
+  "startsWith": "I",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "graceful",
+   "independent"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "jasper-cat",
+  "name": "Jasper",
+  "animal": "cat",
+  "gender": "boy",
+  "meaning": "Treasured stone",
+  "style": [
+   "elegant",
+   "unique"
+  ],
+  "length": 6,
+  "startsWith": "J",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "calm",
+   "curious"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "leo-cat",
+  "name": "Leo",
+  "animal": "cat",
+  "gender": "boy",
+  "meaning": "Lion",
+  "style": [
+   "strong",
+   "short"
+  ],
+  "length": 3,
+  "startsWith": "L",
+  "endsWith": "O",
+  "syllables": 1,
+  "personality": [
+   "bold",
+   "confident"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "milo-cat",
+  "name": "Milo",
+  "animal": "cat",
+  "gender": "boy",
+  "meaning": "Soldier; merciful",
+  "style": [
+   "cute",
+   "modern"
+  ],
+  "length": 4,
+  "startsWith": "M",
+  "endsWith": "O",
+  "syllables": 2,
+  "personality": [
+   "playful",
+   "curious"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "misty-cat",
+  "name": "Misty",
+  "animal": "cat",
+  "gender": "girl",
+  "meaning": "Mist",
+  "style": [
+   "nature",
+   "elegant"
+  ],
+  "length": 5,
+  "startsWith": "M",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "gentle",
+   "quiet"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "nala-cat",
+  "name": "Nala",
+  "animal": "cat",
+  "gender": "girl",
+  "meaning": "Gift",
+  "style": [
+   "unique",
+   "elegant"
+  ],
+  "length": 4,
+  "startsWith": "N",
+  "endsWith": "A",
+  "syllables": 2,
+  "personality": [
+   "confident",
+   "loyal"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "oscar-cat",
+  "name": "Oscar",
+  "animal": "cat",
+  "gender": "boy",
+  "meaning": "Champion",
+  "style": [
+   "classic",
+   "elegant"
+  ],
+  "length": 5,
+  "startsWith": "O",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "dignified",
+   "curious"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "shadow-cat",
+  "name": "Shadow",
+  "animal": "cat",
+  "gender": "unisex",
+  "meaning": "Shade",
+  "style": [
+   "unique",
+   "dark",
+   "mysterious"
+  ],
+  "length": 6,
+  "startsWith": "S",
+  "endsWith": "W",
+  "syllables": 2,
+  "personality": [
+   "mysterious",
+   "quiet"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "simba-cat",
+  "name": "Simba",
+  "animal": "cat",
+  "gender": "boy",
+  "meaning": "Lion",
+  "style": [
+   "strong",
+   "unique",
+   "royal"
+  ],
+  "length": 5,
+  "startsWith": "S",
+  "endsWith": "A",
+  "syllables": 2,
+  "personality": [
+   "bold",
+   "playful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "echo-bird",
+  "name": "Echo",
+  "animal": "bird",
+  "gender": "unisex",
+  "meaning": "Reflection",
+  "style": [
+   "unique",
+   "elegant"
+  ],
+  "length": 4,
+  "startsWith": "E",
+  "endsWith": "O",
+  "syllables": 2,
+  "personality": [
+   "vocal"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "kiwi-bird",
+  "name": "Kiwi",
+  "animal": "bird",
+  "gender": "unisex",
+  "meaning": "Fruit; bird",
+  "style": [
+   "cute",
+   "unique"
+  ],
+  "length": 4,
+  "startsWith": "K",
+  "endsWith": "I",
+  "syllables": 2,
+  "personality": [
+   "playful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "mango-bird",
+  "name": "Mango",
+  "animal": "bird",
+  "gender": "unisex",
+  "meaning": "Fruit",
+  "style": [
+   "cute",
+   "food"
+  ],
+  "length": 5,
+  "startsWith": "M",
+  "endsWith": "O",
+  "syllables": 2,
+  "personality": [
+   "colorful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "polly-bird",
+  "name": "Polly",
+  "animal": "bird",
+  "gender": "girl",
+  "meaning": "Popular form",
+  "style": [
+   "classic",
+   "cute"
+  ],
+  "length": 5,
+  "startsWith": "P",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "talkative"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "rio-bird",
+  "name": "Rio",
+  "animal": "bird",
+  "gender": "unisex",
+  "meaning": "River",
+  "style": [
+   "unique",
+   "nature"
+  ],
+  "length": 3,
+  "startsWith": "R",
+  "endsWith": "O",
+  "syllables": 1,
+  "personality": [
+   "energetic"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "sky-bird",
+  "name": "Sky",
+  "animal": "bird",
+  "gender": "unisex",
+  "meaning": "Heaven",
+  "style": [
+   "nature",
+   "short"
+  ],
+  "length": 3,
+  "startsWith": "S",
+  "endsWith": "Y",
+  "syllables": 1,
+  "personality": [
+   "free"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "sunny-bird",
+  "name": "Sunny",
+  "animal": "bird",
+  "gender": "unisex",
+  "meaning": "Bright",
+  "style": [
+   "cute",
+   "nature"
+  ],
+  "length": 5,
+  "startsWith": "S",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "cheerful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "bubbles-fish",
+  "name": "Bubbles",
+  "animal": "fish",
+  "gender": "unisex",
+  "meaning": "Air bubbles",
+  "style": [
+   "cute",
+   "playful"
+  ],
+  "length": 7,
+  "startsWith": "B",
+  "endsWith": "S",
+  "syllables": 2,
+  "personality": [
+   "cheerful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "coral-fish",
+  "name": "Coral",
+  "animal": "fish",
+  "gender": "girl",
+  "meaning": "Marine growth",
+  "style": [
+   "nature",
+   "elegant"
+  ],
+  "length": 5,
+  "startsWith": "C",
+  "endsWith": "L",
+  "syllables": 2,
+  "personality": [
+   "graceful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "fin-fish",
+  "name": "Fin",
+  "animal": "fish",
+  "gender": "unisex",
+  "meaning": "Fish fin",
+  "style": [
+   "short",
+   "nature"
+  ],
+  "length": 3,
+  "startsWith": "F",
+  "endsWith": "N",
+  "syllables": 1,
+  "personality": [
+   "swift"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "nemo-fish",
+  "name": "Nemo",
+  "animal": "fish",
+  "gender": "boy",
+  "meaning": "Nobody",
+  "style": [
+   "unique",
+   "classic"
+  ],
+  "length": 4,
+  "startsWith": "N",
+  "endsWith": "O",
+  "syllables": 2,
+  "personality": [
+   "curious"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "blaze-horse",
+  "name": "Blaze",
+  "animal": "horse",
+  "gender": "unisex",
+  "meaning": "Flame",
+  "style": [
+   "strong",
+   "unique"
+  ],
+  "length": 5,
+  "startsWith": "B",
+  "endsWith": "E",
+  "syllables": 2,
+  "personality": [
+   "energetic"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "spirit-horse",
+  "name": "Spirit",
+  "animal": "horse",
+  "gender": "unisex",
+  "meaning": "Soul",
+  "style": [
+   "strong",
+   "unique"
+  ],
+  "length": 6,
+  "startsWith": "S",
+  "endsWith": "T",
+  "syllables": 2,
+  "personality": [
+   "free"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "star-horse",
+  "name": "Star",
+  "animal": "horse",
+  "gender": "unisex",
+  "meaning": "Celestial body",
+  "style": [
+   "elegant",
+   "short"
+  ],
+  "length": 4,
+  "startsWith": "S",
+  "endsWith": "R",
+  "syllables": 1,
+  "personality": [
+   "graceful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "thunder-horse",
+  "name": "Thunder",
+  "animal": "horse",
+  "gender": "boy",
+  "meaning": "Loud sky sound",
+  "style": [
+   "strong",
+   "powerful"
+  ],
+  "length": 7,
+  "startsWith": "T",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "powerful"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "spike-lizard",
+  "name": "Spike",
+  "animal": "lizard",
+  "gender": "boy",
+  "meaning": "Sharp point",
+  "style": [
+   "strong",
+   "tough"
+  ],
+  "length": 5,
+  "startsWith": "S",
+  "endsWith": "E",
+  "syllables": 2,
+  "personality": [
+   "bold"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "cinnamon-rabbit",
+  "name": "Cinnamon",
+  "animal": "rabbit",
+  "gender": "girl",
+  "meaning": "Spice",
+  "style": [
+   "cute",
+   "food"
+  ],
+  "length": 8,
+  "startsWith": "C",
+  "endsWith": "N",
+  "syllables": 3,
+  "personality": [
+   "sweet"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "clover-rabbit",
+  "name": "Clover",
+  "animal": "rabbit",
+  "gender": "girl",
+  "meaning": "Lucky plant",
+  "style": [
+   "nature",
+   "cute"
+  ],
+  "length": 6,
+  "startsWith": "C",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "gentle"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "hopper-rabbit",
+  "name": "Hopper",
+  "animal": "rabbit",
+  "gender": "unisex",
+  "meaning": "One who hops",
+  "style": [
+   "cute",
+   "playful"
+  ],
+  "length": 6,
+  "startsWith": "H",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "energetic"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "thumper-rabbit",
+  "name": "Thumper",
+  "animal": "rabbit",
+  "gender": "boy",
+  "meaning": "One who thumps",
+  "style": [
+   "cute",
+   "classic"
+  ],
+  "length": 7,
+  "startsWith": "T",
+  "endsWith": "R",
+  "syllables": 2,
+  "personality": [
+   "energetic"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "scales-snake",
+  "name": "Scales",
+  "animal": "snake",
+  "gender": "unisex",
+  "meaning": "Skin covering",
+  "style": [
+   "unique",
+   "nature"
+  ],
+  "length": 6,
+  "startsWith": "S",
+  "endsWith": "S",
+  "syllables": 2,
+  "personality": [
+   "quiet"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "shelly-turtle",
+  "name": "Shelly",
+  "animal": "turtle",
+  "gender": "girl",
+  "meaning": "From the shell",
+  "style": [
+   "cute",
+   "classic"
+  ],
+  "length": 6,
+  "startsWith": "S",
+  "endsWith": "Y",
+  "syllables": 2,
+  "personality": [
+   "calm"
+  ],
+  "themes": [],
+  "similar": []
+ },
+ {
+  "id": "turbo-turtle",
+  "name": "Turbo",
+  "animal": "turtle",
+  "gender": "boy",
+  "meaning": "Fast",
+  "style": [
+   "funny",
+   "unique"
+  ],
+  "length": 5,
+  "startsWith": "T",
+  "endsWith": "O",
+  "syllables": 2,
+  "personality": [
+   "determined"
+  ],
+  "themes": [],
+  "similar": []
+ }
+]

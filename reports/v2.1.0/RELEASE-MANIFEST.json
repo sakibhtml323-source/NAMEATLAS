@@ -1,0 +1,15 @@
+{
+ "release": "2.1.0",
+ "status": "release-candidate",
+ "date": "2026-12-25",
+ "tests": {
+  "PASS": 310,
+  "FAIL": 6,
+  "BLOCKED": 7,
+  "NOT TESTED": 5,
+  "NOT APPLICABLE": 0
+ },
+ "cross_engine": "24/24",
+ "baby_rows": 181179,
+ "pet_records": 414
+}

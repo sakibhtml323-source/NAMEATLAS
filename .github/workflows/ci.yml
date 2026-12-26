@@ -1,0 +1,77 @@
+# Continuous integration (code review S-07). Runs on every push and pull request.
+# Chromium, Firefox and WebKit all run the browser suites. They were NOT run for Firefox/WebKit when this file was written (no access to those browsers
+# in the build environment), so the first run of this workflow is the first real Firefox/WebKit result - read it, do not assume it is green.
+name: ci
+on: { push: { branches: [main] }, pull_request: {}, workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Generated files are in step with the sources
+        run: |
+          python3 scripts/checksums.py --check
+          python3 scripts/stamp_version.py --check
+          python3 scripts/csp_hashes.py --check
+          python3 scripts/page_hygiene.py --check
+          python3 scripts/selfhost_fonts.py --check
+          python3 scripts/build_search_segments.py --check
+          python3 scripts/pet_pages.py --check
+          python3 scripts/seo_aeo_geo.py --check
+          python3 scripts/stats.py --check
+          python3 scripts/validate_data.py
+          python3 scripts/enrich_content.py --check
+      - name: Unit, data, site and SEO suites
+        run: |
+          node tests/test.js && python3 tests/audit.py
+          node tests/failure_tracking.js
+          curl -fsSL -o /tmp/schemaorg.jsonld https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/28.1/schemaorg-current-https.jsonld
+          python3 tests/schema_check.py /tmp/schemaorg.jsonld
+          node tests/unit.js
+          python3 tests/data_tests.py
+          python3 tests/site_audit.py
+          python3 tests/seo_aeo_geo.py
+      - name: The lean site that will be published is complete
+        run: python3 scripts/stage_site.py --out _site
+  browsers:
+    needs: static
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: { browser: [chromium, firefox, webkit] }
+    env: { BROWSER: '${{ matrix.browser }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Install Playwright, the browser and axe-core
+        run: |
+          npm install -g playwright axe-core
+          npx playwright install --with-deps ${{ matrix.browser }}
+          echo "NODE_PATH=$(npm root -g)" >> "$GITHUB_ENV"
+          echo "AXE_PATH=$(npm root -g)/axe-core/axe.min.js" >> "$GITHUB_ENV"
+      - name: Browser suites (every suite runs; the job fails if any fails)
+        run: |
+          rc=0
+          for s in browser browser_resilience browser_v200 browser_v201; do
+            echo "== $s ($BROWSER)"; node tests/$s.js || { echo "::error::$s failed on $BROWSER"; rc=1; }
+          done
+          exit $rc
+      - name: Smoke workflows on the runner's own Firefox
+        if: ${{ !cancelled() && matrix.browser == 'firefox' }}
+        run: pip install selenium && python3 tests/cross_engine.py firefox
+      - name: 'Responsive layout + axe-core (Chromium only)'
+        if: ${{ !cancelled() && matrix.browser == 'chromium' }}
+        run: |
+          rc=0
+          for s in browser_v140 browser_layout regress_original; do node tests/$s.js || rc=1; done
+          exit $rc
+      - name: Keep the results as evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'test-results-${{ matrix.browser }}', path: tests/out, if-no-files-found: warn }
